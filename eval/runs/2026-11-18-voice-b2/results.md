@@ -387,3 +387,7 @@ Mean of words divided by max_words (or min_words if no maximum). Character-only 
 | yuzusake-03 | dev | age_no | 24 chars | 0.0729 | 0.1146 |
 | yuzusake-03 | dev | age_no_line | 120 chars | 0.1000 | 0.1187 |
 | yuzusake-04 | dev | article | 600 words | 0.7162 | 0.7404 |
+
+## Model blind pick (Gemini 4 Neon, 2026-12-23)
+
+Two fresh runs over the 12 pairs of `voice-pick.md`, sides swapped in the second. Both runs agreed on a version in 9 pairs: 7 for A (current skills), 2 for B (voice procedure); 3 pairs count as no difference. One-sided sign test p = 0.09, 8 of 9 needed: no detectable difference. Proxy only; the owner's sheet is still open.
