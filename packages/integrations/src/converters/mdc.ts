@@ -3,6 +3,7 @@ import path from 'path';
 
 // Layer 2 domain skills -- the only ones to convert to .mdc
 const LAYER_2_SKILLS = [
+  'commerce-copy',
   'email-copy',
   'marketing-copy',
   'ux-copy',
@@ -83,7 +84,7 @@ export function convertSkillToMdc(skill: SkillInput, antiSlopContent: string): s
 /**
  * Convert all Layer 2 domain skills to Cursor .mdc rule files.
  *
- * Reads SKILL.md for each of the 8 domain skills, reads the anti-slop reference,
+ * Reads SKILL.md for each domain skill, reads the anti-slop reference,
  * converts each to .mdc format, writes them to outputDir, and returns the list
  * of written file paths.
  */

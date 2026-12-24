@@ -6,11 +6,13 @@ title: Signup Flows, Checkout, and Trial-to-Paid
 
 This reference covers three closely related conversion moments: getting someone to register, getting them through checkout, and moving them from free or trial to paid. Each has distinct friction points and copy patterns.
 
+Examples are invented to show form. In real copy every name, number, quote and story comes from the brief's fact sheet; when it is not there, leave it out and return a needs item.
+
 ---
 
 ## Registration Copy: Minimize Fields, Justify Each One
 
-Every form field is a reason to quit. Research on form completion shows each additional field beyond name and email reduces completion rate 10-20%.
+Every form field is a reason to quit, so each one has to earn its place.
 
 ### Field minimization rules
 
@@ -29,10 +31,10 @@ Phone number [field]
 
 **With explanation (reduces friction):**
 Phone number [field]
-We use this for account recovery only. We don't call or text.
+We only use this to text you a code if you lose access to your account.
 
 **With explanation (even better):**
-Work phone (optional) -- your CSM will use this to reach you for onboarding
+Work phone (optional): your CSM will use this to reach you for onboarding
 
 ---
 
@@ -44,15 +46,15 @@ How you describe the trial determines how the reader evaluates it. The goal is t
 
 "14 days free, no credit card required"
 
-This outperforms "Start your free trial" in most contexts because it answers two questions in one phrase: how long (14 days), and what's the risk (none, no card needed). "Free trial" answers neither.
+This is clearer than "Start your free trial" because it answers two questions in one phrase: how long (14 days), and what's the risk (none, no card needed). "Free trial" answers neither.
 
 **Hierarchy of trial message clarity:**
 
-1. "14 days free, no credit card required" -- best: specific duration, explicit zero-risk
-2. "Start free for 14 days" -- good: duration present, implicit low-risk
-3. "Try free for 14 days" -- acceptable: "try" is slightly weaker than "start"
-4. "Start your free trial" -- weak: no duration, no risk reduction
-5. "Try it free" -- weakest: vague, no commitment signal to the reader
+1. "14 days free, no credit card required" (best: specific duration, explicit zero-risk)
+2. "Start free for 14 days" (good: duration present, implicit low-risk)
+3. "Try free for 14 days" (acceptable: "try" is slightly weaker than "start")
+4. "Start your free trial" (weak: no duration, no risk reduction)
+5. "Try it free" (weakest: vague, no commitment signal to the reader)
 
 ### What to include near the trial CTA
 
@@ -63,7 +65,7 @@ Place friction reducers immediately below the CTA button, not in footnotes:
 - "Setup takes under 5 minutes" (remove effort fear)
 - "Your data is yours. Export anytime." (remove data lock-in fear)
 
-Pick the one or two that match the objections your specific buyers have. Do not stack all four -- it reads like you are protesting too much.
+Pick the one or two that are true and match the objections your specific buyers have. Do not stack all four: it reads like you are protesting too much.
 
 ---
 
@@ -80,9 +82,9 @@ Named step with forward motion:
 "Almost there. Now let's set up your first project."
 
 Commitment reinforcement (references what they already did):
-"Great -- your account is ready. Now pick your first use case so we can personalize your setup."
+"Your account is ready. Now pick your first use case so we can personalize your setup."
 
-The last pattern uses the Cialdini commitment-and-consistency principle. The reader has already invested in step 1. Acknowledging that investment before asking for step 2 increases completion.
+The last pattern uses the Cialdini commitment-and-consistency principle. The reader has already invested in step 1. Acknowledge that investment before asking for step 2.
 
 **What not to write on progress steps:**
 - "Just a few more steps!" (vague, potentially misleading)
@@ -99,11 +101,11 @@ By the time a buyer reaches checkout, they have made the decision to purchase. T
 
 **What belongs on a checkout page:**
 
-Order summary with clear item names. Not SKU codes or internal product names -- the name the buyer chose on the pricing page.
+Order summary with clear item names: the name the buyer chose on the pricing page, not SKU codes or internal product names.
 
 Trust signals placed where anxiety spikes:
-- Near the payment field: security badge or "256-bit SSL encryption" text
-- Below the submit button: money-back guarantee reminder ("30-day guarantee. No questions.")
+- Near the payment field: a security badge or line, only if the fact sheet confirms it ("Your card details are encrypted, and we never store them.")
+- Below the submit button: money-back guarantee reminder ("30-day money-back guarantee")
 - Near price total: "Cancel anytime" if applicable
 
 **What does not belong on a checkout page:**
@@ -113,42 +115,42 @@ Trust signals placed where anxiety spikes:
 
 ### Exit-intent copy
 
-If someone hovers on the back button or shows exit behavior on a checkout page, an exit-intent message can recover a percentage of those buyers.
+If someone hovers on the back button or shows exit behavior on a checkout page, an exit-intent message can answer the doubt that is making them leave.
 
 Exit-intent copy should address the most likely reason for abandonment:
 
 **Price concern:**
-"Before you go -- did you know we have a 30-day money-back guarantee? If it's not for you, we'll refund you in full."
+"Before you go: we have a 30-day money-back guarantee. If it's not for you, we'll refund you in full."
 
 **Commitment concern:**
 "No contract. Cancel in one click, any time. Start your trial and see if it fits."
 
 **Uncertainty about fit:**
-"Not sure if this is right for you? Talk to someone who can answer in 10 minutes." [Link to chat or short scheduling link]
+"If you're not sure this fits your team, book a 10-minute call and ask us." [Link to chat or short scheduling link]
 
 ---
 
 ## Trial-to-Paid Upgrade Prompts
 
-### PAS pattern for upgrade prompts (use when the user is hitting a limit)
+### FAB pattern for upgrade prompts (use when the user is hitting a limit)
 
-The user has reached a hard limit: projects, seats, storage, API calls. They are in a moment of friction. PAS works here because the problem is immediately present.
+The user has reached a hard limit: projects, seats, storage, API calls. They already use the product and can see the problem, so do not agitate it. FAB works here because it goes straight to what the next plan gives them.
 
 **Structure:**
-- Problem: name the specific limit they just hit
-- Agitate: show what they cannot do because of it (the cost of staying at this tier)
-- Solve: offer the upgrade as the direct path to what they need
+- Feature: name the specific limit they just hit and what the next plan has instead
+- Advantage: say what that changes in the product
+- Benefit: say what the user can now get done, with the price
 
 **Example: project limit prompt**
 
-Problem:
-"You've used all 5 of your project slots."
+Feature:
+"You've used all 5 of your project slots. Growth has unlimited projects."
 
-Agitate:
-"You can't start new work until you archive a project -- or upgrade to Growth and stop choosing between active clients."
+Advantage:
+"You can open a new project without archiving an old one."
 
-Solve:
-"Growth gives you unlimited projects, 10 team members, and priority support. $79/month. Upgrade now and get back to work."
+Benefit:
+"Your next client's work can start today, alongside the projects you already run. Growth is $79/month."
 
 CTA: "Upgrade to Growth"
 Friction reducer below CTA: "Billed monthly. Cancel anytime."
@@ -162,13 +164,13 @@ The user is active, getting value, but not yet at a ceiling. BAB works here beca
 **Example: analytics upgrade prompt (shown to active users approaching their reporting limit)**
 
 Before:
-"Right now you can see which pages people visit. That's a start."
+"Right now you can see which pages people visit."
 
 After:
-"On Growth, you'd see which campaigns drove each signup, which features correlate with retention, and which users are most likely to churn. Your Monday reports would answer different questions."
+"On Growth, you'd also see which campaign brought in each signup and which users have stopped logging in, so your Monday report can show where customers come from and who is about to leave."
 
 Bridge:
-"Upgrade to Growth and connect your full funnel. The setup takes about 20 minutes. [Upgrade to Growth] -- $79/month, cancel anytime."
+"Upgrade to Growth and connect your full funnel. The setup takes about 20 minutes. $79/month, cancel anytime."
 
 ---
 
@@ -184,7 +186,7 @@ Subhead: Get started with [Product] today
 Headline: Start your 14-day free trial
 Subhead: No credit card required. Set up in under 5 minutes.
 
-What changed: The "before" copy describes a process. The "after" names what the reader gets (14 days free), removes the main objection (no card), and addresses effort fear (5 minutes). Same CTA, different conversion rate.
+What changed: The "before" copy describes a process. The "after" names what the reader gets (14 days free), removes the main objection (no card), and addresses effort fear (5 minutes).
 
 ---
 
@@ -196,9 +198,9 @@ CTA: Upgrade Now
 
 **After:**
 "You've hit your monthly report limit. Upgrade to Growth for unlimited reports and the full attribution dashboard."
-CTA: Unlock unlimited reports
+CTA: Get unlimited reports
 
-What changed: The "before" copy is process-focused ("upgrade your plan") and vague ("this feature"). The "after" names the specific limit the user hit, names the specific upgrade tier, and names what unlocks. The CTA changed from a process verb ("Upgrade Now") to an outcome verb ("Unlock unlimited reports").
+What changed: The "before" copy is process-focused ("upgrade your plan") and vague ("this feature"). The "after" names the specific limit the user hit, names the specific upgrade tier, and names what the user gets. The CTA changed from a process verb ("Upgrade Now") to the outcome ("Get unlimited reports").
 
 ---
 
@@ -208,6 +210,6 @@ What changed: The "before" copy is process-focused ("upgrade your plan") and vag
 "Your order is being processed. You will receive a confirmation email shortly."
 
 **After:**
-"You're in. Check your inbox for a confirmation and your login link. Your 14-day trial starts now -- here's what to do first: [onboarding link]"
+"You're in. Check your inbox for a confirmation and your login link. Your 14-day trial starts now. First step: set up your workspace."
 
-What changed: The "before" is passive and process-focused (the system is doing something; the reader waits). The "after" confirms the commitment ("You're in"), tells the reader what's coming, and gives an immediate next step. Removing dead time between purchase and first value reduces buyer's remorse and increases activation.
+What changed: The "before" is passive and process-focused (the system is doing something; the reader waits). The "after" confirms the commitment ("You're in"), tells the reader what's coming, and gives an immediate next step. There is no dead time between purchase and first use.

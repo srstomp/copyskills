@@ -6,6 +6,8 @@ title: Messaging Hierarchy Reference
 
 Use this file when drafting a messaging hierarchy, positioning statement, tagline, or elevator pitch. The hierarchy is a cascade: each level is derived from the level above it. Build top-down. Never start with the tagline.
 
+Examples are invented to show form. In real copy every name, number, quote and story comes from the brief's fact sheet; when it is not there, leave it out and return a needs item.
+
 ---
 
 ## How the Cascade Works
@@ -18,7 +20,7 @@ Positioning Statement -> Brand Pillars (3-5) -> Proof Points (2-3 per pillar) ->
 
 - **Positioning Statement:** Internal strategic claim. Never used verbatim in copy. Every other decision must be consistent with it.
 - **Brand Pillars:** Themes that make the positioning credible. One pillar = one dimension of why the positioning is true.
-- **Proof Points:** Evidence per pillar. Metrics, customer outcomes, product capabilities.
+- **Proof Points:** Evidence per pillar, from the fact sheet: metrics, customer outcomes, product capabilities. If a pillar has none, return a `needs` item.
 - **Tagline:** Sharpest compression of the positioning. Derived from pillars, never invented in isolation.
 - **Elevator Pitch:** The spoken version of the full hierarchy.
 
@@ -81,7 +83,7 @@ Brand pillars are the 3-5 recurring themes that make the positioning credible. E
 Proof points:
 - [Specific evidence: metric, behavior, customer outcome, product capability]
 - [Specific evidence]
-- [Specific evidence -- optional third]
+- [Specific evidence, optional third]
 ```
 
 ### Example pillars (continuing the Trackright example)
@@ -89,14 +91,14 @@ Proof points:
 **No manual data entry**
 Freelancers do not fill out timesheets. Hours are pulled automatically from the tools they already use.
 Proof points:
-- Integrates with Toggl, Harvest, and Clockify (80% of freelancers already use one of these)
+- Integrates with 12 time trackers and project tools
 - Average agency saves 4 hours per billing cycle on reconciliation
 
 **Accurate billing, first time**
-Agencies bill on real hours, not estimates or rounded-up guesses.
+Agencies bill the hours that were worked, to the minute.
 Proof points:
 - Automatic variance alerts when hours deviate from project budget
-- Customer A reduced billing disputes by 60% in the first quarter
+- Acme Studio reduced billing disputes by 60% in the first quarter
 
 ---
 
@@ -122,8 +124,8 @@ The tagline is the shortest true statement about the brand. It is not a slogan i
 ### Examples
 
 Weak: "Time tracking for agencies" (category description, not a claim)
-Stronger: "Freelancer hours, no timesheets" (states the differentiator as a fact)
-Stronger still: "Hours reconciled. No one asked." (implies the automation without explaining it)
+Stronger: "Freelancer hours without timesheets" (states the differentiator as a fact)
+Stronger still: "Your freelancers' hours are already in" (implies the automation without explaining it)
 
 ---
 
@@ -145,16 +147,16 @@ The elevator pitch is the verbal version of the full hierarchy. It should be del
 
 - Write to be spoken, not read. Long sentences that work on paper collapse when spoken aloud.
 - Use the customer's language for the problem, not internal terminology.
-- One specific proof, not a list. "Eight agencies cut their billing cycle in half" beats "our customers see better results."
+- One specific proof, not a list. "Eight agencies cut their billing cycle in half" beats "our customers see better results." If the fact sheet has no proof, skip that step and return a `needs` item.
 - The ask matches context: "Could I send you a demo?" at a networking event; "What would that time savings mean for your team?" in a sales call.
 
 ### Example (Trackright)
 
-"Agency ops is full of invisible work. At billing time, someone chases down freelancer timesheets, reconciles hours against budgets, and hopes the numbers are right. Hours of work, and the data is still wrong.
+"At billing time, someone at your agency chases freelancers for timesheets and checks the hours against budgets by hand. It takes most of a day, and mistakes still reach the invoice.
 
-Trackright pulls hours automatically from whatever tools freelancers already use. No timesheets. The hours are there when you need them.
+Trackright is a time-tracking platform that pulls hours straight from the tools your freelancers already use, so there is nothing to chase or compile.
 
-One customer cut their monthly reconciliation from 8 hours to 45 minutes. First month.
+One customer cut their monthly reconciliation from 8 hours to 45 minutes in the first month.
 
 Would it make sense to walk through what that looks like for your team?"
 
@@ -168,4 +170,4 @@ Would it make sense to walk through what that looks like for your team?"
 
 **Tagline invented in isolation:** A tagline that does not emerge from the hierarchy is a slogan. Slogans sound catchy in isolation and mean nothing in context.
 
-**Proof points without numbers:** "Customers see better results" is not a proof point. "Customers cut billing time by 4 hours on average" is. If you do not have a number, use a specific behavior instead of a vague claim.
+**Proof points without numbers:** "Customers see better results" is not a proof point. "Customers cut billing time by 4 hours on average" is. If you do not have a number, use a specific behavior from the fact sheet instead of a vague claim.

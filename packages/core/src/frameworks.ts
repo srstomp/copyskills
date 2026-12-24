@@ -9,27 +9,34 @@ const AD_KEYWORDS = ['w:ad', 'w:ads', 'w:advertisement'];
 /**
  * Domain routing table.
  * Each entry is [keyword[], domain].
- * Order matters: first match wins. The copy-workflow SKILL.md routing table mirrors this order.
+ * Order matters: first match wins. The copy-workflow SKILL.md routing table mirrors this list;
+ * frameworks.test.ts fails when the two differ.
  *
  * Keywords prefixed with "w:" require word-boundary matching to avoid substring collisions.
  * e.g. "ad" would match "leadership" without word boundaries.
  * Multi-word phrases always use substring matching (they are inherently specific enough).
  */
-const DOMAIN_ROUTING: Array<[string[], string]> = [
+export const DOMAIN_ROUTING: Array<[string[], string]> = [
   // commerce-copy - first, so shop "meta description" or "SEO audit" work does not fall
   // through to editorial-copy's generic "seo" keyword
   [
-    ['product description', 'product page', 'w:pdp', 'category page', 'collection page', 'style page', 'meta description', 'title tag', 'alt text', 'about page', 'shop copy', 'w:catalogue', 'w:catalog', 'seo audit'],
+    ['product description', 'product page', 'w:pdp', 'category page', 'collection page', 'style page', 'meta description', 'title tag', 'alt text', 'about page', 'about us', 'over ons', 'über uns', 'brand page', 'brand story page', 'shop copy', 'product copy', 'category intro', 'category copy', 'category text', 'w:catalogue', 'w:catalog', 'seo audit', 'productbeschrijving', 'productpagina', 'categoriepagina', 'produktbeschreibung', 'produktseite', 'kategorieseite'],
     'commerce-copy',
   ],
-  // email-copy - check before marketing-copy to catch "sales email" going to email-copy
+  // conversion-copy, specific phrases - before email-copy so "newsletter signup form" is a form, not an email
   [
-    ['w:email', 'e-mail', 'bevestigingsmail', 'bestätigungsmail', 'subject line', 'newsletter', 'w:drip', 'w:sequence', 'w:outreach', 'cold email', 'cold outreach', 'w:nurture', 'w:campaign', 're-engagement', 'w:transactional'],
+    ['signup form', 'sign-up form', 'sign up form', 'w:paywall', 'upgrade prompt'],
+    'conversion-copy',
+  ],
+  // email-copy - check before marketing-copy to catch "sales email" going to email-copy.
+  // No bare "campaign": "campaign landing page" is a landing page; email campaigns match "email" or "drip".
+  [
+    ['w:email', 'e-mail', 'bevestigingsmail', 'bestätigungsmail', 'subject line', 'newsletter', 'nieuwsbrief', 'w:drip', 'w:sequence', 'w:outreach', 'cold email', 'cold outreach', 'w:nurture', 're-engagement', 'w:transactional'],
     'email-copy',
   ],
   // ux-copy - check before marketing-copy so "button" and "cta" don't collide
   [
-    ['w:microcopy', 'w:button', 'error message', 'error state', 'w:onboarding', 'empty state', 'w:tooltip', 'w:ux', 'ui copy', 'w:notification', 'w:dialog', 'w:confirmation', 'w:placeholder', 'helper text'],
+    ['w:microcopy', 'w:button', 'error message', 'error state', 'w:onboarding', 'empty state', 'w:tooltip', 'w:ux', 'ui copy', 'w:notification', 'w:dialog', 'w:confirmation', 'w:placeholder', 'helper text', 'w:in-app', 'age gate', 'form label', 'cookie banner', 'cookie notice', 'w:alert', 'foutmelding', 'fehlermeldung'],
     'ux-copy',
   ],
   // social-copy - before editorial-copy so a named platform beats topic keywords
@@ -46,12 +53,12 @@ const DOMAIN_ROUTING: Array<[string[], string]> = [
   // sales-copy - before marketing-copy so "proposal"/"pitch deck" route correctly
   // "sales email" is handled by email-copy (email keyword fires first)
   [
-    ['w:proposal', 'case study', 'pitch deck', 'one-pager', 'battle card'],
+    ['w:proposal', 'case study', 'customer story', 'success story', 'pitch deck', 'one-pager', 'battle card'],
     'sales-copy',
   ],
   // brand-copy - before marketing-copy to isolate brand keywords
   [
-    ['brand voice', 'voice profile', 'tone guide', 'w:messaging', 'style guide', 'w:tagline', 'elevator pitch', 'w:brand'],
+    ['brand voice', 'voice profile', 'tone guide', 'tone of voice', 'w:messaging', 'style guide', 'w:tagline', 'elevator pitch', 'w:brand'],
     'brand-copy',
   ],
   // conversion-copy - before marketing-copy so "pricing"/"signup"/"funnel" route correctly
@@ -172,6 +179,7 @@ function emailFramework(type: EmailType): FrameworkSelection {
       };
     case 'welcome-sequence':
     case 'onboarding-sequence':
+    case 'nurture-sequence':
       return {
         framework: 'BAB',
         path: 'persuasion-frameworks/references/bab.md',
@@ -257,7 +265,7 @@ function detectSocialSubtype(lower: string): 'linkedin' | 'general' {
  * Detects conversion-copy sub-type from copy type string.
  */
 function detectConversionSubtype(lower: string): 'pricing' | 'signup' {
-  if (lower.includes('signup') || lower.includes('sign up')) {
+  if (/sign[- ]?up/.test(lower)) {
     return 'signup';
   }
   // pricing, checkout, a/b, variant, trial, conversion, funnel all map to pricing/FAB

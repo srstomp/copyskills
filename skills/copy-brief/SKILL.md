@@ -94,13 +94,13 @@ needs:
   - "The EN and NL pages name different head brewers. Which is right, or should the copy name none?"
 ```
 
-In Mode 1, ask the human about each conflict before writing. In Modes 2 and 3, carry `conflicts` and `needs` into the brief and let the copy leave the contested point out.
+When a human is present (Mode 1, or Mode 3 with a human), ask about each conflict before writing. Otherwise carry `conflicts` and `needs` into the brief and let the copy leave the contested point out.
 
 ## Mode Selection Logic
 
 Evaluate in this order:
 
-1. If all required fields are present in the input, proceed to **Mode 3 (fast path)**.
+1. If all required fields are present in the input, and the facts the copy needs are there or can be read from supplied sources, proceed to **Mode 3 (fast path)**.
 2. If the calling context is non-interactive (invoked by an agent or pipeline), use **Mode 2 (agent handshake)**.
 3. Otherwise, use **Mode 1 (interview)**.
 
@@ -178,12 +178,13 @@ If required fields are all present and the calling agent cannot provide recommen
 
 ## Mode 3: Complete Brief (Fast Path)
 
-Use when all required fields are already present in the input.
+Use when all required fields are already present in the input, and so are the facts the copy will state (or the sources to build the fact sheet from).
 
 **Rules:**
 - Validate that `type`, `goal`, and `audience.who` are present and non-empty.
 - Confirm minimum requirements are met.
-- Proceed immediately without asking questions.
+- Build the fact sheet from the supplied sources. When a human is present, ask about each conflict and each missing fact the copy cannot do without; otherwise carry them as `conflicts` and `needs`.
+- Ask nothing else.
 - If recommended fields are missing, add a `flags` entry to the output noting reduced context.
 
 **Validation:**

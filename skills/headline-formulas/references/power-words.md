@@ -4,7 +4,9 @@ title: Power Words
 
 # Power Words
 
-Words categorized by the emotional response they trigger. These are the words professional copywriters actually reach for, not academic lists.
+Words categorized by the emotional response they trigger.
+
+Examples are invented to show form. In real copy every name, number, quote and story comes from the brief's fact sheet; when it is not there, leave it out and return a needs item.
 
 **Usage rule:** 1-2 power words per headline maximum. Never stack two from the same category. Stacking kills credibility and reads as hype.
 
@@ -12,7 +14,7 @@ Words categorized by the emotional response they trigger. These are the words pr
 
 ## Urgency
 
-Force action now. Best for CTAs, limited-time offers, and deadline-driven subject lines.
+For CTAs, offers and subject lines with a real deadline or limit.
 
 - Now
 - Today
@@ -36,22 +38,16 @@ Force action now. Best for CTAs, limited-time offers, and deadline-driven subjec
 
 ## Exclusivity
 
-Signal that not everyone gets this. Works for invite-only, early access, member content, and premium offers.
+Signal that not everyone gets this. Use only when access is really limited: invite-only, early access, member content, and premium offers.
 
 - Exclusive
 - Private
 - Members-only
 - Invitation only
-- Insider
-- Behind closed doors
-- Off-limits
-- Restricted
-- Confidential
 - By application
 - Selected
 - Vetted
 - Inner circle
-- Not public
 - First access
 - Early
 - Reserved
@@ -60,7 +56,7 @@ Signal that not everyone gets this. Works for invite-only, early access, member 
 
 ## Trust
 
-Reduce friction and lower perceived risk. Essential in guarantees, testimonials, pricing pages, and objection-handling copy.
+Reduce friction and lower perceived risk. For guarantees, testimonials, pricing pages, and objection handling. Each word is a claim the fact sheet must back.
 
 - Proven
 - Guaranteed
@@ -84,24 +80,15 @@ Reduce friction and lower perceived risk. Essential in guarantees, testimonials,
 
 ## Curiosity
 
-Create an information gap the reader must close. Use in subject lines, blog titles, and social hooks.
+Create an information gap the copy then closes. Use in subject lines, blog titles, and social hooks.
 
-- Secret
-- Hidden
 - Unknown
 - Surprising
 - Counterintuitive
 - Overlooked
-- Rarely discussed
-- The real reason
-- What they won't tell you
 - Behind the scenes
-- Unpublished
-- Leaked
 - Discovered
-- Confession
 - What actually happens
-- The truth about
 
 ---
 
@@ -127,7 +114,7 @@ Activate loss aversion. Use carefully in pain-point copy, re-engagement, and war
 
 ## Desire / Gain
 
-Paint the picture of the upside. Works across all copy types, especially benefit headlines, case studies, and aspirational hooks.
+Show the upside. Works across all copy types, especially benefit headlines, case studies, and aspirational hooks.
 
 - Win
 - Gain
@@ -151,7 +138,7 @@ Words in context perform differently than words in lists. A few examples of the 
 | Without | With | Category used |
 |---------|------|---------------|
 | "Get more replies" | "Finally get more replies" | Desire/gain |
-| "A/B test your subject lines" | "Secretly A/B test your subject lines" | Curiosity |
+| "A/B test your subject lines" | "An overlooked way to A/B test your subject lines" | Curiosity |
 | "Last week to apply" | "Final week to apply" | Urgency |
-| "Our process" | "Our proven process" | Trust |
-| "Don't miss this" | "Don't risk missing this" | Fear/loss |
+| "Our water filter" | "Our independently tested water filter" | Trust |
+| "Check your filing date" | "Check your filing date and avoid the penalty" | Fear/loss |

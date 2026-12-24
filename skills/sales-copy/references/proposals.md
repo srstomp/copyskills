@@ -2,6 +2,8 @@
 
 Structures, patterns, and examples for B2B sales and project proposals.
 
+Examples are invented to show form. In real copy every name, number, quote and story comes from the brief's fact sheet; when it is not there, leave it out and return a needs item.
+
 ## The Core Rule
 
 Open with the client's problem. Not your company bio. Not your mission statement. Not your list of awards.
@@ -73,10 +75,10 @@ Count the instances of "we" and "you" in the executive summary. In a strong prop
 ### Anchor high, show value first
 Present the investment section after the solution and evidence sections, not before. The reader should understand what they are buying and why it works before they see the number.
 
-Anchoring works because the first number the reader encounters shapes how they interpret the price. If you name the cost of the problem before the cost of the solution, the solution looks inexpensive. ("Your current process is costing you an estimated $400K per year in inefficiency. Our implementation investment is $85K.")
+Anchoring works because the first number the reader encounters shapes how they interpret the price. If you name the cost of the problem before the cost of the solution, the solution looks inexpensive. ("Your current process is costing you an estimated $400K per year in inefficiency. Our implementation investment is $85K.") Use a problem cost only when the fact sheet gives it.
 
 ### Show price in context
-Present cost alongside outcome wherever possible:
+Present cost alongside outcome when the fact sheet has the outcome. If it does not, present the price against the scope and return a `needs` item.
 - "Investment of $85K against an estimated $400K annual cost of the current process"
 - "Engagement fee of $120K for a 6-month project that our comparable clients have seen generate $800K-$1.2M in new pipeline"
 
@@ -97,7 +99,7 @@ Anticipate the three to five most likely objections and address them before they
 ### Common objections and where to address them
 
 **"We've tried this before and it didn't work."**
-Address in the Evidence section. Name what typically goes wrong with this type of engagement and explain specifically why your approach is different. Cite a client who had a similar prior failure and succeeded with your approach.
+Address in the Evidence section. Name what typically goes wrong with this type of engagement and explain specifically why your approach is different. If the fact sheet has a client who had a similar prior failure and succeeded with your approach, cite them; if not, leave the precedent out and return a `needs` item.
 
 **"This is too expensive."**
 Address in the Investment section. Show the cost of the current problem. Present price in context of outcome. Offer a phased option if the full scope creates budget risk.
@@ -106,7 +108,7 @@ Address in the Investment section. Show the cost of the current problem. Present
 Address in the Scope section. Be explicit about what you handle and what you need from them. If your model is low-touch on their side, say so and explain how it works.
 
 **"We're not sure you have experience with companies like ours."**
-Address in Evidence and Credentials. Lead with the most relevant case study. Describe the similarity explicitly: "Like you, this client was a Series B company scaling a distributed sales team for the first time."
+Address in Evidence and Credentials. Lead with the most relevant case study in the fact sheet. Describe the similarity explicitly: "Like you, this client was a Series B company scaling a distributed sales team for the first time."
 
 **"The timeline seems aggressive."**
 Address in Timeline and Milestones. Break the timeline into phases with clear milestones and show what is needed from them at each phase. Ambiguous timelines invite doubt. Milestones with owners and dates create confidence.
@@ -115,10 +117,10 @@ Address in Timeline and Milestones. Break the timeline into phases with clear mi
 
 ## Example Proposal Structures
 
-### Example 1: B2B SaaS -- Sales Enablement Proposal
+### Example 1: B2B SaaS, Sales Enablement Proposal
 
 **Executive summary** (client-first)
-Opens: "Your sales team is closing deals at 11% from initial meeting to signed contract -- roughly half the benchmark for companies at your stage and sales motion. Based on our discovery sessions, the gap is not in prospecting volume or product-market fit. It is in the handoff from SDR to AE and the consistency of qualification criteria across the team."
+Opens: "Your sales team signs 11% of the deals it qualifies, against your own target of 18%. In our discovery sessions we traced the gap to two places: the handoff from SDR to AE, and qualification criteria that vary from rep to rep."
 
 Recommended solution: a 90-day enablement engagement building a repeatable qualification framework, AE playbook, and manager coaching program.
 
@@ -126,11 +128,11 @@ Evidence reference: one directly comparable case study (Series B SaaS, SDR/AE sp
 
 **Situation and problem**
 - Current state: 45-person sales team, 8 SDRs, 12 AEs, no documented qualification framework
-- Problem: conversion from SQL to closed-won is 11%; industry benchmark is 18-22% for this motion
+- Problem: conversion from SQL to closed-won is 11%; the team's own target is 18%
 - Cost of gap: at current pipeline volume, the delta between 11% and 18% conversion represents approximately $2.4M in annual revenue at risk
 
 **Proposed solution**
-- Phase 1 (weeks 1-4): Discovery -- shadow calls, interview AEs and SDRs, audit CRM data
+- Phase 1 (weeks 1-4): Discovery (shadow calls, interview AEs and SDRs, audit CRM data)
 - Phase 2 (weeks 5-10): Build qualification framework, AE playbook, and scoring rubric; pilot with 3 AEs
 - Phase 3 (weeks 11-12): Roll out to full team; train managers on coaching framework
 
@@ -141,16 +143,16 @@ Case study: similar-stage SaaS client, same SDR/AE model, conversion improved fr
 Total engagement: $95,000 over 90 days. Estimated revenue impact: $1.8M-$2.4M in additional closed revenue annually at current pipeline volume.
 
 **Next steps**
-Review and sign SOW by [date]. Kickoff call scheduled for [date]. Discovery phase begins [date].
+Review and sign the SOW by March 6. Kickoff call on March 10. Discovery phase begins March 12.
 
 ---
 
-### Example 2: Professional Services -- Operations Consulting Proposal
+### Example 2: Professional Services, Operations Consulting Proposal
 
 **Executive summary**
-Opens: "Your customer onboarding process is taking an average of 34 days to complete -- more than three times the benchmark for B2B SaaS companies at your scale and segment. Three of your five largest customers in the last year cited slow onboarding as a factor in their decision to reduce contract scope at renewal."
+Opens: "Your customer onboarding takes an average of 34 days, against your own target of 10. Three of your five largest customers in the last year cited slow onboarding as a factor in their decision to reduce contract scope at renewal."
 
-Recommended solution: a 60-day process redesign engagement to cut onboarding from 34 days to under 10.
+Recommended solution: a 60-day process redesign engagement to cut onboarding from 34 days to 10.
 
 **Situation and problem**
 - 34-day average onboarding driven by 12-step manual handoff process between sales, implementation, and customer success
@@ -159,7 +161,7 @@ Recommended solution: a 60-day process redesign engagement to cut onboarding fro
 
 **Proposed solution**
 - Map current process and identify bottlenecks (2 weeks)
-- Design and pilot a streamlined 5-step onboarding flow (3 weeks)
+- Design and pilot a 5-step onboarding flow (3 weeks)
 - Build internal documentation and train CS team (2 weeks)
 - Measure and report outcomes against 10-day target (ongoing, first 30 days post-launch)
 

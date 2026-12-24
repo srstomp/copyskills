@@ -6,6 +6,8 @@ title: The 4Us - Urgent, Unique, Ultra-specific, Useful
 
 Evaluation framework primarily for headlines, subject lines, and hooks. A strong headline hits at least 3 of 4. Hitting all 4 is rare and worth protecting when you find it.
 
+Examples are invented to show form. In real copy every name, number, quote and story comes from the brief's fact sheet; when it is not there, leave it out and return a needs item.
+
 Reference also: `../../headline-formulas/references/proven-patterns.md` for structural templates.
 
 ---
@@ -15,10 +17,10 @@ Reference also: `../../headline-formulas/references/proven-patterns.md` for stru
 **Definition:** The reader feels a reason to act or read now, not later.
 
 **What scores high:**
-- Time-bound language that's specific and believable ("Closes Friday", "Last 12 spots")
-- Stakes that expire or diminish ("Before the algorithm changes again")
-- News angle ("Just released", "New research shows")
-- The implication that waiting costs something
+- Time-bound language that's specific and true ("Closes Friday", "Last 12 spots")
+- Stakes that expire or diminish ("Before the new VAT rules start on 1 July")
+- News angle ("Released this week")
+- A true cost of waiting
 
 **What scores low:**
 - Fake urgency ("Act now!" with no reason why now)
@@ -42,7 +44,7 @@ Reference also: `../../headline-formulas/references/proven-patterns.md` for stru
 **Definition:** The headline makes a claim or takes an angle the reader hasn't seen a hundred times.
 
 **What scores high:**
-- A counterintuitive claim ("The worst time to send a cold email is Monday morning")
+- A counterintuitive claim ("We stopped sending cold email on Monday mornings")
 - A specific angle that contradicts common wisdom
 - A hook built around a specific situation, not a broad topic
 - An original framing of a familiar problem
@@ -70,7 +72,7 @@ Reference also: `../../headline-formulas/references/proven-patterns.md` for stru
 **Definition:** The headline contains a detail that makes the claim concrete and believable.
 
 **What scores high:**
-- Exact numbers ("11 subject lines", "23% more opens", "7 days")
+- Exact numbers from the fact sheet ("11 subject lines", "23% more opens", "7 days")
 - Named sources, products, or methods
 - Specific audience call-outs ("For B2B SaaS teams with under 50 employees")
 - Timeframes, dollar amounts, percentages
@@ -127,8 +129,7 @@ Reference also: `../../headline-formulas/references/proven-patterns.md` for stru
 |-------------|------------|--------|
 | 10-12 | Exceptional | Use it |
 | 7-9 | Strong | Publish |
-| 4-6 | Acceptable | Try to improve one dimension |
-| 1-3 | Weak | Rewrite; identify which U is failing |
+| 4-6 | Weak | Rewrite; identify which U is failing (the minimum standard cannot be met below 7) |
 
 **Minimum standard:** 3 out of 4 dimensions must score 2 or higher.
 

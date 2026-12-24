@@ -95,7 +95,7 @@ describe('convertAllSkills', () => {
   test('generates exactly 8 .mdc files', async () => {
     const outputDir = makeTempDir();
     const files = await convertAllSkills(REAL_SKILLS_DIR, outputDir);
-    expect(files.length).toBe(8);
+    expect(files.length).toBe(9);
   });
 
   test('output filenames follow copydoc-<name>.mdc pattern', async () => {

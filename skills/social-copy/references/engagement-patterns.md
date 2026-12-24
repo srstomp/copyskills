@@ -2,15 +2,17 @@
 
 CTA patterns, engagement drivers, community voice guidance, and posting frequency by platform. Load this file when writing engagement-focused content, community replies, or when the brief specifies driving interaction rather than awareness or conversion.
 
+Examples are invented to show form. In real copy every name, number, quote and story comes from the brief's fact sheet; when it is not there, leave it out and return a needs item.
+
 ---
 
 ## CTA Patterns Per Platform
 
-A CTA on social content is not the same as a CTA on a landing page. Social CTAs invite participation, not just action. The goal is a behavior the platform rewards (comment, share, save, click) framed as something the audience actually wants to do.
+A CTA on social content is not the same as a CTA on a landing page. Social CTAs invite participation, not just action. The goal is a response the audience actually wants to give (comment, share, save, click).
 
 ### LinkedIn
-- "Agree? Drop your take in the comments."
-- "What's your experience with this? I'd genuinely like to know."
+- "Which step of [specific task] takes your team longest?"
+- "How does your team handle [specific task] today?"
 - "If this was useful, share it with someone building their first [X]."
 - "Save this if you're planning to [relevant task] soon."
 - "What would you add to this list?"
@@ -18,28 +20,27 @@ A CTA on social content is not the same as a CTA on a landing page. Social CTAs 
 Avoid: "Like and subscribe", "Follow me for more content", corporate calls-to-action that sound like they came from a marketing slide.
 
 ### X/Twitter
-- Quote retweet bait: "Share this and tag someone who needs to see it."
-- Opinion hook at end: "What's your take? Genuine disagreement welcome."
-- Thread CTA on tweet 1: "Sharing 10 things we learned. Retweet if useful."
-- For reach: "Like this if you agree. Retweet if you disagree." (creates participation regardless of opinion)
-- For community: "Drop a reply with [specific thing] -- compiling the best answers."
+- For shares: "If you know someone doing [specific task] this week, send them this."
+- Question at the end: "Where has this not worked for you?"
+- Thread CTA on tweet 1: "10 things we learned from [specific project], one per tweet."
+- For community: "Which tool do you use for [specific task], and what does it get wrong?"
 
 Avoid: aggressive follow requests, "RT if you [emotional statement]" manipulation patterns.
 
 ### Instagram
-- "Save this for when you need it." (highest-value engagement signal)
+- "Save this for the next time you [specific task]."
 - "Share this with someone who [specific situation]."
-- "Comment your [number/answer] below."
+- "Which of these do you do first?"
 - "Follow for [specific content type] every [day]."
 - "Link in bio to get the full [resource]."
 
 Avoid: "Double tap if you agree", vague "let me know your thoughts" with no specificity.
 
 ### TikTok
-- "Comment [word] and I'll send you the full breakdown."
-- "Follow and I'll post part 2 this week."
+- "Which step should I show in more detail?"
+- "Part 2 covers [specific topic] and goes up on [day]." (only when it is scheduled)
 - "Share this with someone who's been [specific struggle]."
-- "Stitch this with your take." (invites response content)
+- "Stitch this with how you do [specific task]." (invites response content)
 
 Avoid: begging for follows, "like this video" as a CTA (audiences tune it out).
 
@@ -47,10 +48,10 @@ Avoid: begging for follows, "like this video" as a CTA (audiences tune it out).
 
 ## Engagement Drivers
 
-These content patterns consistently generate higher engagement across platforms. Use them when the brief prioritizes community interaction over awareness or traffic.
+Use these content patterns when the brief prioritizes community interaction over awareness or traffic.
 
 ### Questions
-Work when they are specific and answerable. "What do you think?" is not a question -- it is avoidance. "What's one thing your onboarding flow is missing?" is a question.
+Work when they are specific and answerable. "What do you think?" is too vague to answer. "What's one thing your onboarding flow is missing?" can be answered.
 
 Good question structures:
 - "What would you do in this situation: [scenario]?"
@@ -58,26 +59,26 @@ Good question structures:
 - "Which of these is your biggest challenge right now: A or B?"
 
 ### Polls
-LinkedIn polls: 2-4 options, binary or forced choice works best. Results often spark more comments than the poll itself.
+LinkedIn polls: 2-4 options, binary or forced choice works best.
 
 X/Twitter polls: 2-4 options, up to 7 days. Work best when the framing implies the answer is debatable.
 
-Instagram stories polls: yes/no slider or binary choice. High participation, low depth. Good for audience research, not for driving substantive engagement.
+Instagram stories polls: yes/no slider or binary choice. Good for audience research, not for driving substantive engagement.
 
 ### Hot Takes and Contrarian Opinions
-These drive comments but must be defensible. A hot take that cannot be supported in the body of the post is just provocation.
+These must be defensible. A hot take that cannot be supported in the body of the post is just provocation.
 
-Format: State the contrarian position in the hook. Spend the body of the post explaining the specific evidence or reasoning. Invite disagreement explicitly at the end.
+Format: State the contrarian position in the hook. Spend the body of the post explaining the reasoning and the evidence from the fact sheet. Invite disagreement explicitly at the end.
 
-Example: "Newsletters are overrated for B2B companies. [Body: specific argument]. Disagree? Tell me why."
+Example: "B2B companies with fewer than 10 people should drop the monthly newsletter. [Body: specific argument]. If yours brings in customers, what do you put in it?"
 
-Avoid: stating that something is "overrated" or "dead" without specifics. These hooks are common and generate disengagement.
+Avoid: stating that something is "overrated" or "dead" without specifics. These hooks are common and say nothing.
 
 ### Contrarian Frame Patterns
-- "Everyone says [X]. Here's why that's wrong:"
-- "I used to believe [X]. Then [specific thing happened]."
+- "[Common advice] fails when [specific condition]."
+- "I used to believe [X]. Then [event from the fact sheet]."
 - "The conventional wisdom on [topic] ignores [specific factor]."
-- "You don't need [common advice]. You need [specific alternative]."
+- "Try [specific alternative] before [common advice]."
 
 ---
 
@@ -92,15 +93,15 @@ Rules:
 - Lead with the outcome for the audience, not the announcement itself
 - Specifics beat superlatives ("saves 3 hours per week" beats "saves you so much time")
 - One CTA, clearly stated, relevant to the platform
-- Promotional posts earn lower organic reach on most platforms. Accept that. Run them anyway when the timing is right.
+- Run them when the timing is right, even if organic reach is lower.
 
 ### Conversational
-Use when: community building, replies, engagement farming, brand voice maintenance.
+Use when: community building, replies, brand voice maintenance.
 
 Rules:
 - Write the way a person writes, not the way a brand writes
 - Ask real questions. Respond to real answers.
-- Share genuine opinions. Brands with no opinions are invisible.
+- Share opinions the brief shows the brand holds. Do not make one up.
 - First person ("I", "we") over third person ("the team", "our company")
 
 ### Educational
@@ -110,7 +111,7 @@ Rules:
 - Lead with the specific lesson or framework, not with context about why you're sharing it
 - Use numbered lists or clear structure for scanability
 - End with an implication or application: "If you're doing [X], this means you should [Y]."
-- Educational posts earn the most saves (Instagram, LinkedIn) and reposts (X). Prioritize them in the content mix.
+- Prioritize these posts in the content mix.
 
 ---
 
@@ -123,6 +124,6 @@ These are starting points, not rules. Consistency within a sustainable cadence b
 | LinkedIn | 3-5 posts per week | Quality over frequency. One strong post beats five mediocre ones. |
 | X/Twitter | 1-3 tweets or 1 thread per day | Higher tolerance for volume; conversations matter as much as original posts |
 | Instagram | 4-7 feed posts per week (mix of Reels and carousels) + Stories daily | Feed posts drive growth; Stories maintain connection |
-| TikTok | 1-3 videos per day for growth phase, 3-5 per week for maintenance | Algorithm rewards consistency and volume more than any other platform |
+| TikTok | 1-3 videos per day for growth phase, 3-5 per week for maintenance | Higher volume is normal here than on the other platforms |
 
-Reply and comment time counts as posting. Engaging with others' content on LinkedIn and X drives reach on your own posts through network visibility.
+Reply and comment time counts as posting. Plan time for it on LinkedIn and X.

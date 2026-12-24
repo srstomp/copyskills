@@ -17,7 +17,7 @@ Score copy against these 7 dimensions. Higher is better for all except AI-Tell.
 | Specificity | 1-10 | Concrete, true details vs. vague generalities. Only sourced details count: an invented number or name scores 1 |
 | Voice Match | 1-10 | Matches the brand's tone, vocabulary, and personality |
 | AI-Tell Score | 0-10 | Detectable AI patterns from `references/anti-slop.md` and the locale pack (staged contrasts, closers, triads, dashes, stock words, translationese). Lower is better. |
-| Persuasion | 1-10 | Applies relevant Cialdini principles; moves reader toward action |
+| Persuasion | 1-10 | Applies relevant Cialdini principles; moves reader toward action. Mark "n/a" for UX, shop and transactional copy, which must not persuade, and leave it out of Overall |
 | Action | 1-10 | CTA is clear, specific, friction-free, appropriately urgent |
 | Overall | 1-10 | Holistic quality judgment across all dimensions |
 
@@ -32,7 +32,7 @@ Score copy against these 7 dimensions. Higher is better for all except AI-Tell.
 
 ## Quality Pass Workflow
 
-Run this sequence on every piece of copy before marking it complete:
+Run this sequence when scoring existing copy. New copy from `copy-workflow` is gated by pass/fail checks instead (facts, brief, tells, lint), because a writer scoring its own draft is not a check.
 
 1. **Anti-slop check** - Load `references/anti-slop.md` and `references/locales/<language>.md` for the copy's language. Run the de-slop pass it describes. Flag every hit.
 2. **Score rubric** - Score all 7 dimensions. Note which scored lowest.
@@ -40,7 +40,7 @@ Run this sequence on every piece of copy before marking it complete:
 4. **Readability check** (optional but recommended) - Verify grade level matches target audience using `references/readability.md`.
 5. **Conversion check** (for action-oriented copy) - Verify CTA placement and friction reduction using `references/conversion-principles.md`.
 
-**The threshold rule is non-negotiable when scoring existing copy.** AI-Tell >= 3 or Overall < 7 means revision required. New copy from `copy-workflow` is gated by pass/fail checks instead (facts, brief, tells, lint), because a writer scoring its own draft is not a check.
+**The threshold rule is non-negotiable.** AI-Tell >= 3 or Overall < 7 means revision required.
 
 ## Reference Index
 

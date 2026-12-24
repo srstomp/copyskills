@@ -2,6 +2,8 @@
 
 Structure, tone, severity levels, and before/after examples for every major error type.
 
+Examples are invented to show form. In real copy every name, number, quote and story comes from the brief's fact sheet; when it is not there, leave it out and return a needs item.
+
 ---
 
 ## Error Structure
@@ -102,7 +104,7 @@ Data loss, account issues, payment failures. These are high-stakes moments. Stay
 - Tone: direct, serious (not alarming)
 - Do not minimize the severity
 - Provide a clear path forward
-- If support is needed, link directly to it -- do not say "contact support" without a link
+- If support is needed, link directly to it. Do not say "contact support" without a link
 
 ---
 
@@ -124,7 +126,7 @@ When the user loses connection or the request times out:
 - "Check your internet connection and try again."
 - "This is taking longer than usual. Try refreshing the page."
 
-Do not say "No internet connection detected" if you cannot be certain -- the user's connection may be fine and the server may be the problem.
+Do not say "No internet connection detected" if you cannot be certain. The user's connection may be fine and the server may be the problem.
 
 ### Permission denied
 
@@ -151,8 +153,8 @@ When the user has made too many requests:
 ### Server errors (5xx)
 
 When the server failed for internal reasons:
-- "Something went wrong on our end. We are looking into it."
-- "Our servers are having issues. Try again in a few minutes."
+- "Something went wrong on our end. Try again in a few minutes."
+- "We could not process your request. Refresh the page to try again."
 
 Do not explain the technical cause. Do link to a status page if one exists.
 
@@ -206,7 +208,7 @@ The "after" version tells the user how far they need to cut, not just that they 
 
 **After:** "Your file could not be uploaded. Try again, or use a file under 10 MB."
 
-The "after" anticipates the most common cause (file size) and gives the user something to act on.
+The "after" names the size limit, a likely cause, and gives the user something to act on.
 
 ---
 

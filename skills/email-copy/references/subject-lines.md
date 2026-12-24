@@ -2,11 +2,13 @@
 
 Formula categories, templates, preview text patterns, and character guidelines.
 
+Examples are invented to show form. In real copy every name, number, quote and story comes from the brief's fact sheet; when it is not there, leave it out and return a needs item.
+
 ## The Job of a Subject Line
 
 The subject line has one job: get the email opened. Not inform. Not summarize. Get it opened.
 
-Preview text has a second job: give the subscriber a second reason to open -- different information from the subject line, not a repetition of it.
+Preview text has a second job: give the subscriber a second reason to open, with different information from the subject line.
 
 ---
 
@@ -34,13 +36,13 @@ These are targets, not hard limits. A 62-character newsletter subject line that 
 Opens a question the subscriber needs to read the email to answer. Works best when the gap is genuine, not manufactured.
 
 **Templates:**
-- "The [topic] thing most [role] get wrong"
+- "The [topic] [item] we [moved, cut, or added]"
 - "What [known result] actually took"
 - "Why [common belief] keeps failing"
 - "The [number]-word answer to [common question]"
 
 **Examples:**
-- "The onboarding thing most SaaS companies get wrong"
+- "The onboarding email we moved to day 8"
 - "What a 90-day ramp actually took"
 - "Why 'hire for culture fit' keeps failing"
 - "The two-sentence answer to churn"
@@ -63,7 +65,7 @@ States the outcome the subscriber gets from reading or acting. Most effective wh
 - "How to cut onboarding time without adding headcount"
 - "Reduce churn in 30 days"
 - "3 ways to shorten your sales cycle"
-- "The fastest way to find product-market fit"
+- "The ten-minute way to plan a sprint"
 
 **Avoid**: generic benefits that could apply to anyone ("Grow your business"). Specificity is the differentiator.
 
@@ -71,7 +73,7 @@ States the outcome the subscriber gets from reading or acting. Most effective wh
 
 ### 3. Question
 
-Asks the subscriber something they are likely already asking themselves. Creates identification -- "that's my problem."
+Asks the subscriber something they are likely already asking themselves. The reader recognizes the problem as theirs.
 
 **Templates:**
 - "Are you [doing the wrong thing]?"
@@ -91,7 +93,7 @@ Asks the subscriber something they are likely already asking themselves. Creates
 
 ### 4. Number or List
 
-Sets clear expectations and signals a scannable, structured read. Numbers outperform "some" or "several."
+Sets clear expectations and signals a scannable, structured read. A number is more specific than "some" or "several."
 
 **Templates:**
 - "[Number] [things] that [outcome]"
@@ -105,7 +107,7 @@ Sets clear expectations and signals a scannable, structured read. Numbers outper
 - "7 cold email openers worth stealing"
 - "4 questions to ask before changing your pricing"
 
-**Avoid**: inflated lists ("101 growth hacks"). Credibility scales inversely with list length for many audiences.
+**Avoid**: inflated lists ("101 growth hacks"). Very long lists read as padding.
 
 ---
 
@@ -114,18 +116,18 @@ Sets clear expectations and signals a scannable, structured read. Numbers outper
 Creates a reason to open now rather than later. Only works if the urgency is real. Manufactured urgency destroys trust.
 
 **Templates:**
-- "[Deadline]-based: "Last chance: [offer] ends [today/tonight/Friday]"
-- Event-based: "[Event] is [X days] away -- are you ready?"
+- Deadline-based: "Last chance: [offer] ends [today/tonight/Friday]"
+- Event-based: "[Event] is in [X days]: [what to do]"
 - Scarcity-based: "[Number] spots left for [thing]"
 - Relevance window: "This only matters if you're [doing thing] right now"
 
 **Examples:**
 - "Last chance: Q2 pricing ends tonight"
-- "Conference is 2 weeks out -- still time to prep"
+- "The conference is in 2 weeks: book your sessions"
 - "6 seats left for October cohort"
 - "This only matters if you're hiring engineers right now"
 
-**Avoid**: fake urgency ("Limited time offer" with no actual limit). Subscribers notice. It erodes open rates over time.
+**Avoid**: fake urgency ("Limited time offer" with no actual limit). Subscribers notice, and they stop believing the real deadlines.
 
 ---
 
@@ -143,7 +145,7 @@ Uses the subscriber's name, company, role, behavior, or situation to signal this
 - "Sarah, the hiring question" (when paired with a relevant send)
 - "Since you downloaded the guide, here's the next step"
 - "For VPs of Engineering: interview load benchmarks"
-- "How teams like Stripe handle onboarding at scale"
+- "How teams like Tallgrass Freight handle onboarding"
 
 **Avoid**: over-personalization that reads as surveillance ("We noticed you clicked link 3 in email 7"). First name alone is not meaningful personalization.
 
@@ -156,13 +158,13 @@ Preview text is the line that appears after the subject line in the inbox view. 
 **Rules:**
 1. Do not repeat the subject line. Add new information.
 2. Do not start with "In this email..." or "This week's newsletter..."
-3. Do not leave it blank -- the email client will pull the first line of your email, which is often an unsubscribe link or preheader text.
+3. Do not leave it blank. The email client will pull the first line of your email, which is often a "view in browser" link.
 
 **Patterns:**
 
 | Subject line type | Preview text approach |
 |------------------|----------------------|
-| Curiosity gap | Answer the gap partially -- enough to pull them in |
+| Curiosity gap | Answer the gap partially, enough to pull them in |
 | Benefit-driven | Add a secondary benefit or the mechanism |
 | Question | Offer the beginning of an answer |
 | Number/list | Name the most interesting item on the list |
@@ -171,14 +173,14 @@ Preview text is the line that appears after the subject line in the inbox view. 
 
 **Examples:**
 
-Subject: "The onboarding thing most SaaS companies get wrong"
-Preview: "It's not the activation rate. It's what happens on day 8."
+Subject: "The onboarding email we moved to day 8"
+Preview: "It used to go out on day 1, before most new customers had any data to look at."
 
 Subject: "How to cut onboarding time without adding headcount"
-Preview: "Three changes that made the biggest difference for our customers."
+Preview: "Send the paperwork before day one, and record the demo you repeat for every new hire."
 
 Subject: "5 retention tactics that don't require a discount"
-Preview: "One of them takes about 10 minutes and we've seen it work twice this quarter."
+Preview: "Number 4 takes ten minutes: a call before the renewal date, with no offer attached."
 
 ---
 
@@ -186,7 +188,7 @@ Preview: "One of them takes about 10 minutes and we've seen it work twice this q
 
 Test one variable at a time. Testing two variables produces uninterpretable results.
 
-**Variables worth testing (in order of typical impact):**
+**Variables worth testing:**
 
 1. **Topic/angle**: does this audience respond more to a problem frame or a solution frame?
 2. **Length**: short (under 35 chars) vs. medium (40-55 chars)
@@ -194,8 +196,8 @@ Test one variable at a time. Testing two variables produces uninterpretable resu
 4. **Tone**: direct vs. curious vs. conversational
 5. **Emoji**: with vs. without (test one emoji, not decoration)
 
-**What to measure**: open rate is the right metric for subject line tests. Click rate is affected by the email body, not the subject line.
+**What to measure**: open rate is the closest metric for subject line tests, though mail apps that preload images inflate it. Click rate mostly reflects the email body.
 
-**Minimum sample size**: 500 recipients per variant before drawing conclusions. Below 500, variance dominates.
+**Sample size**: set it before the test with a sample-size calculator, from your usual open rate and the smallest difference worth acting on. On a small list, treat the result as a hint.
 
 **Do not optimize forever**: pick a winner after 48-72 hours. Move on.

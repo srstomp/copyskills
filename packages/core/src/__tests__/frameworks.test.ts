@@ -1,7 +1,8 @@
 import { describe, expect, test } from 'bun:test';
-import { selectFramework, routeToDomain } from '../frameworks';
+import { DOMAIN_ROUTING, selectFramework, routeToDomain } from '../frameworks';
 import type { FrameworkSelection } from '../types';
 import { createLoader } from '../loader';
+import fs from 'fs';
 import path from 'path';
 
 describe('transactional email routing', () => {
@@ -54,7 +55,7 @@ describe('transactional email routing', () => {
   test.each([
     ['transactional', 'None', 'transactional.md'], ['newsletter', 'AIDA', 'aida.md'],
     ['welcome-sequence', 'BAB', 'bab.md'], ['onboarding-sequence', 'BAB', 'bab.md'],
-    ['cold-outreach', 'PAS', 'pas.md'], ['nurture-sequence', 'PAS', 'pas.md'],
+    ['cold-outreach', 'PAS', 'pas.md'], ['nurture-sequence', 'BAB', 'bab.md'],
     ['subject-line', '4Us', 'four-us.md'],
   ] as const)('explicit email type %s selects %s', (emailType, framework, file) => {
     // The explicit type wins over whatever the copy type string suggests.
@@ -692,5 +693,27 @@ describe('routeToDomain - commerce routing', () => {
     const result = selectFramework('product description', 'help buyers choose');
     expect(result.framework).toBe('None');
     expect(result.path).toBe('commerce-copy/references/product-pages.md');
+  });
+});
+
+describe('requests that used to fall through to the wrong skill', () => {
+  test.each([
+    ['about us page', 'commerce-copy'], ['brand page', 'commerce-copy'], ['brand story page', 'commerce-copy'],
+    ['product copy', 'commerce-copy'], ['Productbeschrijving', 'commerce-copy'], ['Produktbeschreibung', 'commerce-copy'],
+    ['nieuwsbrief', 'email-copy'], ['drip campaign', 'email-copy'],
+    ['newsletter signup form', 'conversion-copy'], ['paywall', 'conversion-copy'], ['upgrade prompt', 'conversion-copy'],
+    ['in-app message', 'ux-copy'], ['age gate', 'ux-copy'], ['form labels', 'ux-copy'], ['cookie banner', 'ux-copy'],
+    ['foutmelding', 'ux-copy'], ['Fehlermeldung', 'ux-copy'],
+    ['customer story', 'sales-copy'], ['tone of voice guide', 'brand-copy'],
+    ['campaign landing page', 'marketing-copy'], ['hero banner', 'marketing-copy'], ['brand voice', 'brand-copy'],
+  ])('%s routes to %s', (copyType, domain) => {
+    expect(routeToDomain(copyType)).toBe(domain);
+  });
+
+  test('the copy-workflow routing table lists the same rows and keywords as the code', () => {
+    const skill = fs.readFileSync(path.resolve(__dirname, '../../../../skills/copy-workflow/SKILL.md'), 'utf-8');
+    const table = [...skill.matchAll(/^\| ("[^|]+") \| `([a-z-]+)` \|$/gmu)]
+      .map(([, keywords, domain]) => [[...keywords.matchAll(/"([^"]+)"/g)].map(match => match[1]), domain]);
+    expect(table).toEqual(DOMAIN_ROUTING.map(([keywords, domain]) => [keywords.map(keyword => keyword.replace(/^w:/, '')), domain]));
   });
 });

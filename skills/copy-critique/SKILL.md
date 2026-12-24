@@ -44,10 +44,10 @@ Load `../quality-frameworks/SKILL.md`. Score the copy against all 7 dimensions.
 | Dimension | Scale | What it measures |
 |-----------|-------|-----------------|
 | Clarity | 1-10 | Reader understands on first read, no re-reading required |
-| Specificity | 1-10 | Concrete details vs. vague generalities; numbers, names, proof |
+| Specificity | 1-10 | Concrete, true details vs. vague generalities. An invented number or name scores 1 |
 | Voice Match | 1-10 | Matches the brand's tone, vocabulary, personality (score 5 if no brand_voice context provided) |
 | AI-Tell Score | 0-10 | Detectable AI patterns. Lower is better. |
-| Persuasion | 1-10 | Applies persuasion principles; moves reader toward action |
+| Persuasion | 1-10 | Applies persuasion principles; moves reader toward action. "n/a" for UX, shop and transactional copy, and then left out of Overall |
 | Action | 1-10 | CTA is clear, specific, friction-free, appropriately urgent |
 | Overall | 1-10 | Holistic quality judgment across all dimensions |
 
@@ -78,7 +78,7 @@ Rewrite flagged sections only if:
 - The user explicitly requests a rewrite, OR
 - AI-Tell Score is 5 or higher
 
-If neither condition is met, return the issue list without rewriting. Do not rewrite copy the user did not ask to have rewritten.
+At 3 or 4 the copy still needs revision (the threshold in `quality-frameworks`): say so in the summary. If neither condition is met, return the issue list without rewriting. Do not rewrite copy the user did not ask to have rewritten.
 
 ## Output Format
 

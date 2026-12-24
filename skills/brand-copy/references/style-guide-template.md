@@ -6,17 +6,19 @@ title: Style Guide Template Reference
 
 Use this file when drafting a brand style guide. The style guide is the most actionable anti-slop document available. A brand that defines "we say X, never Y" produces fundamentally different copy than default AI output. Spend the most effort on the do/don't section.
 
+Examples are invented to show form. In real copy every name, number, quote and story comes from the brief's fact sheet; when it is not there, leave it out and return a needs item.
+
 ---
 
 ## Brand Style Guide Structure
 
 A complete brand style guide has five sections:
 
-1. **Do/Don't examples** -- This/not-that pairs showing how the brand writes vs. how it does not
-2. **Word lists** -- Always use / never use / use sparingly
-3. **Grammar preferences** -- Specific rules with defaults and exceptions
-4. **Formatting conventions** -- Dates, numbers, product names, capitalization
-5. **Voice summary** -- One-page distillation for quick reference (reference the voice profile for full detail)
+1. **Do/Don't examples**: This/not-that pairs showing how the brand writes vs. how it does not
+2. **Word lists**: Always use / never use / use sparingly
+3. **Grammar preferences**: Specific rules with defaults and exceptions
+4. **Formatting conventions**: Dates, numbers, product names, capitalization
+5. **Voice summary**: One-page distillation for quick reference (reference the voice profile for full detail)
 
 Sections 1 and 2 are the most valuable. If time is limited, produce those two first.
 
@@ -43,10 +45,10 @@ Don't: [What to avoid]
 Why: [Optional one-sentence explanation when the reason is not obvious]
 ```
 
-### Example pairs (for a casual-expert brand like the Mailchimp archetype)
+### Example pairs (for a casual-expert brand, such as an email marketing tool)
 
 **Describing a product capability**
-Do: "Pick the right time to send, without guessing. Our tool checks when your subscribers usually open email and schedules around that."
+Do: "Send when your subscribers are reading. Our tool checks when they usually open email and schedules around that."
 Don't: "Leverage our advanced send-time optimization feature to maximize open rates through machine learning-powered scheduling."
 Why: Plain language over feature names. The benefit before the mechanism.
 
@@ -66,7 +68,7 @@ Don't: "Our flexible, scalable pricing model adapts to businesses of all sizes."
 Why: The actual pricing beats a description of the pricing structure.
 
 **Announcing a new feature**
-Do: "You can now schedule posts directly from the dashboard. No more switching tabs."
+Do: "You can now schedule posts directly from the dashboard, in the same tab where you write them."
 Don't: "We're excited to announce the launch of our integrated scheduling functionality, which enables users to streamline their workflow."
 Why: What changed, why it matters, that's it.
 
@@ -94,7 +96,7 @@ Example (for a B2B analytics tool):
 Words and phrases that violate the brand voice. This list should be specific enough to be surprising. Generic jargon lists are not useful. The words that this specific brand would never say are useful.
 
 How to populate this list:
-- Start with the anti-slop banned words list (leverage, seamless, robust, etc.) -- those are always banned
+- Start with the stock words the linter treats as errors (delve, leverage, elevate, etc.): those are always banned. Watch words such as "robust" depend on use
 - Add category-specific terms the brand explicitly avoids because they signal the wrong positioning
 - Add competitor vocabulary the brand does not want to mirror
 - Add terms that have been used in previous copy that violated the voice
@@ -104,17 +106,17 @@ Example (continuing the analytics tool):
 - seamless (and: frictionless, smooth, effortless)
 - "data-driven" (overused in the category to the point of meaning nothing)
 - "actionable insights" (a phrase that promises meaning but delivers nothing)
-- "decision-making" (prefer "making the call" or "deciding" -- shorter, more human)
+- "decision-making" (prefer "making the call" or "deciding": shorter, more human)
 
 ### Use sparingly (contextual vocabulary)
 
 Words and phrases that are acceptable in specific contexts but should not become defaults.
 
 Example:
-- "powerful" -- acceptable in feature comparisons, not in general descriptions
-- "easy" -- acceptable when describing something genuinely simple, not as a default modifier
-- technical jargon -- acceptable when writing for a technical audience, avoided in general copy
-- exclamation points -- acceptable at product launch moments or genuine wins, not as enthusiasm padding
+- "powerful": acceptable in feature comparisons, not in general descriptions
+- "easy": acceptable when describing something genuinely simple, not as a default modifier
+- technical jargon: acceptable when writing for a technical audience, avoided in general copy
+- exclamation points: acceptable at product launch moments or genuine wins, not as enthusiasm padding
 
 ---
 
@@ -129,7 +131,7 @@ State each rule as a default, then note any exception condition.
 | Sentence fragments | Acceptable in CTAs, headings, pull quotes | Explanatory and instructional copy: complete sentences |
 | Numbers | Spell out one through nine; numerals for 10+ | Percentages and measurements always numerals ("3%", "4px"); headings always numerals ("5 reasons") |
 | Heading capitalization | Sentence case ("How to set up your account") | Product names and proper nouns |
-| Em dashes | Never. Use a comma, period, or colon instead | None |
+| Em dashes | Never. Use a comma, period, or colon instead | Approved voice samples that use them (match their rate); German follows its own dash rule |
 | Ampersands | Never in running prose. Write "and" | Short UI labels and navigation items |
 
 **Note on capitalization:** Title case signals formality. Sentence case signals approachability. Match the brand's register.

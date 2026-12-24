@@ -24,16 +24,14 @@ Character limits, image specs, hashtag conventions, and algorithm preferences fo
 
 ### Hashtag Conventions
 - 1-2 hashtags maximum for organic reach
-- More than 2 hashtags measurably reduces engagement
-- Trending hashtags inside the tweet body outperform appended tags
+- Use a hashtag inside the tweet body when it fits the sentence, rather than appending a row of tags
 - No hashtag is often the right call for threads (topic is the hook, not the tag)
 
 ### Algorithm Preferences (2025-2026)
-- Rewards engagement velocity: replies, retweets, and quote posts in the first 30 minutes matter most
-- Long replies and quote posts signal quality to the algorithm
-- External links in tweet body may be downranked in feed; link in reply is a common workaround
-- Original content outperforms retweets in reach
-- Threads outperform single tweets in impressions if engagement on tweet 1 is strong
+- Write for replies and quote posts, and be available to answer right after posting
+- Whether a link in the post costs reach is disputed (checked 2026-12); put the link where the reader needs it
+- Prefer original posts over retweets
+- Use a thread only when tweet 1 is strong enough to stand alone
 - Subscriber/premium accounts may receive additional reach boosts
 
 ---
@@ -55,22 +53,20 @@ Character limits, image specs, hashtag conventions, and algorithm preferences fo
 - Video aspect ratios: 1:2.4 to 2.4:1
 
 ### Hashtag Conventions
-- 3-5 hashtags is the standard range for organic posts
-- More than 5 hashtags is often associated with lower-quality content in the algorithm
+- 3-5 hashtags is the standard range for organic posts; do not go above 5
 - Place hashtags at the end of the post, after the CTA
 - Mix broad tags (e.g., #marketing) with specific tags (e.g., #b2bmarketing)
 - Never embed hashtags inside sentences on LinkedIn
 
 ### Algorithm Preferences (2025-2026)
-- Rewards dwell time: how long someone pauses on your post matters more than passive impressions
-- Comments (especially longer ones) are the highest-value signal
-- Reactions rank: "Insightful" and "Support" may outrank generic "Like" in feed weighting
-- The first 60-90 minutes after posting determine distribution window
-- Text-only posts with line breaks often match or outperform image posts
-- Polls generate comments but may limit distribution to engaged followers
-- Avoid posting links in the post body; put them in the first comment for better reach
-- Personal profiles consistently outperform Company Pages in organic reach
-- Native documents (carousels uploaded as PDFs) outperform image carousels
+- Write posts people stop to read
+- Aim for comments, especially longer ones, over reactions
+- Be available to answer comments right after posting
+- Text-only posts with line breaks work; an image is optional
+- Use polls for quick either/or questions
+- Put links in the first comment, or in the post when the reader needs them there
+- Consider a personal profile as well as the Company Page
+- Upload carousels as native documents (PDF)
 
 ---
 
@@ -83,37 +79,36 @@ Character limits, image specs, hashtag conventions, and algorithm preferences fo
 - Comment: 2200 characters
 
 ### Image and Video Specs
-- Square image: 1080 x 1080 px (1:1) -- most reliable format
-- Portrait image: 1080 x 1350 px (4:5) -- takes more screen real estate in feed
+- Square image: 1080 x 1080 px (1:1), most reliable format
+- Portrait image: 1080 x 1350 px (4:5), takes more screen real estate in feed
 - Landscape image: 1080 x 566 px (1.91:1)
 - Reel: 1080 x 1920 px (9:16), up to 15 minutes, MP4 or MOV
 - Carousel: up to 20 images or videos per post, 1080 x 1080 px recommended
 - Stories: 1080 x 1920 px (9:16)
 
 ### Hashtag Conventions
-- Maximum: 30 hashtags per post
-- Effective range: 5-10 hashtags with strong niche relevance
-- Hashtag stuffing (20+) no longer drives meaningful additional reach
+- Maximum: 5 hashtags per post (limit since December 2025; checked 2026-12)
+- Choose tags with strong niche relevance
 - Place hashtags at the end of the caption or in the first comment (either works)
-- Mix: 1-2 broad tags, 3-5 mid-size niche tags, 1-2 very specific micro-niche tags
+- Mix: 1 broad tag, 2-3 mid-size niche tags, 1 very specific micro-niche tag
 - Stories: up to 10 hashtags, but 1-3 targeted hashtags is more common
 
 ### Algorithm Preferences (2025-2026)
-- Saves and shares are the highest-value engagement signals (they indicate content worth returning to or distributing)
-- Comments matter more than likes
-- Reels receive preferential feed distribution over static image posts
-- Carousel posts get second-chance distribution: the algorithm re-shows the post to users who swiped through
-- Posting consistency (regular cadence) matters more than posting frequency
-- Close Friends and broadcast channels signal strong community, which increases reach
-- Stories keep you top-of-mind between feed posts but have separate algorithmic logic
-- Hashtags provide less discovery value than in prior years; keyword-rich captions now matter more for SEO within the app
+- Aim for saves and shares: content worth returning to or passing on
+- Aim for comments over likes
+- Use Reels as well as static image posts
+- Make slide 2 of a carousel work as an opening too, since the feed may show the post again from there
+- Keep a regular cadence instead of posting in bursts
+- Use Close Friends and broadcast channels for the existing community
+- Use Stories to stay visible between feed posts
+- Write captions with the words people search for; do not count on hashtags for discovery
 
 ---
 
 ## TikTok
 
 ### Character Limits
-- Video description / caption: 2200 characters
+- Video description / caption: about 4,000 characters in the app, 2,200 through the API (checked 2026-12)
 - Visible before truncation in feed: roughly 100-150 characters
 - Bio: 80 characters
 - Comment: 150 characters
@@ -121,22 +116,21 @@ Character limits, image specs, hashtag conventions, and algorithm preferences fo
 ### Image and Video Specs
 - Video: 1080 x 1920 px (9:16) strongly recommended, 1:1 and 16:9 also supported
 - Max video length: 10 minutes (some accounts up to 60 minutes)
-- Minimum video length: 3 seconds (but 15-60 seconds performs best for most content)
+- Minimum video length: 3 seconds (15-60 seconds suits most content)
 - File size max: 287.6 MB
 - Photo carousel (TikTok Photos): up to 35 images per post
 
 ### Hashtag Conventions
-- 3-5 hashtags is the effective range
+- Maximum: 5 hashtags per post (checked 2026-12); 3-5 is the usual range
 - Combine: 1 broad trending tag, 1-2 niche-specific tags, 1 hyper-specific community tag
-- Trend-based hashtags drive short-term visibility; niche tags drive sustained views
-- Do not pad with generic tags (#fyp, #foryou): they signal low effort
+- Use a trend tag only when the video is about that trend
+- Do not pad with generic tags (#fyp, #foryou)
 
 ### Algorithm Preferences (2025-2026)
-- Watch time and completion rate are the primary ranking signals
-- Re-watches (viewer watching again) indicate strong content and trigger wider distribution
-- Comments and shares matter more than likes
-- Hook quality in first 1-3 seconds determines whether the video gets pushed to a wider audience
-- Caption hook supports the video hook -- viewers who read the caption before pressing play are primed
-- Posting at consistent times builds audience expectation but algorithm reach depends on content quality above all
-- Longer videos (3-7 minutes) receive boosted distribution in 2025 as TikTok competes with YouTube
-- Search is increasingly how users find TikTok content: keyword-rich captions improve discoverability
+- Write for watch time and completion: give the viewer a reason to stay to the end
+- Aim for comments and shares over likes
+- Put the hook in the first 1-3 seconds
+- Make the caption hook support the video hook
+- Post at consistent times so the audience knows when to expect you
+- Use a longer video (3-7 minutes) only when the content holds attention that long
+- Write captions with the words people search for on TikTok

@@ -316,3 +316,28 @@ describe('review regressions', () => {
     expect(checker.lint('jargon fluff').issues.map(i => i.message)).toEqual(['Banned pattern: jargon', 'Banned pattern: fluff']);
   });
 });
+
+describe('negative numbers in the fact check', () => {
+  const numberIssues = (text: string, facts: string) =>
+    clean().lint(text, { facts }).issues.filter(issue => issue.rule === 'number').map(issue => issue.message);
+
+  test.each([
+    ['Store at -5 °C', 'Store at 5 °C', 'Number -5 is not in the fact sheet'],
+    ['Store at \u22125 °C', 'Store at 5 °C', 'Number -5 is not in the fact sheet'],
+    ['Store at 5 °C', 'Store at -5 °C', 'Number 5 is not in the fact sheet'],
+  ])('%s against %s is an error', (text, facts, message) => {
+    expect(numberIssues(text, facts)).toEqual([message]);
+  });
+
+  test.each([
+    ['Store at -5 °C', 'Store at \u22125 °C'],
+    ['Serve at 5-10 °C', 'Serve at 5 to 10 °C'],
+    ['Serve at 5 -10 °C', 'Serve at 5 to 10 °C'],
+    ['Serve at 5 - 10 °C', 'Serve at 5 to 10 °C'],
+    ['Nu -20% korting', '20% korting'],
+    ['The DS-45 bottle', 'Model 45'],
+    ['Store at -5 °C', 'storage,-5,C'],
+  ])('%s matches %s', (text, facts) => {
+    expect(numberIssues(text, facts)).toEqual([]);
+  });
+});

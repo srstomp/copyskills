@@ -4,15 +4,17 @@
 **Best for:** Landing pages, ads, general marketing copy
 **Default status:** Use AIDA when nothing else fits better. It works across almost every format and audience type.
 
+Examples are invented to show form. In real copy every name, number, quote and story comes from the brief's fact sheet; when it is not there, leave it out and return a needs item.
+
 ---
 
 ## Framework Steps
 
 ### 1. Attention
 
-Stop the reader. The first line, headline, or subject line must create enough disruption that the reader pauses. Attention is earned through relevance, surprise, or a bold claim -- not through volume or exclamation marks.
+Stop the reader. The first line, headline, or subject line must create enough disruption that the reader pauses. Attention is earned through relevance, surprise, or a bold claim, not through volume or exclamation marks.
 
-A reader who has not stopped is a reader you have already lost. Attention mechanisms that work: naming the reader's specific situation, making a counterintuitive claim, leading with a number that reframes the problem.
+A reader who has not stopped is a reader you have already lost. Attention mechanisms that work: naming the reader's specific situation, making a counterintuitive claim the brief supports, leading with a number from the fact sheet that reframes the problem.
 
 Attention mechanisms that fail: generic openings ("Are you looking to grow your business?"), corporate tone, and anything that could apply to any reader in any situation.
 
@@ -26,7 +28,7 @@ The transition from Attention to Interest should feel like a natural deepening, 
 
 ### 3. Desire
 
-Shift from information to want. Desire comes from helping the reader see themselves using the product or experiencing the outcome. Concrete imagery, social proof, and benefit language move readers from "this is interesting" to "I want this."
+Shift from information to want. Desire comes from helping the reader see themselves using the product or experiencing the outcome. Concrete imagery, social proof from the fact sheet, and benefit language move readers from "this is interesting" to "I want this."
 
 Features become desire-triggers only when connected to outcomes the reader cares about. "14-hour battery" is a feature. "Work through a full conference day without looking for a plug" is desire.
 
@@ -34,9 +36,9 @@ Desire is built through specificity, not enthusiasm. Enthusiastic copy signals t
 
 ### 4. Action
 
-Ask clearly. The CTA should name the exact step, reduce friction, and create enough urgency to act now rather than later.
+Ask clearly. The CTA should name the exact step, reduce friction, and give a true reason to act now rather than later.
 
-One action per CTA. Offering multiple options at the action stage introduces decision friction that reduces conversion. Pick the single most important next step.
+One action per CTA. Offering multiple options at the action stage makes the reader compare instead of act. Pick the single most important next step.
 
 Vague CTAs ("learn more," "click here") waste all the persuasion work done in the first three steps. The action should feel like the logical conclusion of everything that came before it.
 
@@ -44,37 +46,37 @@ Vague CTAs ("learn more," "click here") waste all the persuasion work done in th
 
 ## Examples
 
-### Example 1 -- SaaS: project management tool (landing page hero)
+### Example 1: SaaS, project management tool (landing page hero)
 
-**Attention:** "Your team is not slow. Your tools are."
+**Attention:** "Find out who owns what without calling a meeting."
 
-**Interest:** Most project tools add overhead instead of removing it. Standup notes get buried. Deadlines slip. Nobody knows who owns what. The problem is visibility, not effort.
+**Interest:** On most teams, project status lives in standup notes and chat threads, so a deadline can slip for a week before anyone notices. Nobody is sure who owns which task, and the usual fix is another meeting.
 
-**Desire:** Basecamp users report cutting weekly status meetings from four hours to thirty minutes. One dashboard, every project, always current. Your team works the same way -- the noise disappears.
+**Desire:** Corvane users report cutting weekly status meetings from four hours to thirty minutes. Every project sits on one dashboard with its owner and due date, so your team can check progress before the meeting and skip the round of updates.
 
 **Action:** Start a free 30-day trial. No credit card required.
 
 ---
 
-### Example 2 -- E-commerce: premium running shoes (product ad)
+### Example 2: E-commerce, premium running shoes (product ad)
 
-**Attention:** "Shin splints are not bad luck."
+**Attention:** "Thirty miles a week is hard on your shins."
 
-**Interest:** Most road shoes sacrifice cushioning for weight savings. That tradeoff punishes runners logging 30+ miles a week with inflammation that compounds over months, not days.
+**Interest:** Many road shoes give up cushioning to save weight. If you run high mileage, your lower legs absorb the difference, and the soreness can build for months before it stops you.
 
-**Desire:** The Strato Pro uses a three-layer midsole that returns 15% more energy per stride while absorbing 40% more impact force at the heel. Tested across 500 miles before it shipped. Rated highest for long-run comfort by Running Warehouse reviewers three years running.
+**Desire:** The Strato Pro has a three-layer midsole that absorbs 40% more impact at the heel than our previous model. We ran each prototype for 500 miles before release, and testers logging 30 or more miles a week rated it our most comfortable shoe for long runs.
 
 **Action:** Order now and get free two-day shipping on orders over $75.
 
 ---
 
-### Example 3 -- B2B services: recruitment agency (cold email)
+### Example 3: B2B services, recruitment agency (cold email)
 
 **Attention:** "You have had three engineering roles open for over 90 days."
 
-**Interest:** Long vacancies compound. Each month a senior role stays open, team velocity drops and your existing engineers absorb unplanned scope. The cost is not just the salary you are not paying -- it is the delayed roadmap and the retained engineers quietly recalibrating their workload.
+**Interest:** Long vacancies compound. Each month a senior role stays open, the roadmap slips and your current engineers absorb unplanned work. Some of them start looking elsewhere, which opens the next vacancy.
 
-**Desire:** We fill senior engineering roles in an average of 23 days. Our pipeline is pre-vetted: every candidate has cleared a technical screen and a culture conversation before you see their name. You review three candidates, not thirty.
+**Desire:** We fill senior engineering roles in an average of 23 days. Every candidate has cleared a technical screen and a culture conversation before you see their name, so you review three people per role.
 
 **Action:** Reply to this email to see three candidates matching your open React role. No commitment required.
 
@@ -84,7 +86,7 @@ Vague CTAs ("learn more," "click here") waste all the persuasion work done in th
 
 - **Starting with features instead of attention.** Listing product specs before earning the reader's interest. The reader does not care about features until they care about the problem.
 
-- **Weak transitions between steps.** Jumping from attention to action without building interest and desire. Each step must earn the next. If your Attention is about email deliverability, your Interest should deepen that topic -- not pivot to something else.
+- **Weak transitions between steps.** Jumping from attention to action without building interest and desire. Each step must earn the next. If your Attention is about email deliverability, your Interest should deepen that topic, not pivot to something else.
 
 - **Underpowered CTA.** Ending with "learn more" after doing real persuasion work. The CTA should match the energy of the rest of the copy. A reader who has been persuaded through three strong steps should not land on a vague button.
 

@@ -53,6 +53,8 @@ For each locale, write in that language from the fact sheet and the locale pack.
 
 ### Step 4: De-slop pass
 
+**If `copy-workflow` called this skill:** skip this pass, do only the batch check from Step 5, and return the draft. The workflow runs the de-slop pass, the checks and the revisions itself, once.
+
 Run the pass in `../quality-frameworks/references/anti-slop.md`, with the locale pack, on every field, including its native read (step 4 of that pass). Section D of that file (shop copy) applies to every commerce deliverable.
 
 ### Step 5: Checks

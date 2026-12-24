@@ -245,7 +245,7 @@ Install:
 npx --yes @copydoc/integrations@0.1.1 install --tool cursor
 ```
 
-What happens: MCP config added to `.cursor/mcp.json`, 8 `.mdc` rule files generated in `.cursor/rules/`.
+What happens: MCP config added to `.cursor/mcp.json`, 9 `.mdc` rule files generated in `.cursor/rules/`.
 
 Cursor's agent sees the rules automatically when relevant. Ask it to write copy and it uses the copywriting knowledge. MCP tools are available for framework selection and copy linting.
 

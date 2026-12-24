@@ -5,7 +5,7 @@ description: "Use when writing email of any kind: cold outreach, drip/nurture se
 
 # Email Copy
 
-Generates email copy from a brief using the correct persuasion framework, domain patterns, and mandatory de-slop pass. This skill runs a complete workflow -- it does not just list resources.
+Generates email copy from a brief using the correct persuasion framework, domain patterns, and mandatory de-slop pass. This skill runs a complete workflow; it does not only list resources.
 
 ## Overview
 
@@ -23,7 +23,7 @@ Identify the sub-type before selecting a framework. If the brief has `email_type
 | `cold-follow-up` | Follow-up to cold outreach | PAS | `references/cold-outreach.md` |
 | `welcome-sequence` | Welcome sequence (1-5 emails) | BAB | `references/sequences.md` |
 | `onboarding-sequence` | Onboarding sequence (5-7 emails) | BAB | `references/sequences.md` |
-| `nurture-sequence` | Nurture/drip sequence | PAS | `references/sequences.md` |
+| `nurture-sequence` | Nurture/drip sequence | BAB | `references/sequences.md` |
 | `re-engagement` | Re-engagement sequence | PAS or BAB | `references/sequences.md` |
 | `newsletter` | Newsletter (curated, original, or hybrid) | AIDA per section | `references/newsletters.md` |
 | `transactional` | Transactional email (order, shipping, receipts, password resets, sign-in codes, alerts) | None: no persuasion arc | `references/transactional.md` |
@@ -37,8 +37,8 @@ Load these files from the shared framework skills (`persuasion-frameworks`, `qua
 
 | Framework | File path | Use for |
 |-----------|-----------|---------|
-| PAS (Problem-Agitate-Solution) | `../persuasion-frameworks/references/pas.md` | Cold outreach, nurture sequences, re-engagement |
-| BAB (Before-After-Bridge) | `../persuasion-frameworks/references/bab.md` | Welcome sequences, onboarding sequences |
+| PAS (Problem-Agitate-Solution) | `../persuasion-frameworks/references/pas.md` | Cold outreach, re-engagement |
+| BAB (Before-After-Bridge) | `../persuasion-frameworks/references/bab.md` | Welcome, onboarding and nurture sequences |
 | AIDA | `../persuasion-frameworks/references/aida.md` | Newsletters (per section) |
 | 4Us quality check | `../quality-frameworks/references/four-us.md` | Subject lines, newsletter headlines |
 | Headline patterns | `../headline-formulas/references/proven-patterns.md` | Subject lines |
@@ -65,8 +65,8 @@ If the brief has no `type` field, infer from the copy goal:
 
 Using the Framework Mapping table, load the single most relevant framework file.
 
-- Cold outreach and nurture: load `../persuasion-frameworks/references/pas.md`
-- Welcome and onboarding: load `../persuasion-frameworks/references/bab.md`
+- Cold outreach: load `../persuasion-frameworks/references/pas.md`
+- Welcome, onboarding and nurture: load `../persuasion-frameworks/references/bab.md`
 - Newsletter sections: load `../persuasion-frameworks/references/aida.md`
 - Transactional: no framework; skip to Step 3
 - Subject lines: load `../quality-frameworks/references/four-us.md` AND `../headline-formulas/references/proven-patterns.md`
@@ -95,24 +95,23 @@ Apply the framework steps to the brief. Use the domain reference for structural 
 - Apply section patterns and examples from the domain reference
 - Respect subject line character limits (check `references/subject-lines.md` or `references/cold-outreach.md`)
 - Write preview text that complements (does not repeat) the subject line
-- Write in second person, use contractions, vary sentence length
+- In English, write in second person ("you"), use contractions and vary sentence length; for other languages follow the locale file
 - For sequences: write each email to work standalone. A reader who missed email 2 should not be lost in email 3.
 
 Do not invent structure. The framework plus domain reference define the structure. Your job is to fill it with specifics from the brief.
 
 ### Step 5: De-slop pass
 
+**If `copy-workflow` called this skill:** do only the numbered checks for this copy type below, if there are any, then return the draft with the domain checks from Step 6. The workflow runs the de-slop pass, the checks and the revisions itself, once.
+
 Load `../quality-frameworks/references/anti-slop.md`.
 
 Load `../quality-frameworks/references/locales/<language>.md` for the copy's language as well (`en`, `nl` or `de`).
 
-Run the de-slop pass described in the anti-slop reference on every part of the draft:
-1. Mark every tell from sections A to F, strongest first.
-2. Rewrite each flagged passage. Keep every fact; add none that is not in the brief's fact sheet. If a sentence is generic and the brief has no true detail for it, write a plainer sentence or cut it.
-3. Check the rewrite against the brief: no fact dropped, changed or added.
-4. Do the native read described in the anti-slop reference: one sentence at a time, as a native editor of the copy's language.
-5. If the `copydoc` CLI is available, run `copydoc lint <file> --locale <locale>` and fix every error.
-5. For cold outreach specifically: check the opening line. If it starts with "I", a compliment, or a question about the recipient's health or day, rewrite it. The opening line must hook on a specific observation about the recipient's world.
+Run all five steps of the de-slop pass in the anti-slop reference on every part of the draft. The native read goes to a separate agent whenever you can start one. A generic sentence with no true detail behind it gets plainer or goes; never add a fact to make it specific.
+
+Then, for this copy type:
+1. For cold outreach specifically: check the opening line. If it starts with "I", a compliment, or a question about the recipient's health or day, rewrite it. The opening line must hook on a specific observation about the recipient's world.
 
 Do not consider the draft done until every flag is resolved.
 
@@ -120,7 +119,7 @@ Do not consider the draft done until every flag is resolved.
 
 Check the draft. Each check passes or fails; do not score your own draft.
 1. **Facts.** Every factual claim comes from the brief's fact sheet. No contested fact is stated.
-2. **Brief.** Every deliverable is present and within its length or character limits; goal, audience and CTA are addressed.
+2. **Brief.** Every deliverable is present and within its length or character limits; goal, audience and CTA are addressed. Count lengths as Step 6 of `../copy-workflow/SKILL.md` describes; do not estimate.
 3. **Tells.** A careful native reader could not point at a sentence and say a model wrote it.
 4. For subject lines, at least 3 of the 4Us (from `../quality-frameworks/references/four-us.md`) are met.
 5. For sequences, every email passes every check. One failing email fails the whole sequence.

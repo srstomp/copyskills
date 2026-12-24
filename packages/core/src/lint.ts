@@ -98,6 +98,21 @@ function numbers(text: string): RegExpMatchArray[] {
     return !/[\p{L}_]$/u.test(text.slice(Math.max(0, index - 2), index));
   });
 }
+/** Whether a matched number is negative: "-5 °C", not the range "3 -5", the compound "A-5" or the discount "-20%". */
+function isNegative(text: string, match: RegExpMatchArray): boolean {
+  const index = match.index!;
+  const end = index + match[0].length;
+  return /(?:^|[\s("'“‘:=€$£])[-\u2212]$/u.test(text.slice(Math.max(0, index - 2), index))
+    && !/\d\s{1,3}[-\u2212]$/u.test(text.slice(Math.max(0, index - 5), index))
+    && !/^\s?%/u.test(text.slice(end, end + 2));
+}
+/** Every number in a text with its readings, signed. */
+function numberReadings(text: string): { token: string; values: number[] }[] {
+  return numbers(text).map(match => {
+    const negative = isNegative(text, match);
+    return { token: `${negative ? '-' : ''}${match[0]}`, values: numberValues(match[0]).map(value => (negative ? -value : value)) };
+  });
+}
 /** Numeric readings of a number token: "15,5" = 15.5; "1.200" = 1.2 or 1200; "1.234,56" = 1234.56. */
 function numberValues(value: string): number[] {
   const separators = [...value.matchAll(/[.,]/g)];
@@ -202,9 +217,9 @@ export function createLinter(loader: SkillLoader): Linter {
       // decimal and fail closed (the copy's 300 and 720 are reported).
       const isCsvRow = (line: string) => /[\p{L}"'],\S|\S,[\p{L}"']/u.test(line) || /\d+,\d+,\d+/.test(line);
       const factText = options.facts.split('\n').map(line => (isCsvRow(line) ? `${line} ${line.replace(/,/g, ' ')}` : line)).join('\n');
-      const facts = new Set(numbers(factText).flatMap(n => numberValues(n[0])));
-      for (const number of numbers(text)) {
-        if (!numberValues(number[0]).some(value => facts.has(value))) issues.push({ rule: 'number', severity: 'error', message: `Number ${number[0]} is not in the fact sheet` });
+      const facts = new Set(numberReadings(factText).flatMap(n => n.values));
+      for (const number of numberReadings(text)) {
+        if (!number.values.some(value => facts.has(value))) issues.push({ rule: 'number', severity: 'error', message: `Number ${number.token} is not in the fact sheet` });
       }
     }
     return result(issues);
