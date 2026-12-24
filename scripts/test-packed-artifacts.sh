@@ -36,7 +36,7 @@ npm install --ignore-scripts --no-audit --no-fund "$PACK_DIR"/*.tgz >/dev/null
 node --input-type=module -e '
   import { createBundledLoader, resolveSkillsDir } from "@copydoc/core";
   const loader = createBundledLoader();
-  if (loader.listSkills().length !== 15) throw new Error("Expected 15 bundled skills");
+  if (loader.listSkills().length !== 16) throw new Error("Expected 16 bundled skills");
   if (!resolveSkillsDir().endsWith("dist/skills")) throw new Error("Unexpected bundled skills path");
 '
 
@@ -50,8 +50,8 @@ cd "$CODEX_PROJECT"
 "$PROJECT_DIR/node_modules/.bin/copydoc-integrations" install --tool codex >/dev/null
 
 SKILL_COUNT="$(find .agents/skills -name SKILL.md | wc -l | tr -d ' ')"
-if [[ "$SKILL_COUNT" != "15" ]]; then
-  echo "ERROR: expected 15 Codex skills, found $SKILL_COUNT"
+if [[ "$SKILL_COUNT" != "16" ]]; then
+  echo "ERROR: expected 16 Codex skills, found $SKILL_COUNT"
   exit 1
 fi
 

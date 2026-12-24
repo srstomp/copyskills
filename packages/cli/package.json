@@ -32,7 +32,7 @@
   ],
   "scripts": {
     "build": "bun build src/index.ts src/cli.ts --outdir dist --format esm --target node --packages external && tsc -p tsconfig.build.json",
-    "test": "bun test",
+    "test": "for f in src/__tests__/*.test.ts; do bun test \"$f\" || exit 1; done",
     "dev": "bun run src/index.ts",
     "typecheck": "tsc --noEmit"
   },
