@@ -35,18 +35,22 @@ Match the brief's `type` field to a domain skill using keyword matching.
 
 | Keywords in `type` field | Route to |
 |--------------------------|----------|
-| "product description", "product page", "pdp", "category page", "collection page", "style page", "meta description", "title tag", "alt text", "about page", "about us", "over ons", "über uns", "brand page", "brand story page", "shop copy", "product copy", "category intro", "category copy", "category text", "catalogue", "catalog", "seo audit", "productbeschrijving", "productpagina", "categoriepagina", "produktbeschreibung", "produktseite", "kategorieseite" | `commerce-copy` |
-| "signup form", "sign-up form", "sign up form", "paywall", "upgrade prompt" | `conversion-copy` |
+| "product description", "product page", "pdp", "category page", "collection page", "style page", "meta description", "title tag", "alt text", "about page", "about us page", "shop copy", "category intro", "category copy", "category text", "category h1", "h1 for a category", "catalogue", "catalog", "seo audit", "productbeschrijving", "productpagina", "categoriepagina", "produktbeschreibung", "produktseite", "kategorieseite" | `commerce-copy` |
+| "newsletter signup", "newsletter sign-up", "newsletter sign up" | `conversion-copy` |
 | "email", "e-mail", "bevestigingsmail", "bestätigungsmail", "subject line", "newsletter", "nieuwsbrief", "drip", "sequence", "outreach", "cold email", "cold outreach", "nurture", "re-engagement", "transactional" | `email-copy` |
-| "microcopy", "button", "error message", "error state", "onboarding", "empty state", "tooltip", "ux", "ui copy", "notification", "dialog", "confirmation", "placeholder", "helper text", "in-app", "age gate", "form label", "cookie banner", "cookie notice", "alert", "foutmelding", "fehlermeldung" | `ux-copy` |
+| "microcopy", "button", "error message", "error state", "onboarding", "empty state", "tooltip", "ux", "ui copy", "notification", "dialog", "confirmation", "placeholder", "helper text", "foutmelding", "fehlermeldung" | `ux-copy` |
 | "linkedin", "twitter", "x post", "tweet", "instagram", "tiktok", "social", "thread", "carousel", "caption" | `social-copy` |
-| "blog", "article", "seo", "thought leadership", "whitepaper", "editorial", "opinion piece", "long-form content" | `editorial-copy` |
+| "blog", "blogpost", "article", "seo", "thought leadership", "whitepaper", "editorial", "opinion piece", "long-form content" | `editorial-copy` |
 | "proposal", "case study", "customer story", "success story", "pitch deck", "one-pager", "battle card" | `sales-copy` |
+| "brand page", "brand story page" | `commerce-copy` |
 | "brand voice", "voice profile", "tone guide", "tone of voice", "messaging", "style guide", "tagline", "elevator pitch", "brand" | `brand-copy` |
-| "pricing", "signup", "sign up", "sign-up", "checkout", "a/b", "variant", "trial", "conversion", "funnel" | `conversion-copy` |
+| "pricing", "signup", "sign up", "sign-up", "checkout", "a/b", "variant", "trial", "conversion", "funnel", "paywall", "upgrade prompt" | `conversion-copy` |
+| "in-app", "age gate", "form label", "cookie banner", "cookie notice", "alert" | `ux-copy` |
 | "landing page", "lander", "ad", "advertisement", "cta", "value prop", "value proposition", "hero", "banner", "homepage", "sales page" | `marketing-copy` |
+| "about us", "over ons", "über uns", "über-uns", "product copy" | `commerce-copy` |
+| "campaign" | `email-copy` |
 
-Match is case-insensitive. Row order encodes the tie-breaks: shop copy is checked first so that "meta description" or "SEO audit" for a shop page does not fall through to the generic "SEO" row of editorial copy; a named social platform beats topic keywords (a LinkedIn thought leadership post is social copy, not editorial), and marketing is checked last because its keywords are the most generic. A few specific phrases ("newsletter signup form", "upgrade prompt") are checked before email because the generic word in them points the wrong way. Match by meaning when the type is worded differently or in another language: "nieuwsbrief" is a newsletter. This table mirrors `routeToDomain()` in `@copydoc/core`; a test fails when the two differ.
+Match is case-insensitive. Row order encodes the tie-breaks: shop copy is checked first so that "meta description" or "SEO audit" for a shop page does not fall through to the generic "SEO" row of editorial copy; a named social platform beats topic keywords (a LinkedIn thought leadership post is social copy, not editorial), and marketing comes after the other formats because its keywords are the most generic. "Newsletter signup" is checked before email because it names a form. The rows after marketing hold phrases that name a page or an email only when no format is named: "about us" alone is a shop page, a "case study about US expansion" is a case study. Match by meaning when the type is worded differently or in another language: "nieuwsbrief" is a newsletter. This table mirrors `routeToDomain()` in `@copydoc/core`; a test fails when the two differ.
 
 **If no match:** Ask the user which domain skill to use, or default to `marketing-copy` if in agent mode.
 
@@ -66,7 +70,7 @@ The domain skill generates the copy using its selected framework and domain patt
 
 **Facts.** The draft may state only facts from the fact sheet. Contested points (`conflicts` in the brief) stay out.
 
-Receive the draft output from the domain skill. Note the framework used and any domain-specific flags. Pass draft to Step 5.
+Receive the draft from the domain skill, with the domain checks it lists for this copy type. Note the framework used and any domain-specific flags. Pass the draft to Step 5 and keep the checks for Step 6.
 
 ### Step 5: De-Slop Pass
 
@@ -84,9 +88,9 @@ Check the de-slopped draft. Each check passes or fails; do not score.
 
 1. **Facts.** Every factual claim maps to a fact id in the brief's fact sheet. No contested point is stated. Every locale states the same facts.
 2. **Brief.** Every deliverable is present and within its budget; the goal, audience, CTA and any SEO finding in the brief are addressed.
-   **Count, do not estimate.** A limit missed by one word or one character fails this check. With a shell, count each deliverable mechanically (`wc -w` for words, `wc -m` for characters); where a platform counts its own way (X counts every URL as 23 characters), apply the platform's rule. Without one, count paragraph by paragraph (for a title, subject or other short string: character by character), add the counts up, and stay at least 10% inside every limit, because a count done by reading is off by a few percent: for 400 to 600 words, land between 440 and 540; for a 140-word maximum, stop at 126; for a 60-character maximum, stop at 54. If the draft sits outside that margin, cut or extend it from the fact sheet before you return it; never pad with filler.
+   **Count, do not estimate.** A limit missed by one word or one character fails this check. Count every deliverable the way "Counting lengths" in the anti-slop reference describes.
 3. **Tells.** A careful native reader of each language could not point at a sentence and say a model wrote it.
-4. **Domain checks.** Any pass/fail checks the domain skill lists (character limits for ads, the 4Us for headlines).
+4. **Domain checks.** Run every check the domain skill returned with its draft (for example the 4Us for headlines, the target query for a shop page, the side-by-side read of a batch). They run here, on the de-slopped text, because a rewrite can undo them.
 
 ### Step 7: Revise
 

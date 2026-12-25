@@ -92,10 +92,11 @@ describe('convertSkillToMdc', () => {
 });
 
 describe('convertAllSkills', () => {
-  test('generates exactly 8 .mdc files', async () => {
+  test('generates exactly 9 .mdc files, commerce-copy included', async () => {
     const outputDir = makeTempDir();
     const files = await convertAllSkills(REAL_SKILLS_DIR, outputDir);
     expect(files.length).toBe(9);
+    expect(files.map((file) => path.basename(file))).toContain('copydoc-commerce-copy.mdc');
   });
 
   test('output filenames follow copydoc-<name>.mdc pattern', async () => {

@@ -325,6 +325,12 @@ describe('negative numbers in the fact check', () => {
     ['Store at -5 °C', 'Store at 5 °C', 'Number -5 is not in the fact sheet'],
     ['Store at \u22125 °C', 'Store at 5 °C', 'Number -5 is not in the fact sheet'],
     ['Store at 5 °C', 'Store at -5 °C', 'Number 5 is not in the fact sheet'],
+    ['Store at 5 °C', 'Volume: 720\n-5 °C', 'Number 5 is not in the fact sheet'],
+    ['Store at 5 °C', 'SKU\t720\t-5\t16', 'Number 5 is not in the fact sheet'],
+    ['Store at 5 °C', '10,-5,20', 'Number 5 is not in the fact sheet'],
+    ['Store at 5 °C', 'DS45,Dassai,-5', 'Number 5 is not in the fact sheet'],
+    ['Balance: -$50', 'Balance: $50', 'Number -50 is not in the fact sheet'],
+    ['Balance: \u2212€50', 'Balance: €50', 'Number -50 is not in the fact sheet'],
   ])('%s against %s is an error', (text, facts, message) => {
     expect(numberIssues(text, facts)).toEqual([message]);
   });
@@ -337,6 +343,11 @@ describe('negative numbers in the fact check', () => {
     ['Nu -20% korting', '20% korting'],
     ['The DS-45 bottle', 'Model 45'],
     ['Store at -5 °C', 'storage,-5,C'],
+    ['Store at -5 °C', 'Volume: 720\n-5 °C'],
+    ['Store at -5 °C', '10,-5,20'],
+    ['Balance: -€50', 'Balance: €-50'],
+    ['From €10 -€20', 'From €10 to €20'],
+    ['From €10-€20', 'From €10 to €20'],
   ])('%s matches %s', (text, facts) => {
     expect(numberIssues(text, facts)).toEqual([]);
   });

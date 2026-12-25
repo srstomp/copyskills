@@ -53,7 +53,7 @@ For each locale, write in that language from the fact sheet and the locale pack.
 
 ### Step 4: De-slop pass
 
-**If `copy-workflow` called this skill:** skip this pass, do only the batch check from Step 5, and return the draft. The workflow runs the de-slop pass, the checks and the revisions itself, once.
+**If `copy-workflow` called this skill:** skip this step and Step 5. Return the draft with a list of this skill's own checks that apply to it: the target query placement (Step 5, check 2) and, for several items, the batch check (check 3). The workflow runs its own de-slop pass first and then these checks, once, on the rewritten text.
 
 Run the pass in `../quality-frameworks/references/anti-slop.md`, with the locale pack, on every field, including its native read (step 4 of that pass). Section D of that file (shop copy) applies to every commerce deliverable.
 
@@ -61,7 +61,7 @@ Run the pass in `../quality-frameworks/references/anti-slop.md`, with the locale
 
 Do each check and fix what fails. Repeat Steps 4 and 5 at most twice; after that, return the best version with the open problems listed.
 1. **Facts.** Every factual claim in the copy maps to a fact id. No number, name, date, award, method or tasting note that is not on the sheet. Nothing from a fact the brief marks as conflicting. The same claim says the same thing in every locale.
-2. **Brief.** Every deliverable is present and inside its budget; the target query sits where `references/titles-and-metas.md` puts it; any finding the brief names (a trade name to add, a contradiction to remove) is fixed.
+2. **Brief.** Every deliverable is present and inside its budget, counted as "Counting lengths" in the anti-slop reference describes; the target query sits where `references/titles-and-metas.md` puts it; any finding the brief names (a trade name to add, a contradiction to remove) is fixed.
 3. **Batch.** For several items of one kind, read them side by side. No shared opening, no shared sentence frame, no shared closing slot.
 4. **Lint.** If the `copydoc` CLI is available, run it per locale: `copydoc lint <file> --locale <locale>`; for titles or metas add `--kind title` or `--kind meta`, and for a batch put one item per line and add `--items lines`; add `--facts <fact sheet file>` to check numbers. Fix every error.
 

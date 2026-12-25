@@ -199,10 +199,10 @@ describe('selectFramework - conversion-copy', () => {
     expect(result.path).toContain('fab.md');
   });
 
-  test("selectFramework('signup page', 'grow user base') returns PAS", () => {
+  test("selectFramework('signup page', 'grow user base') uses the signup reference, as conversion-copy says", () => {
     const result = selectFramework('signup page', 'grow user base');
-    expect(result.framework).toBe('PAS');
-    expect(result.path).toContain('pas.md');
+    expect(result.framework).toBe('None');
+    expect(result.path).toBe('conversion-copy/references/signup-flows.md');
   });
 
   test("selectFramework('checkout copy', 'reduce abandonment') returns FAB", () => {
@@ -706,8 +706,30 @@ describe('requests that used to fall through to the wrong skill', () => {
     ['foutmelding', 'ux-copy'], ['Fehlermeldung', 'ux-copy'],
     ['customer story', 'sales-copy'], ['tone of voice guide', 'brand-copy'],
     ['campaign landing page', 'marketing-copy'], ['hero banner', 'marketing-copy'], ['brand voice', 'brand-copy'],
+    ['about us', 'commerce-copy'], ['Over ons', 'commerce-copy'], ['Über-uns-Seite', 'commerce-copy'],
+    ['H1 for a category', 'commerce-copy'], ['paywalls', 'conversion-copy'], ['welcome campaign', 'email-copy'],
   ])('%s routes to %s', (copyType, domain) => {
     expect(routeToDomain(copyType)).toBe(domain);
+  });
+
+  test.each([
+    ['blog post about using React', 'editorial-copy'], ['blog post about us', 'editorial-copy'],
+    ['email about using our API', 'email-copy'], ['email about our brand page', 'email-copy'],
+    ['LinkedIn post about user research', 'social-copy'], ['case study about US expansion', 'sales-copy'],
+    ['Newsletter über unsere Herbstkollektion', 'email-copy'], ['Blogpost über unsere Geschichte', 'editorial-copy'],
+    ['stage gate proposal', 'sales-copy'], ['blog post about in-app purchases', 'editorial-copy'],
+    ['LinkedIn post about alert fatigue', 'social-copy'], ['email about our new paywall', 'email-copy'],
+  ])('a keyword that is only the topic, or part of a word, does not win: %s routes to %s', (copyType, domain) => {
+    expect(routeToDomain(copyType)).toBe(domain);
+  });
+
+  test('nieuwsbrief gets the newsletter framework, not cold outreach', () => {
+    expect(selectFramework('nieuwsbrief', 'inform subscribers').path).toBe('persuasion-frameworks/references/aida.md');
+  });
+
+  test('a signup form gets the signup reference', () => {
+    const result = selectFramework('newsletter signup form', 'grow the list');
+    expect([result.framework, result.path]).toEqual(['None', 'conversion-copy/references/signup-flows.md']);
   });
 
   test('the copy-workflow routing table lists the same rows and keywords as the code', () => {

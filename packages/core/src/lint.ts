@@ -98,12 +98,14 @@ function numbers(text: string): RegExpMatchArray[] {
     return !/[\p{L}_]$/u.test(text.slice(Math.max(0, index - 2), index));
   });
 }
-/** Whether a matched number is negative: "-5 °C", not the range "3 -5", the compound "A-5" or the discount "-20%". */
+/** Whether a matched number is negative: "-5 °C" and "-€50", not the range "3 -5", the compound "A-5" or the discount "-20%". */
 function isNegative(text: string, match: RegExpMatchArray): boolean {
   const index = match.index!;
   const end = index + match[0].length;
-  return /(?:^|[\s("'“‘:=€$£])[-\u2212]$/u.test(text.slice(Math.max(0, index - 2), index))
-    && !/\d\s{1,3}[-\u2212]$/u.test(text.slice(Math.max(0, index - 5), index))
+  const before = text.slice(Math.max(0, index - 4), index);
+  return /(?:^|[\s("'“‘:=,;€$£])[-\u2212][€$£]?$/u.test(before)
+    // Only one plain space makes a range; a line break or tab separates two values.
+    && !/\d[ \u00a0\u202f][-\u2212][€$£]?$/u.test(before)
     && !/^\s?%/u.test(text.slice(end, end + 2));
 }
 /** Every number in a text with its readings, signed. */
@@ -215,8 +217,8 @@ export function createLinter(loader: SkillLoader): Linter {
       // A comma touching a letter or quote, or three comma-joined numbers, marks a CSV row; a row keeps
       // both readings so a quoted "34,50" field still counts. Unspaced pairs like "300,720" read as one
       // decimal and fail closed (the copy's 300 and 720 are reported).
-      const isCsvRow = (line: string) => /[\p{L}"'],\S|\S,[\p{L}"']/u.test(line) || /\d+,\d+,\d+/.test(line);
-      const factText = options.facts.split('\n').map(line => (isCsvRow(line) ? `${line} ${line.replace(/,/g, ' ')}` : line)).join('\n');
+      const isCsvRow = (line: string) => /[\p{L}"'],\S|\S,[\p{L}"']/u.test(line) || /\d,[-\u2212]?\d+,[-\u2212]?\d/.test(line);
+      const factText = options.facts.split('\n').map(line => (isCsvRow(line) ? `${line}\t${line.replace(/,/g, '\t')}` : line)).join('\n');
       const facts = new Set(numberReadings(factText).flatMap(n => n.values));
       for (const number of numberReadings(text)) {
         if (!number.values.some(value => facts.has(value))) issues.push({ rule: 'number', severity: 'error', message: `Number ${number.token} is not in the fact sheet` });

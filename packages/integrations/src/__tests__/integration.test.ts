@@ -408,7 +408,7 @@ describe('Verify .mdc file content after Cursor install', () => {
     }
   });
 
-  test('all 8 copydoc-*.mdc files are present (one per Layer 2 domain skill)', async () => {
+  test('all 9 copydoc-*.mdc files are present (one per Layer 2 domain skill)', async () => {
     await installTool('cursor', { projectDir: tmpDir, skillsDir: SKILLS_DIR, global: false, copy: false });
 
     const rulesDir = path.join(tmpDir, '.cursor', 'rules');

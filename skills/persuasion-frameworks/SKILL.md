@@ -43,7 +43,7 @@ Ten frameworks are available. Each has a reference file in `references/`. Load o
 - **aida.md**: Attention-Interest-Desire-Action. The general-purpose default. Works for landing pages, ads, and most marketing copy.
 - **pas.md**: Problem-Agitate-Solve. Built for cold outreach and direct response. Strong when the audience has a clear pain point.
 - **bab.md**: Before-After-Bridge. Shows transformation. Best for case studies, testimonials, and narratives built around change.
-- **fab.md**: Features-Advantages-Benefits. Connects product attributes to reader value. Best for product copy and technical audiences.
+- **fab.md**: Features-Advantages-Benefits. Connects product attributes to reader value. Best for comparison pages, B2B feature copy and technical audiences. Shop product copy uses no framework (`commerce-copy`).
 - **acca.md**: Awareness-Comprehension-Conviction-Action. Longer persuasion arc for considered purchases and B2B sales copy.
 - **pastor.md**: Problem-Amplify-Story-Testimony-Offer-Response. Full persuasion arc for sales pages and long-form direct response.
 - **quest.md**: Qualify-Understand-Educate-Stimulate-Transition. Educational pacing for webinars and educational content.

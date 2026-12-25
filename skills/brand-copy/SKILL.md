@@ -92,7 +92,7 @@ Style guide drafting rules:
 
 ### Step 5: De-slop pass
 
-**If `copy-workflow` called this skill:** do only the numbered checks for this copy type below, if there are any, then return the draft with the domain checks from Step 6. The workflow runs the de-slop pass, the checks and the revisions itself, once.
+**If `copy-workflow` called this skill:** skip this step and Step 6. Return the draft with a list of this skill's own checks that apply to it: the numbered checks in this step, if there are any, and those in Step 6 after the first three. The workflow runs its own de-slop pass first and then these checks, once, on the rewritten text.
 
 Load `../quality-frameworks/references/anti-slop.md`.
 
@@ -103,7 +103,7 @@ Load `../quality-frameworks/references/locales/<language>.md` for the copy's lan
 Run all five steps of the de-slop pass in the anti-slop reference on every part of the draft. The native read goes to a separate agent whenever you can start one. A generic sentence with no true detail behind it gets plainer or goes; never add a fact to make it specific.
 
 Then, for this copy type:
-1. Brand copy cannot contain the words it tells others to avoid. Check every flagged tell against the document's own word lists.
+1. Brand copy cannot contain the words it tells others to avoid. Search the document for every entry on its own word lists.
 2. Check the this/not-that pairs. Is each "that" concrete enough to produce different copy than the "not-that"? Vague pairs are decorative, not functional.
 3. Read the voice profile aloud. Does it sound like the brand it describes? A casual-voice brand document written in stiff corporate prose is broken.
 
@@ -113,7 +113,7 @@ Do not consider the draft done until every flag is resolved.
 
 Check the draft. Each check passes or fails; do not score your own draft.
 1. **Facts.** Every factual claim comes from the brief's fact sheet. No contested fact is stated.
-2. **Brief.** Every deliverable is present and within its length or character limits; goal, audience and CTA are addressed. Count lengths as Step 6 of `../copy-workflow/SKILL.md` describes; do not estimate.
+2. **Brief.** Every deliverable is present and within its length or character limits; goal, audience and CTA are addressed. Count lengths as "Counting lengths" in the anti-slop reference describes; do not estimate.
 3. **Tells.** A careful native reader could not point at a sentence and say a model wrote it.
 4. **Specificity.** The document contains details that could only apply to this brand. No sentence could describe any brand in any industry.
 5. **Actionability.** A writer using this document would produce noticeably different copy than without it. If the answer is "probably not", the document is decorative.

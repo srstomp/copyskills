@@ -405,3 +405,14 @@ describe('explicit email type', () => {
     expect(nurture.userPrompt).toContain('Email type: nurture-sequence');
   });
 });
+
+describe('counting rule', () => {
+  // The skills say 'count as "Counting lengths" describes'; a prompt without that section leaves the pointer empty.
+  test.each(['Google Search ad', 'meta description', 'LinkedIn post'])('a prompt for a %s holds the counting method it refers to', (type) => {
+    for (const prompt of [makeAssembler().assemble({ type, goal: 'x' }), makeAssembler().assembleAdapt('Source copy.', type)]) {
+      expect(prompt.systemPrompt).toContain('as "Counting lengths" in the anti-slop reference describes');
+      expect(prompt.systemPrompt).toContain('## Counting lengths\n\nCount, do not estimate.');
+      expect(prompt.systemPrompt).not.toContain('Step 6 of `../copy-workflow');
+    }
+  });
+});

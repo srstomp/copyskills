@@ -86,7 +86,7 @@ Do not invent structure. The framework plus domain reference define the structur
 
 ### Step 5: De-slop pass
 
-**If `copy-workflow` called this skill:** do only the numbered checks for this copy type below, if there are any, then return the draft with the domain checks from Step 6. The workflow runs the de-slop pass, the checks and the revisions itself, once.
+**If `copy-workflow` called this skill:** skip this step and Step 6. Return the draft with a list of this skill's own checks that apply to it: the numbered checks in this step, if there are any, and those in Step 6 after the first three. The workflow runs its own de-slop pass first and then these checks, once, on the rewritten text.
 
 Load `../quality-frameworks/references/anti-slop.md`.
 
@@ -100,7 +100,7 @@ Do not consider the draft done until every flag is resolved.
 
 Check the draft. Each check passes or fails; do not score your own draft.
 1. **Facts.** Every factual claim comes from the brief's fact sheet. No contested fact is stated.
-2. **Brief.** Every deliverable is present and within its length or character limits; goal, audience and CTA are addressed. Count lengths as Step 6 of `../copy-workflow/SKILL.md` describes; do not estimate.
+2. **Brief.** Every deliverable is present and within its length or character limits; goal, audience and CTA are addressed. Count lengths as "Counting lengths" in the anti-slop reference describes; do not estimate.
 3. **Tells.** A careful native reader could not point at a sentence and say a model wrote it.
 4. For headlines and ad copy, at least 3 of the 4Us (from `../quality-frameworks/references/four-us.md`) are met.
 
