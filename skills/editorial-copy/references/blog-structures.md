@@ -2,6 +2,8 @@
 
 Structural patterns for blog posts and whitepapers. Load this file when drafting `blog-educational`, `blog-conversion`, or `whitepaper` copy types.
 
+Examples are invented to show form. In real copy every name, number, quote and story comes from the brief's fact sheet; when it is not there, leave it out and return a needs item.
+
 ## Table of Contents
 
 1. Post Types
@@ -32,22 +34,24 @@ The opening paragraph determines whether readers stay. It must create tension, c
 **Pattern 1: Problem-first hook**
 State the problem before offering anything. Drop readers into the pain.
 
-> Example: "You've written the blog post. You've published it. You've shared it on LinkedIn. Six weeks later: 23 views, 0 comments, and a quiet dread that you're doing something wrong."
+> Example: "You spent two days on the post and shared it on LinkedIn. Six weeks later it has 23 views and no comments, and the next one is due on Thursday."
 
 **Pattern 2: Contrarian opener**
 Challenge a belief the reader holds before explaining why.
 
-> Example: "Most SEO advice tells you to write for the algorithm first, humans second. That's backwards, and it's why most SEO content reads like a robot wrote it."
+> Example: "The usual SEO advice is to pick a keyword and then find something to say about it. Start with a question your customers ask instead, and the words they search for will already be in the post."
 
 **Pattern 3: Specific scenario**
 Drop readers into a concrete moment rather than a generalization.
 
-> Example: "Sarah runs a 12-person SaaS company. Her team publishes two blog posts a week. Last quarter, three posts drove 90% of their organic traffic. She has no idea why."
+> Example: "Sarah runs a 12-person SaaS company. Her team publishes two blog posts a week, and last quarter three of them brought in most of the search traffic. Nobody on the team can say why it was those three."
 
 **Pattern 4: Data-led hook**
-Lead with a number that reframes the problem.
+Lead with a number from the fact sheet that reframes the problem.
 
-> Example: "The average blog post gets 91% of its lifetime traffic in the first 30 days. After that, it falls off a cliff unless it was built to compound."
+> Example: "We counted the visits to all 214 posts on our blog. Nineteen of them bring in half the traffic, and most of those are more than two years old."
+
+Patterns 3 and 4 need a scenario or a number from the brief. Without one, use pattern 1 or 2.
 
 Avoid: vague scene-setting ("In today's digital world..."), self-referential openings ("In this post, we'll explore..."), and rhetorical questions that don't contain tension ("Have you ever wondered...?").
 
@@ -66,11 +70,11 @@ Structure: intro hook + context + numbered steps + troubleshooting + CTA
 - CTA: one clear next action tied to the post topic
 
 > Example structure for "How to write a cold email that gets replies":
-> - Intro: most cold emails fail because they lead with the sender
-> - Context: what you need (a real target, a specific hook, a clear ask)
+> - Intro: an email that opens with the sender gives the recipient no reason to go on
+> - Context: what you need (a named recipient and one thing to ask for)
 > - Step 1: Research one specific thing about your recipient
-> - Step 2: Lead with what you observed, not what you want
-> - Step 3: Make one ask, not three
+> - Step 2: Open with what you observed
+> - Step 3: Make one ask
 > - Troubleshooting: what to do when the first draft sounds like a template
 > - CTA: Download the cold email swipe file
 
@@ -90,11 +94,11 @@ Do not pad the list. If you only have 6 strong items, write 6. "10 tips" with 4 
 Structure: thesis + supporting argument + counterargument addressed + conclusion restating thesis
 
 - Opening paragraph: state the position clearly. Not a question. A claim.
-- Body: 2-3 supporting arguments, each with a specific example or piece of evidence
+- Body: 2-3 supporting arguments, each with a specific example or piece of evidence from the brief, or a line of reasoning
 - Counterargument: acknowledge the strongest opposing view and explain why you still hold your position
 - Conclusion: restate the thesis with sharpened language, not repetition
 
-> Example thesis: "Daily posting is destroying content quality on LinkedIn." Support it with specific engagement data, an observed pattern in declining post quality, and the economic incentive driving the behavior. Then address the counterargument that reach requires volume.
+> Example thesis: "Daily posting is destroying content quality on LinkedIn." Support it with the engagement data in the brief, if there is any, and with the economic incentive driving the behavior. Then address the counterargument that reach requires volume.
 
 ### Comparison Post
 
@@ -127,7 +131,7 @@ Place one contextual CTA at the natural inflection point in the post, typically 
 - For listicles: after item 5-6 (if 8-10 items total)
 - For ultimate guides: at the end of each major section
 
-Mid-post CTAs should be contextual, not generic. "Want to go deeper on this? Download the guide" outperforms "Subscribe to our newsletter."
+Mid-post CTAs should be contextual, not generic. "Download the cold email checklist" says more than "Subscribe to our newsletter."
 
 ### End-of-Post CTA
 
@@ -170,10 +174,10 @@ Standard whitepaper structure:
 
 1. Executive summary (200-300 words): the problem, the key finding, the recommended action
 2. Introduction: context, scope, and why this matters now
-3. Problem definition: evidence that the problem is real and significant (data, case studies)
+3. Problem definition: evidence that the problem is real and significant (data and case studies from the brief)
 4. Analysis: your framework for understanding the problem or solution
 5. Findings/recommendations: specific, actionable conclusions supported by evidence
 6. Conclusion: restate the core argument and call to action
 7. References or methodology (if applicable)
 
-Tone: first-person singular is rare; passive voice is acceptable where objectivity matters; claims require citations. Length: 2,000-5,000 words. Longer is not more authoritative.
+Tone: first-person singular is rare; passive voice is acceptable where objectivity matters; claims cite the sources the brief supplies. Length: 2,000-5,000 words. Longer is not more authoritative.

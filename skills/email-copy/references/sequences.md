@@ -2,6 +2,8 @@
 
 Structures, arc principles, and cadence guidelines for every major sequence type.
 
+Examples are invented to show form. In real copy every name, number, quote and story comes from the brief's fact sheet; when it is not there, leave it out and return a needs item.
+
 ## Sequence Arc Principle
 
 Every email in a sequence must satisfy two constraints simultaneously:
@@ -35,14 +37,14 @@ Do not write email 3 assuming email 2 was read. Do not write email 3 as if it ha
 ### Email 3: Feature or content highlight
 - Send: Day 3
 - Goal: surface a feature or resource they may not have discovered yet
-- Structure: "One thing people often miss when they first join..." + the thing + why it matters + CTA to try it
+- Structure: the thing ("Saved searches live under your profile picture") + why it matters + CTA to try it
 - Length: 100-150 words.
 
 ### Email 4: Social proof
 - Send: Day 7
 - Goal: reduce doubt with a real story
-- Structure: one customer story or testimonial (name, what they were trying to do, what changed) + CTA tied to that outcome
-- Do not use vague testimonials ("It's amazing!"). Use specifics ("We cut our onboarding time from 3 weeks to 4 days").
+- Structure: one customer story or testimonial from the fact sheet (name, what they were trying to do, what changed) + CTA tied to that outcome
+- Do not use vague testimonials ("It's amazing!"). Use specifics ("We cut our onboarding time from 3 weeks to 4 days"). If the sheet has no story, cut this email and return a `needs` item.
 - Length: 120-200 words.
 
 ### Email 5: Activation CTA (optional, for product sequences)
@@ -64,7 +66,7 @@ Do not write email 3 assuming email 2 was read. Do not write email 3 as if it ha
 - Name the exact result they can achieve, not a vague "get started"
 
 ### Email 2: Core feature (Day 1)
-- The single feature that, if they use it, makes them 10x more likely to stick
+- The single feature that does most to make the product worth coming back to
 - One feature only. Do not introduce three features in one email.
 
 ### Email 3: Second feature (Day 3)
@@ -73,7 +75,7 @@ Do not write email 3 assuming email 2 was read. Do not write email 3 as if it ha
 
 ### Email 4: Integration or workflow (Day 5)
 - How this product fits into their existing workflow or connects to tools they already use
-- Use a concrete scenario: "If you're using [common tool], here's how this connects"
+- Use a concrete scenario: "If your team plans in a shared calendar, here's how to show due dates there"
 
 ### Email 5: Advanced feature (Day 7)
 - Something that rewards users who are already engaged
@@ -95,41 +97,41 @@ Do not write email 3 assuming email 2 was read. Do not write email 3 as if it ha
 
 **Goal**: keep a warm list engaged and moving toward a purchase decision over weeks or months.
 
-**Framework**: PAS. The sequence identifies a problem the subscriber has, agitates the cost of not solving it, and positions the solution.
+**Framework**: BAB. These readers opted in and are warm. The sequence describes how they work now, shows the same work with the problem solved, and bridges the two with your approach.
 
 ### Email 1: Insight (Week 1)
-- Open with a counterintuitive observation or data point about the subscriber's world
+- Open with a counterintuitive observation or data point from the brief about the subscriber's world
 - Not a product email. A thinking email. Show you understand their industry.
 
 ### Email 2: Problem framing (Week 2)
-- Name the specific problem in the subscriber's terms
-- Agitate: what does it cost them when this problem is not solved?
+- Before: describe the current situation in the subscriber's terms, without dramatizing it
+- After: show the same task once the problem is solved
 - Light mention of the solution category (not your product specifically)
 
 ### Email 3: Solution framing (Week 3)
-- Introduce your approach to the problem
+- Bridge: introduce your approach to the problem
 - Not "our product has X feature." Frame it as "the way we think about this problem is..."
 - One CTA to learn more or see a case study.
 
 ### Email 4: Proof (Week 4)
-- A specific customer story tied to the problem you named in email 2
-- Before/after with numbers if possible. Name the customer if allowed.
+- A customer story from the fact sheet, tied to the problem you named in email 2
+- Before/after, with numbers if the sheet has them. Name the customer if allowed.
+- No story in the sheet: cut this email and return a `needs` item.
 
 ### Email 5: Offer (Week 5)
-- The ask. Clear, specific, with a reason to act now.
+- The ask. Clear, specific, with a reason to act now if the brief gives one.
 - One CTA.
 
 ### Email 6: Re-ask or objection handler (Week 6, optional)
 - For subscribers who did not act on email 5
-- Acknowledge the hesitation ("Maybe you're wondering about X")
-- Address the most common objection directly
+- Address the most common objection in the brief directly ("Setup takes about an hour, and your existing projects come with you")
 - Repeat the CTA
 
 ---
 
 ## Re-engagement Sequence (3 emails)
 
-**Goal**: win back subscribers who have gone quiet (no opens in 60-90 days).
+**Goal**: win back subscribers who have gone quiet (no opens in 30 days or more).
 
 **Framework**: PAS or BAB. Choose based on tone of the brand.
 
@@ -139,10 +141,10 @@ Send this sequence to a segment defined by inactivity. Do not send it to your wh
 - Acknowledge the silence without guilt-tripping
 - Lead with what has changed or improved since they last engaged
 - Soft CTA: "here's what you've missed" or "take another look"
-- Subject line should signal something is different -- not just "we miss you"
+- Subject line should signal something is different, not just "we miss you"
 
 ### Email 2: Value re-anchor (Day 37)
-- The best content or case study you have produced recently
+- The best recent content or case study in the brief
 - No re-engagement framing. Just send good stuff.
 - The implicit message is: this is what you've been missing.
 
@@ -156,11 +158,10 @@ Send this sequence to a segment defined by inactivity. Do not send it to your wh
 
 ## Cadence Guidelines
 
-| Sequence type | Day 0 | Day 1 | Day 3 | Day 7 | Day 10 | Day 14 |
-|--------------|-------|-------|-------|-------|--------|--------|
-| Welcome | Email 1 | Email 2 | Email 3 | Email 4 | Email 5 | -- |
-| Onboarding | Email 1 | Email 2 | Email 3 | Email 5 | Email 6 | Email 7 |
-| Re-engagement | -- | -- | -- | -- | -- | -- |
+| Sequence type | Day 0 | Day 1 | Day 3 | Day 5 | Day 7 | Day 10 | Day 14 |
+|--------------|-------|-------|-------|-------|-------|--------|--------|
+| Welcome | Email 1 | Email 2 | Email 3 | | Email 4 | Email 5 | |
+| Onboarding | Email 1 | Email 2 | Email 3 | Email 4 | Email 5 | Email 6 | Email 7 |
 
 For nurture sequences, weekly cadence is standard. Biweekly is acceptable for high-content industries (B2B, research-heavy). Do not send nurture sequences more than once per week.
 

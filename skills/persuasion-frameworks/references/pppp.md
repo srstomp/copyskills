@@ -2,7 +2,9 @@
 
 **Full name:** Picture-Promise-Prove-Push
 **Best for:** Sales letters, long-form ads, direct mail, email sales sequences
-**Strength:** Opens with visualization rather than a claim, which lowers defenses before introducing the offer. Effective when the reader is ad-weary or skeptical of bold claims. The picture draws them in before the sell begins.
+**Strength:** Opens with a scene rather than a claim. Effective when the reader is ad-weary or skeptical of bold claims. The picture draws them in before the sell begins.
+
+Examples are invented to show form. In real copy every name, number, quote and story comes from the brief's fact sheet; when it is not there, leave it out and return a needs item.
 
 ---
 
@@ -10,33 +12,33 @@
 
 ### 1. Picture
 
-Open by placing the reader inside a specific, desirable scenario. Do not introduce the product yet. Instead, describe a moment or situation they want to be in -- something vivid, concrete, and immediately recognizable as appealing.
+Open by placing the reader inside a specific, desirable scenario. Do not introduce the product yet. Instead, describe a moment or situation they want to be in: something vivid, concrete, and immediately recognizable as appealing.
 
-The Picture step works by creating identification before selling. The reader is not being sold anything in the first paragraph -- they are being invited into an experience. This lowers the psychological resistance that activates as soon as readers detect a sales frame.
+The Picture step works by creating identification before selling. The first paragraph sells nothing; it invites the reader into an experience.
 
-The scene should be specific enough to feel real and close enough to the reader's current situation to be plausible. A picture that feels like fantasy does not create desire -- it creates distance.
+The scene should be specific enough to feel real and close enough to the reader's current situation to be plausible. A picture that feels like fantasy creates distance instead of desire.
 
 ### 2. Promise
 
-After the reader is inside the scenario, name the mechanism that makes it possible. The Promise connects the vision to the product or service. It says: this is not a fantasy -- here is how it actually happens.
+After the reader is inside the scenario, name the mechanism that makes it possible. The Promise connects the vision to the product or service. It shows how the scene can actually happen.
 
 The Promise is where the product enters the copy. By the time it appears, the reader already wants the outcome the Picture described. The Promise frames the product as the path to what they already want, rather than asking the reader to want something because of the product.
 
-Keep the Promise direct and specific. Name the mechanism, the time frame, or the key distinguishing factor. The reader is already engaged -- the Promise does not need to create desire from scratch, only to channel the desire already created.
+Keep the Promise direct and specific. Name the mechanism, the time frame, or the key distinguishing factor. The reader is already engaged, so the Promise does not need to create desire from scratch, only to channel the desire already created.
 
 ### 3. Prove
 
-Back the promise with evidence. Testimonials, data, case studies, credentials, and third-party validation all belong here. The reader has been drawn in by the Picture and oriented by the Promise -- now they need a reason to believe.
+Back the promise with evidence. Testimonials, data, case studies, credentials, and third-party validation all belong here. The reader has been drawn in by the Picture and oriented by the Promise. Now they need a reason to believe.
 
 Proof in PPPP tends to be shorter than in ACCA or PASTOR because the reader is already emotionally engaged by the time they reach it. The goal is not to overwhelm with evidence but to provide enough credibility to convert desire into confidence.
 
-Specific proof outperforms general proof at every level. A named customer with a specific result in a specific time frame carries more weight than a crowd of unnamed believers. One strong testimonial is usually more persuasive than five generic ones.
+Choose specific proof over general proof. A named customer with a specific result in a specific time frame carries more weight than a crowd of unnamed believers. Use only proof from the fact sheet. If it has none, leave this step out, keep the Promise to what the sheet supports, and return a `needs` item.
 
 ### 4. Push
 
 Close with a specific, confident call to action and a reason to act now. The Push in PPPP should feel like the natural next step for a reader who has traveled through the first three stages.
 
-The urgency in Push should be genuine when possible. Real scarcity -- limited cohort size, expiring pricing, a seasonal window -- is more persuasive than manufactured deadlines. If genuine urgency is not available, use logical urgency: the compounding cost of waiting, the advantage of starting sooner, the gap between now and the result.
+The urgency in Push must be true. Use real scarcity from the fact sheet: limited cohort size, expiring pricing, a seasonal window. If there is none, use logical urgency: the compounding cost of waiting, the advantage of starting sooner, the gap between now and the result.
 
 State what happens next. "Click below" without telling the reader what they will see after they click wastes the persuasive momentum built by the first three steps.
 
@@ -44,41 +46,41 @@ State what happens next. "Click below" without telling the reader what they will
 
 ## Examples
 
-### Example 1 -- Consumer: home renovation service targeting homeowners (direct mail letter)
+### Example 1: Consumer, home renovation service targeting homeowners (direct mail letter)
 
-**Picture:** Imagine it is a Sunday morning in June. You are drinking coffee in the kitchen you have wanted for three years. The cabinet doors do not stick. The counter has room for the espresso machine and the toaster and still leaves clear space. The light through the window above the sink hits the backsplash the way you pictured it when you first moved in. Guests will see it at the dinner party you have been putting off hosting.
+**Picture:** It is a Sunday morning in June, and you are drinking coffee in the kitchen you have wanted for three years. The cabinet doors close without sticking. The counter holds the espresso machine and the toaster with room left to cook. This evening you are hosting the dinner party you kept putting off.
 
-**Promise:** Farrow Design Group has completed 140 kitchen renovations in this zip code in the past six years. Eighty percent of our projects are finished on schedule, within 5% of original estimate. We do not start a project until we can commit to a start date. The kitchen you just pictured can be on the calendar before summer.
+**Promise:** Farrow Design Group has completed 140 kitchen renovations in this zip code in the past six years. Eighty percent finished on schedule and within 5% of the original estimate. We commit to a start date before you sign, so your kitchen can be on the calendar before summer.
 
-**Prove:** "We had quotes from four contractors. Farrow was mid-range on price but the only one who walked us through a realistic timeline. They finished eleven days ahead of schedule. We have already referred them to two neighbors." -- Sandra and Ray O., Maplewood
+**Prove:** "We had quotes from four contractors. Farrow was mid-range on price but the only one who walked us through a realistic timeline. They finished eleven days ahead of schedule. We have already referred them to two neighbors." (Sandra and Ray O., Maplewood)
 
-"The design consultation alone changed how we thought about the space. They saw things we had not considered. Final result exceeded what we had imagined." -- David K., Millburn
+"In the design consultation they saw options we had missed, including moving the sink under the window." (David K., Millburn)
 
 **Push:** Free design consultations are available through the end of April. We will visit your kitchen, document what you have, and present a design concept within five business days. No obligation. Call 908-555-0147 or scan the code on the back. Fourteen consultation slots remain.
 
 ---
 
-### Example 2 -- B2B services: corporate training provider (email to L&D directors)
+### Example 2: B2B services, corporate training provider (email to L&D directors)
 
-**Picture:** Picture your managers arriving at next year's performance review cycle already knowing how to have the conversations they currently dread. No ducking difficult feedback. No vague ratings they cannot defend. No post-review resentment because the message did not land the way they intended. Every conversation documented clearly, handled professionally, and reflected honestly in the outcome.
+**Picture:** It is next year's review cycle, and your managers arrive ready for the conversations they dread today. They give difficult feedback directly and can explain every rating. Each conversation is documented the same day, and employees leave knowing what was said and why.
 
-**Promise:** The Performance Conversations workshop is a one-day format designed specifically for managers who give formal reviews two or more times a year. It covers feedback delivery, rating calibration, and documentation. We have run it with 87 companies. Managers who complete it score 40% higher on post-review employee satisfaction surveys within the following review cycle.
+**Promise:** The Performance Conversations workshop is a one-day format for managers who give formal reviews two or more times a year. It covers feedback delivery, rating calibration, and documentation. We have run it with 87 companies. In the review cycle after the workshop, participating managers scored 40% higher on post-review employee satisfaction surveys.
 
-**Prove:** "Our HR team had tried to solve this problem internally for two years. One day with this workshop moved the needle more than two years of internal training. The difference was immediately measurable in the post-review surveys." -- L&D Manager, Cascadia Healthcare
+**Prove:** "Our HR team worked on this internally for two years. After one day with this workshop, we saw the difference in the next post-review survey." (L&D Manager, Wrenfield Health)
 
-The cohort format -- a maximum of 20 managers per session -- means every manager gets direct coaching, not just passive instruction. It is structured to change behavior, not just deliver information.
+Each session has a maximum of 20 managers, so every manager practices a real conversation and gets direct coaching on it.
 
 **Push:** We are booking Q3 sessions now. Most clients book four to six months in advance. If you want to run a session before your fall review cycle, the window is narrowing. Reply to this email or book a 20-minute scoping call through the link below.
 
 ---
 
-### Example 3 -- E-commerce: premium leather goods (catalog copy / email)
+### Example 3: E-commerce, premium leather goods (sales email)
 
-**Picture:** The bag has been on your shoulder for five years. The leather has darkened slightly where your hand grips the handle. The brass hardware has the kind of dull shine that only comes from actual use. Nothing on it is fraying. Nothing has cracked. It fits in the overhead bin on every flight and under the seat when needed. You have never once thought about replacing it.
+**Picture:** The bag has been on your shoulder for five years. The leather has darkened where your hand grips the handle, and the brass has the dull shine that comes from daily use. The seams have held. It still fits under the seat on every flight, and you have not thought about replacing it.
 
-**Promise:** Alderton bags are made in the same Sheffield workshop they have used for 31 years, by craftspeople who produce a maximum of 40 bags a week. Full-grain leather, saddle-stitched by hand with waxed thread that outlasts the leather itself. Every bag is backed by a lifetime repair guarantee. We will resole, resew, or refinish it for free, for as long as you own it.
+**Promise:** Alderton bags are made in one Sheffield workshop, where the team has worked for 31 years and finishes at most 40 bags a week. The leather is full-grain, saddle-stitched by hand with waxed thread. Every bag has a lifetime repair guarantee: we will restitch it, refinish it, or replace worn hardware for free, for as long as you own it.
 
-**Prove:** Alderton has a 4.9-star average across 2,800 verified reviews. Forty-one percent of customers have owned their bag for more than five years. "I bought my first Alderton briefcase in 2017. It looks better now than it did then. I just ordered a second one as a gift." -- James P., verified buyer
+**Prove:** Alderton averages 4.9 stars across 2,800 verified reviews, and 41% of customers have owned their bag for more than five years. "I bought my first Alderton briefcase in 2017. It looks better now than it did then, and I just ordered a second one as a gift." (James P., verified buyer)
 
 **Push:** The Field Bag restocks quarterly. The current run of 200 bags is 60% allocated. Sign up for restock alerts or order directly while the current run lasts. Ships within three business days.
 
@@ -86,7 +88,7 @@ The cohort format -- a maximum of 20 managers per session -- means every manager
 
 ## Common Mistakes
 
-- **Picture that is too aspirational to be believable.** A scene that reads like a fantasy creates distance, not desire. The reader thinks "that would never be me." Keep the Picture in the range of plausible aspiration -- a better version of the reader's real life, not a completely different life.
+- **Picture that is too aspirational to be believable.** A scene that reads like a fantasy creates distance, not desire. The reader thinks "that would never be me." Keep the Picture in the range of plausible aspiration: a better version of the reader's real life, not a completely different life.
 
 - **Promise that arrives before the Picture has landed.** If the Promise comes in the same paragraph as the Picture, before the reader has had time to inhabit the scenario, the sell starts too fast. The Picture needs a full beat before the mechanism appears.
 
@@ -104,4 +106,4 @@ The cohort format -- a maximum of 20 managers per session -- means every manager
 
 - **Short-form copy that cannot support the full sequence.** PPPP requires enough space for the Picture to land before the sell begins. In ad copy, short social posts, or subject lines, there is not room for the visualization step without sacrificing the rest of the arc. Use AIDA for constrained formats.
 
-- **Products where the outcome is highly variable by user.** If the after-state depends heavily on how the reader uses the product -- making a vivid Picture potentially misleading -- the Picture step can create false expectations that undermine trust. Use BAB with a real customer story, or FAB with clear outcome caveats, instead.
+- **Products where the outcome is highly variable by user.** If the after-state depends heavily on how the reader uses the product, a vivid Picture can create false expectations that undermine trust. Use BAB with a real customer story, or FAB with clear outcome caveats, instead.

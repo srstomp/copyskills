@@ -6,6 +6,8 @@ title: Conversion Principles
 
 Copy-level principles for pages and emails designed to convert. Use this when scoring the Action dimension in the rubric, or when copy has a conversion goal (signup, purchase, download, reply).
 
+Examples are invented to show form. In real copy every name, number, quote and story comes from the brief's fact sheet; when it is not there, leave it out and return a needs item.
+
 ---
 
 ## CTA Placement Rules
@@ -16,7 +18,7 @@ Copy-level principles for pages and emails designed to convert. Use this when sc
 | CTA repetition | Repeat primary CTA after every major credibility section (social proof, feature explanation, pricing). |
 | Single-focus pages | One primary CTA per page. Secondary CTAs must be visually subordinate. |
 | Email CTAs | First CTA within 200-250 words. Repeat at the end. Never more than two distinct CTAs per email. |
-| Proximity rule | CTA placement next to the objection it answers increases conversion. Place CTA near the proof point that earns it. |
+| Proximity rule | Place the CTA near the proof point that earns it and the objection it answers. |
 
 **What kills CTA performance:**
 - Burying the CTA after paragraphs of features
@@ -32,9 +34,9 @@ Copy-level principles for pages and emails designed to convert. Use this when sc
 
 **Benefit-completion pattern:** "{Verb} your {benefit}": "Start your free trial", "Get your report", "Book your demo".
 
-**Specificity beats generic:** "Get the 12-point checklist" outperforms "Download now". "Start 14-day free trial" outperforms "Try for free".
+**Specificity beats generic:** Prefer "Get the 12-point checklist" to "Download now", and "Start 14-day free trial" to "Try for free".
 
-**First-person CTA test:** "Start my free trial" vs "Start your free trial." First-person slightly outperforms in most tests. Worth A/B testing.
+**First-person CTA test:** "Start my free trial" vs "Start your free trial." Worth A/B testing.
 
 ---
 
@@ -42,7 +44,7 @@ Copy-level principles for pages and emails designed to convert. Use this when sc
 
 Friction is anything that makes the reader hesitate before the action. Identify and reduce it.
 
-**Objection neutralizers near CTA:**
+**Objection neutralizers near CTA (only those that are true of the offer):**
 - "No credit card required" (removes commitment fear)
 - "Cancel anytime" (removes lock-in fear)
 - "Free forever on the Starter plan" (removes financial risk)
@@ -50,12 +52,12 @@ Friction is anything that makes the reader hesitate before the action. Identify 
 - "Your data stays yours" (removes privacy fear)
 
 **Form length rules:**
-- Email capture: name + email max. Every additional field reduces conversion 10-20%.
+- Email capture: name + email max. Cut every field you do not need.
 - Demo request: company + name + email + one qualifying question max.
 - Purchase: pre-fill everything possible; never ask for information twice.
 
 **Commitment ladder:**
-Sequence micro-commitments before the big ask. A reader who clicks "See how it works" is more likely to click "Start trial" than one going cold from a landing page.
+Sequence micro-commitments before the big ask. For a cold reader, offer "See how it works" before "Start trial".
 
 ---
 
@@ -68,8 +70,8 @@ Real constraints the reader should know about:
 - Cohort closes / event date ("Closes April 18")
 - Actual inventory ("12 seats remaining in the April cohort")
 - Price change coming ("Current pricing through March 31")
-- Opportunity cost ("Every week you wait is a week your competitors aren't")
-- Seasonal relevance ("Q4 campaigns start now for most teams")
+- Cost of waiting ("Late filings carry a $50 penalty from May 1")
+- Seasonal relevance ("Order by December 12 for delivery before the holidays")
 
 ### Manipulative urgency (avoid)
 
@@ -96,7 +98,7 @@ The fold is the bottom edge of the visible screen before scrolling. Copy above t
 - H1: Specific benefit statement (not tagline)
 - Subhead: Who it's for and how it works (one sentence)
 - CTA: Primary action
-- Social proof: Logo strip or single strong number
+- Social proof: Logo strip or single strong number from the fact sheet
 
 **What does not belong above the fold:**
 - Long paragraphs explaining history or context
@@ -120,14 +122,14 @@ Social proof works best near the moment of uncertainty. Place it strategically, 
 
 **Social proof hierarchy (strongest to weakest):**
 1. Named customer quote with specific result and attribution (name, title, company)
-2. Specific metric with attribution ("Relay users save 6 hours/week" from Figma)
+2. Specific metric with attribution ("Relay saves our team 6 hours a week", Fernwick)
 3. Named customer quote without a specific result
 4. Logo strip of recognized names
 5. Aggregate number ("4,200 teams use Relay")
 6. Anonymous quote
 7. Star rating without context
 
-Always lead with the strongest proof you have. Don't bury your best testimonial on a "testimonials" page nobody visits.
+Always lead with the strongest proof in the fact sheet. If it has none, leave social proof out and return a `needs` item. Don't bury your best testimonial on a "testimonials" page nobody visits.
 
 ---
 

@@ -6,6 +6,8 @@ title: Cialdini's 6 Principles of Persuasion
 
 From Robert Cialdini's _Influence_. These are the psychological levers that move people from passive to active. Use them deliberately, not as a checklist.
 
+Examples are invented to show form. In real copy every name, number, quote and story comes from the brief's fact sheet; when it is not there, leave it out and return a needs item.
+
 **Rule:** One strong principle applied well beats three weak ones stacked together.
 
 ---
@@ -19,7 +21,7 @@ People feel obligated to return favors. Give something genuinely useful first.
 - Offer the useful tip or insight before asking for the action.
 - Use "you keep this regardless" language in guarantees or samples.
 
-**Example phrase:** "Here's the exact template we use for our own onboarding emails. Take it. Then if you want help implementing it, we're here."
+**Example phrase:** "This is the template we use for our own onboarding emails, free to copy. If you want help setting it up, reply to this email."
 
 **When to use:** Top of funnel, cold outreach, lead magnets, newsletters.
 
@@ -36,7 +38,7 @@ Once people take a small action or make a statement, they tend to follow through
 - Reference their prior action in follow-up copy ("You signed up for the trial because...").
 - Ask readers to identify themselves with a belief or behavior before presenting the offer.
 
-**Example phrase:** "You already know cold email works. You're here because your current approach isn't converting. Let's fix that."
+**Example phrase:** "You started your trial last week and imported your first contact list. The next step is your first campaign, which takes about 10 minutes."
 
 **When to use:** Email sequences (reference prior behavior), onboarding, re-engagement, upgrade prompts.
 
@@ -49,11 +51,12 @@ Once people take a small action or make a statement, they tend to follow through
 People look to others' choices and behaviors as signals of what to do, especially in uncertain situations.
 
 **How to apply:**
-- Use specific numbers, not vague claims: "4,200 teams" beats "thousands of users."
+- Use only proof that is in the fact sheet. If there is none, leave this principle out and return a `needs` item.
+- Use specific numbers: "4,200 teams" beats "thousands of users."
 - Quote customers with their name, title, and company visible. Anonymous testimonials have low credibility.
 - Show social proof near the moment of uncertainty (next to the CTA, next to the price, next to the risky decision).
 
-**Example phrase:** "Sarah Chen, Head of Marketing at Lattice: 'We cut our email production time in half. The first campaign we ran with Relay outperformed our previous best by 31%.'"
+**Example phrase:** "Sarah Chen, Head of Marketing at Fernwick: 'We cut our email production time in half. Our first campaign with Relay got 31% more replies than the one before it.'"
 
 **When to use:** Landing pages (near CTAs and price), email (when proposing something new), sales pages.
 
@@ -66,15 +69,15 @@ People look to others' choices and behaviors as signals of what to do, especiall
 People defer to credible experts. Demonstrated expertise moves faster than claimed expertise.
 
 **How to apply:**
-- Show credentials in context, not in a bio page nobody reads: "In 12 years writing launch emails, I've seen exactly two approaches that work..."
-- Cite third-party validation: research, press mentions, industry recognition.
-- Use specific, verifiable claims rather than self-description ("innovative leader" says nothing; "featured in Fast Company's 2025 Most Innovative Companies" says something).
+- Show credentials from the fact sheet in context, next to the advice they support: "I have written launch emails for software companies for 12 years."
+- Cite third-party validation (research, press mentions, industry recognition) only when the fact sheet has it.
+- Use specific, verifiable claims rather than self-description ("innovative leader" says nothing; the name, year and body of an award say something).
 
-**Example phrase:** "Harvard Business Review called this the most reliable predictor of cold email conversion. Here's how to use it."
+**Example phrase:** "Our founder ran the email desk at a national charity for 12 years. These are the checks she makes before every send."
 
 **When to use:** Thought leadership, case studies, anything where the reader hasn't heard of you, technical audiences who scrutinize claims.
 
-**When to avoid:** When the authority claim would feel performative or irrelevant to the audience. B2B tech buyers don't care about press mentions; they care about customer results.
+**When to avoid:** When the authority claim would feel performative or irrelevant to the audience. For B2B tech buyers, customer results usually matter more than press mentions.
 
 ---
 
@@ -84,10 +87,10 @@ People say yes to people they like. Likability comes from similarity, familiarit
 
 **How to apply:**
 - Write in a voice that matches how the reader actually talks, not how a brand wants to be perceived.
-- Use "we've been there" framing to signal shared experience with the reader's problem.
+- Mention shared experience with the reader's problem when the fact sheet records it.
 - Use the reader's language, not your internal terminology.
 
-**Example phrase:** "We spent four years doing this the hard way before we figured it out. We built Relay so you don't have to."
+**Example phrase:** "We ran a small newsletter team for four years and pasted every issue together by hand. Relay now does that part for us."
 
 **When to use:** Brand copy, newsletters, founder-voice emails, community-facing content.
 
@@ -100,7 +103,7 @@ People say yes to people they like. Likability comes from similarity, familiarit
 People value what's rare or disappearing. Real scarcity moves; manufactured scarcity destroys trust.
 
 **How to apply:**
-- Use genuine constraints: actual seat limits, real deadlines, true limited availability.
+- Use scarcity and urgency only when they are true: actual seat limits, real deadlines, true limited availability.
 - Be specific: "12 spots left" beats "limited availability."
 - Explain why the scarcity exists. Unexplained limits feel fake; explained limits feel real.
 
@@ -120,4 +123,4 @@ People value what's rare or disappearing. Real scarcity moves; manufactured scar
 | Reciprocity + Commitment | Nurture sequence arc | Email welcome sequences |
 | Scarcity + Social Proof | FOMO with evidence | Launch campaigns |
 | Liking + Commitment | Community building | Newsletter, brand voice |
-| Authority + Scarcity | Expert access feels rare | Cohort programs, consulting |
+| Authority + Scarcity | Real limits on an expert's time | Cohort programs, consulting |

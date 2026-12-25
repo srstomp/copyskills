@@ -1,7 +1,8 @@
 import { describe, expect, test } from 'bun:test';
-import { selectFramework, routeToDomain } from '../frameworks';
+import { DOMAIN_ROUTING, selectFramework, routeToDomain } from '../frameworks';
 import type { FrameworkSelection } from '../types';
 import { createLoader } from '../loader';
+import fs from 'fs';
 import path from 'path';
 
 describe('transactional email routing', () => {
@@ -54,7 +55,7 @@ describe('transactional email routing', () => {
   test.each([
     ['transactional', 'None', 'transactional.md'], ['newsletter', 'AIDA', 'aida.md'],
     ['welcome-sequence', 'BAB', 'bab.md'], ['onboarding-sequence', 'BAB', 'bab.md'],
-    ['cold-outreach', 'PAS', 'pas.md'], ['nurture-sequence', 'PAS', 'pas.md'],
+    ['cold-outreach', 'PAS', 'pas.md'], ['nurture-sequence', 'BAB', 'bab.md'],
     ['subject-line', '4Us', 'four-us.md'],
   ] as const)('explicit email type %s selects %s', (emailType, framework, file) => {
     // The explicit type wins over whatever the copy type string suggests.
@@ -198,10 +199,10 @@ describe('selectFramework - conversion-copy', () => {
     expect(result.path).toContain('fab.md');
   });
 
-  test("selectFramework('signup page', 'grow user base') returns PAS", () => {
+  test("selectFramework('signup page', 'grow user base') uses the signup reference, as conversion-copy says", () => {
     const result = selectFramework('signup page', 'grow user base');
-    expect(result.framework).toBe('PAS');
-    expect(result.path).toContain('pas.md');
+    expect(result.framework).toBe('None');
+    expect(result.path).toBe('conversion-copy/references/signup-flows.md');
   });
 
   test("selectFramework('checkout copy', 'reduce abandonment') returns FAB", () => {
@@ -692,5 +693,63 @@ describe('routeToDomain - commerce routing', () => {
     const result = selectFramework('product description', 'help buyers choose');
     expect(result.framework).toBe('None');
     expect(result.path).toBe('commerce-copy/references/product-pages.md');
+  });
+});
+
+describe('requests that used to fall through to the wrong skill', () => {
+  test.each([
+    ['about us page', 'commerce-copy'], ['brand page', 'commerce-copy'], ['brand story page', 'commerce-copy'],
+    ['product copy', 'commerce-copy'], ['Productbeschrijving', 'commerce-copy'], ['Produktbeschreibung', 'commerce-copy'],
+    ['nieuwsbrief', 'email-copy'], ['drip campaign', 'email-copy'],
+    ['newsletter signup form', 'conversion-copy'], ['paywall', 'conversion-copy'], ['upgrade prompt', 'conversion-copy'],
+    ['in-app message', 'ux-copy'], ['age gate', 'ux-copy'], ['form labels', 'ux-copy'], ['cookie banner', 'ux-copy'],
+    ['foutmelding', 'ux-copy'], ['Fehlermeldung', 'ux-copy'],
+    ['customer story', 'sales-copy'], ['tone of voice guide', 'brand-copy'],
+    ['campaign landing page', 'marketing-copy'], ['hero banner', 'marketing-copy'], ['brand voice', 'brand-copy'],
+    ['about us', 'commerce-copy'], ['Over ons', 'commerce-copy'], ['Über-uns-Seite', 'commerce-copy'],
+    ['H1 for a category', 'commerce-copy'], ['paywalls', 'conversion-copy'], ['welcome campaign', 'email-copy'],
+  ])('%s routes to %s', (copyType, domain) => {
+    expect(routeToDomain(copyType)).toBe(domain);
+  });
+
+  test.each([
+    ['blog post about using React', 'editorial-copy'], ['blog post about us', 'editorial-copy'],
+    ['email about using our API', 'email-copy'], ['email about our brand page', 'email-copy'],
+    ['LinkedIn post about user research', 'social-copy'], ['case study about US expansion', 'sales-copy'],
+    ['Newsletter über unsere Herbstkollektion', 'email-copy'], ['Blogpost über unsere Geschichte', 'editorial-copy'],
+    ['stage gate proposal', 'sales-copy'], ['blog post about in-app purchases', 'editorial-copy'],
+    ['LinkedIn post about alert fatigue', 'social-copy'], ['email about our new paywall', 'email-copy'],
+  ])('a keyword that is only the topic, or part of a word, does not win: %s routes to %s', (copyType, domain) => {
+    expect(routeToDomain(copyType)).toBe(domain);
+  });
+
+  test('no topic word beats a named format', () => {
+    const formats = {
+      'product description': 'commerce-copy', email: 'email-copy', nieuwsbrief: 'email-copy', tooltip: 'ux-copy',
+      'LinkedIn post': 'social-copy', 'blog post': 'editorial-copy', 'case study': 'sales-copy', tagline: 'brand-copy',
+      'pricing page': 'conversion-copy', 'landing page': 'marketing-copy', 'sales page': 'marketing-copy', homepage: 'marketing-copy',
+    };
+    const main = DOMAIN_ROUTING.findIndex(([keywords]) => keywords.includes('landing page'));
+    const topics = DOMAIN_ROUTING.slice(main + 1).flatMap(([keywords]) => keywords.map(keyword => keyword.replace(/^w:/, '')));
+    expect(topics).toContain('paywall');
+    const wrong = Object.entries(formats).flatMap(([format, domain]) => topics.flatMap(topic =>
+      [`${format} about ${topic}`, `${topic} ${format}`].filter(request => routeToDomain(request) !== domain)));
+    expect(wrong).toEqual([]);
+  });
+
+  test('nieuwsbrief gets the newsletter framework, not cold outreach', () => {
+    expect(selectFramework('nieuwsbrief', 'inform subscribers').path).toBe('persuasion-frameworks/references/aida.md');
+  });
+
+  test('a signup form gets the signup reference', () => {
+    const result = selectFramework('newsletter signup form', 'grow the list');
+    expect([result.framework, result.path]).toEqual(['None', 'conversion-copy/references/signup-flows.md']);
+  });
+
+  test('the copy-workflow routing table lists the same rows and keywords as the code', () => {
+    const skill = fs.readFileSync(path.resolve(__dirname, '../../../../skills/copy-workflow/SKILL.md'), 'utf-8');
+    const table = [...skill.matchAll(/^\| ("[^|]+") \| `([a-z-]+)` \|$/gmu)]
+      .map(([, keywords, domain]) => [[...keywords.matchAll(/"([^"]+)"/g)].map(match => match[1]), domain]);
+    expect(table).toEqual(DOMAIN_ROUTING.map(([keywords, domain]) => [keywords.map(keyword => keyword.replace(/^w:/, '')), domain]));
   });
 });

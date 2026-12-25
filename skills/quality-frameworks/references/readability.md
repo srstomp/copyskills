@@ -50,7 +50,7 @@ These are targets, not strict rules. The goal is variance, not a specific averag
 | Email (mobile) | 2-3 lines | Small screen; long blocks skip |
 | Landing page | 3-4 lines | High scan rate; readers look for headers |
 | Blog / editorial | 4-6 lines | Longer format allows more development |
-| Social (LinkedIn) | 1-2 lines | Algorithm favors short paragraphs with line breaks |
+| Social (LinkedIn) | 1-2 lines | Read on a phone; line breaks help scanning |
 | Sales page | 2-4 lines | Mix short (punchy) and medium (credibility) |
 
 **Hard rule:** Never more than 5 lines in any paragraph in marketing copy. Academic conventions don't apply here.
@@ -61,7 +61,7 @@ These are targets, not strict rules. The goal is variance, not a specific averag
 
 | Copy type | Target grade | Rationale |
 |-----------|-------------|-----------|
-| Email subject lines | 4-6 | Scanned in 2 seconds; simple wins |
+| Email subject lines | 4-6 | Scanned quickly; simple wins |
 | Email body | 6-8 | Conversational register |
 | Landing page hero | 6-7 | Immediate comprehension required |
 | Landing page body | 8-9 | More room for specifics |

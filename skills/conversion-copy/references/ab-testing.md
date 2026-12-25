@@ -6,6 +6,8 @@ title: A/B Testing Copy
 
 A/B testing for copy is not random variation. It is hypothesis-driven experimentation. Every variant you write should answer a specific question about why readers are or are not converting.
 
+Examples are invented to show form. In real copy every name, number, quote and story comes from the brief's fact sheet; when it is not there, leave it out and return a needs item.
+
 ---
 
 ## The Core Discipline: One Variable Per Test
@@ -43,7 +45,7 @@ Headline test:
 > If we change the homepage headline from "Project management for remote teams" to "Stop losing track of who owns what", we expect free trial signups to increase because the current headline describes the product category and the proposed variant names the specific pain that drives intent.
 
 CTA test:
-> If we change the CTA from "Start your free trial" to "Start my free trial", we expect CTA click-through rate to increase because first-person ownership language has outperformed second-person in multiple documented tests for comparable SaaS products.
+> If we change the CTA from "Start your free trial" to "Start my free trial", we expect CTA click-through rate to increase because first-person wording frames the click as the reader's own decision.
 
 Social proof test:
 > If we change the social proof below the hero from a logo strip to a single named customer quote with a specific metric, we expect demo request conversion to increase because the logo strip signals familiarity but not credibility, while a specific result quote answers the unstated objection "but does it actually work?"
@@ -57,7 +59,7 @@ Not all copy elements have the same leverage. Prioritize tests in order of funne
 ### High-leverage tests
 
 **Headlines**
-The headline is the highest-leverage single element on any page. A headline shift can move conversion 10-40% in either direction. Test:
+The headline is usually the first element to test, because it is the first thing most visitors read. Test:
 - Benefit-led vs. problem-led
 - Specific outcome vs. category statement
 - Question format vs. statement format
@@ -71,7 +73,7 @@ CTA copy is low-word, high-impact. Test:
 - Friction reducers as subtext ("No credit card required" present vs. absent)
 
 **Social proof type and placement**
-What proof you use and where you place it both affect conversion independently. Test:
+What proof you use and where you place it are separate variables. Use only proof the fact sheet has. Test:
 - Named quote with metric vs. logo strip
 - Proof placed below hero vs. proof placed adjacent to CTA
 - Aggregate number ("4,200 teams") vs. named customer story
@@ -100,7 +102,7 @@ On registration pages, field label wording and placeholder copy affect completio
 
 ### Test 1: SaaS trial page headline
 
-**Context:** 14-day trial signup page. Current headline is "Powerful analytics for growing teams." Conversion rate is below benchmark for the traffic source.
+**Context:** 14-day trial signup page. Current headline is "Powerful analytics for growing teams." Conversion rate is below the team's target.
 
 **Hypothesis:** If we change the headline from "Powerful analytics for growing teams" to "Know which campaigns are actually driving revenue", we expect trial signups to increase because "powerful analytics" is a category claim that every competitor makes, while the proposed variant names the specific decision the buyer is trying to make better.
 
@@ -122,13 +124,13 @@ Headline: Know which campaigns are actually driving revenue
 
 **Context:** In-app upgrade prompt shown when a free-tier user hits the project limit. Current CTA is "Upgrade your plan". Click-through to pricing page is low.
 
-**Hypothesis:** If we change the upgrade CTA from "Upgrade your plan" to "Unlock unlimited projects", we expect click-through to increase because "upgrade your plan" is process-focused (a thing the user has to do) while "unlock unlimited projects" is outcome-focused (the thing the user gets).
+**Hypothesis:** If we change the upgrade CTA from "Upgrade your plan" to "Get unlimited projects", we expect click-through to increase because "upgrade your plan" is process-focused (a thing the user has to do) while "get unlimited projects" is outcome-focused (the thing the user gets).
 
 **Variant A (control):**
 CTA: Upgrade your plan
 
 **Variant B (challenger):**
-CTA: Unlock unlimited projects
+CTA: Get unlimited projects
 
 **Variable tested:** CTA button label only. Surrounding copy, modal design, and pricing page unchanged.
 
@@ -146,7 +148,7 @@ CTA: Unlock unlimited projects
 Below hero: logo strip of 8 customer logos
 
 **Variant B (challenger):**
-Below hero: "We cut our reporting time by 60% in the first month. Now my team spends Mondays on analysis, not data wrangling." -- Jamie Okafor, Head of Analytics, Meridian
+Below hero: "We cut our reporting time by 60% in the first month. My team used to lose every Monday to cleaning data." (Jamie Okafor, Head of Analytics, Acme Corp)
 
 **Variable tested:** Social proof element type and content. Logo strip replaced by named quote. No other changes.
 

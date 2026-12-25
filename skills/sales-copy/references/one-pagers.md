@@ -2,11 +2,13 @@
 
 Structures, patterns, and examples for single-page sales documents.
 
+Examples are invented to show form. In real copy every name, number, quote and story comes from the brief's fact sheet; when it is not there, leave it out and return a needs item.
+
 ## The Core Constraint
 
 One page. One CTA. One decision.
 
-A one-pager fails when it tries to be a brochure. Every element on the page competes for attention. The job is to make the reader want to take one specific next step -- not to tell them everything about the product.
+A one-pager fails when it tries to be a brochure. Every element on the page competes for attention. The job is to make the reader want to take one specific next step, not to tell them everything about the product.
 
 Before drafting, identify the single action you want the reader to take. Every word either earns its place by moving the reader toward that action or it gets cut.
 
@@ -45,7 +47,7 @@ Write three benefits, each in one sentence. Three is the right number for a one-
 If you have a number, use it. "Cut onboarding from 3 weeks to 4 days" is a benefit with proof baked in. "Faster onboarding" is a benefit with nothing behind it.
 
 **4. Social proof (below benefits)**
-One piece of evidence that the claim is real. Options in order of strength:
+One piece of evidence from the fact sheet that the claim is real. If the sheet has none, leave this block out and return a `needs` item. Options in order of strength:
 
 - A named customer outcome with a specific metric: "Acme Corp cut time-to-productivity by 78% in the first quarter"
 - A recognizable logo or customer name with a short quote
@@ -79,7 +81,7 @@ The CTA should say what happens next, not what the product is.
 
 ### Cut
 - Company history or founding story
-- Awards and certifications (unless the buyer segment specifically cares -- compliance buyers sometimes do)
+- Awards and certifications (unless the buyer segment specifically cares, as compliance buyers sometimes do)
 - Feature lists longer than 3 items
 - More than one CTA
 - Anything that requires the reader to already understand your category
@@ -110,16 +112,16 @@ A reader should be able to get the headline, skim the three benefits, read the s
 
 **Target reader**: VP Engineering or Head of Engineering at a company scaling headcount
 
-**Headline**: "New engineers ship their first PR in 4 days. Not 3 weeks."
+**Headline**: "New engineers ship their first PR in 4 days, down from 3 weeks"
 
 **Subheadline**: "Onboarding automation for engineering teams scaling from 20 to 200."
 
 **Three benefits**:
-1. Automated setup means new hires hit their first milestone without waiting for IT tickets -- average time to first commit is 4.2 days across our customer base
-2. Onboarding checklists adapt to role and stack, so a frontend engineer and a data engineer get different paths -- not a one-size spreadsheet
+1. Automated setup means new hires hit their first milestone without waiting for IT tickets (average time to first commit is 4.2 days across our customer base)
+2. Onboarding checklists adapt to role and stack, so a frontend engineer and a data engineer each get their own path
 3. Managers get a live view of where each new hire is, without scheduling check-in calls
 
-**Social proof**: "We went from a 3-week onboarding process to 4 days. Senior engineers stopped losing Fridays to setup calls." -- VP Engineering, Acme Corp
+**Social proof**: "We went from a 3-week onboarding process to 4 days. Senior engineers stopped losing Fridays to setup calls." (VP Engineering, Acme Corp)
 
 **CTA**: "See a 10-minute walkthrough"
 
@@ -129,16 +131,16 @@ A reader should be able to get the headline, skim the three benefits, read the s
 
 **Target reader**: CRO or VP Sales at a B2B company with a mid-market or enterprise motion
 
-**Headline**: "Your CRM data is 3 weeks stale. Your forecasts show it."
+**Headline**: "Forecast revenue at 90%+ accuracy within two quarters"
 
-**Subheadline**: "Real-time revenue intelligence for sales teams that need accurate numbers to make decisions."
+**Subheadline**: "For B2B sales teams that forecast from CRM, billing, and finance data."
 
 **Three benefits**:
-1. Forecast accuracy improves to 90%+ within two quarters -- no more end-of-quarter surprises that force re-planning
+1. CRM data updates in real time, so forecasts hold and teams stop re-planning at quarter end
 2. RevOps teams eliminate an average of 18 hours per week of manual reconciliation between CRM, billing, and finance
 3. Pipeline hygiene enforced at point of entry, so managers stop chasing reps for updates
 
-**Social proof**: "We went from missing our forecast by 35% every quarter to hitting within 5%. Our board stopped asking for the manual backup." -- CFO, Series B SaaS company (150 employees)
+**Social proof**: "We went from missing our forecast by 35% every quarter to hitting within 5%. Our board stopped asking for the manual backup." (CFO, Series B SaaS company, 150 employees)
 
 **CTA**: "Get a custom pipeline health report"
 
@@ -152,9 +154,9 @@ Battle cards are a variant of the one-pager designed for internal sales rep use,
 
 **Their positioning**: How the competitor describes themselves (1-2 sentences, in their own words where possible)
 
-**Their real weaknesses**: 3 specific, defensible claims about where they fall short -- not generic ("they're slow", "they're expensive") but verifiable ("their implementation timeline averages 6-8 months based on G2 reviews; ours averages 6 weeks")
+**Their real weaknesses**: Up to 3 specific, defensible claims from the fact sheet about where they fall short: not generic ("they're slow", "they're expensive") but verifiable ("their own help center gives 6-8 months for implementation; ours averages 6 weeks")
 
-**Our differentiation**: 3 specific claims where you win, each tied to a proof point or customer evidence
+**Our differentiation**: Up to 3 specific claims where you win, each tied to a proof point or customer evidence in the fact sheet
 
 **Objection responses**: 2-3 specific objections a rep is likely to hear when competing with this vendor, with a recommended response for each
 

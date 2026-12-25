@@ -9,12 +9,14 @@ Quick-reference for writing headlines that stop readers. Covers pattern selectio
 
 ## Headline Type Guide
 
+Examples are invented to show form. A number in a real headline comes from the brief's fact sheet; without one, use a pattern that needs no number.
+
 | Type | When to use | Example |
 |------|-------------|---------|
-| Curiosity | Reader has the problem but doesn't know the solution exists | "The Mistake 94% of Email Marketers Make Before 9am" |
-| Benefit | Clear, direct value claim works for the audience | "Double Your Reply Rate in 7 Days" |
+| Curiosity | Reader has the problem but doesn't know the solution exists | "Why Your Welcome Email Lands in Promotions" |
+| Benefit | Clear, direct value claim works for the audience | "Close the Books in Two Days" |
 | How-to | Educational or instructional content, search-intent copy | "How to Write a Cold Email That Gets a Response" |
-| Number/List | Scannable content, specific and credible claims | "11 Subject Lines That Outperformed Our Control by 40%" |
+| Number/List | Scannable content, specific and credible claims | "11 Subject Lines We Tested Against Our Control" |
 | Question | Reader already feels the pain; headline names it | "Still Losing Customers at Checkout?" |
 | Command | Strong CTA context, short-form ad copy, buttons | "Stop Writing Bland Subject Lines" |
 

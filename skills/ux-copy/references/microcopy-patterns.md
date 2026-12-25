@@ -2,13 +2,15 @@
 
 Structural patterns, length rules, and before/after examples for buttons, form fields, tooltips, notifications, and confirmation dialogs.
 
+Examples are invented to show form. In real copy every name, number, quote and story comes from the brief's fact sheet; when it is not there, leave it out and return a needs item.
+
 ---
 
 ## Button Labels
 
 ### Pattern: verb + noun
 
-The most reliable button pattern is a verb paired with an object that names what will happen.
+The most reliable button pattern in English is a verb paired with an object that names what will happen. For other languages, follow the locale file.
 
 - "Save changes"
 - "Add team member"
@@ -19,14 +21,14 @@ Keep it to 2-4 words. Longer labels indicate the button is trying to do too much
 
 ### Destructive actions
 
-Destructive buttons must name the thing being destroyed. Vague labels create doubt and abandoned flows -- but they also create accidental deletions when users click without reading.
+Destructive buttons must name the thing being destroyed. Vague labels create doubt, and they lead to accidental deletions when users click without reading.
 
 - "Delete account" not "Delete"
 - "Remove member" not "Remove"
 - "Cancel subscription" not "Cancel"
 - "Discard changes" not "Discard"
 
-The word "Cancel" as a button label almost always means "close this dialog" -- not "cancel the subscription". Use it only for closing dialogs. Use "Cancel subscription" when that is the actual action.
+The word "Cancel" as a button label almost always means "close this dialog", not "cancel the subscription". Use it only for closing dialogs. Use "Cancel subscription" when that is the actual action.
 
 ### Common mistakes
 
@@ -54,7 +56,7 @@ Each label now tells the user what will happen, not just that something will hap
 
 ### Label patterns
 
-Labels sit above the field (never inside it). They are brief nouns or noun phrases -- not questions, not instructions.
+Labels sit above the field (never inside it). They are brief nouns or noun phrases, not questions or instructions.
 
 - "Email address" not "What is your email address?"
 - "Company name" not "Enter your company name"
@@ -84,7 +86,7 @@ Keep helper text to one sentence. Two sentences means the field design has a pro
 
 ### Required field indicators
 
-Use an asterisk (*) for required fields with a legend at the top of the form ("* Required"). Do not use "Optional" on every optional field -- it creates noise. Instead, mark only the few optional fields in a mostly-required form, or mark only required fields in a mostly-optional form. Match the annotation to the minority.
+Use an asterisk (*) for required fields with a legend at the top of the form ("* Required"). Do not use "Optional" on every optional field; it creates noise. Instead, mark only the few optional fields in a mostly-required form, or mark only required fields in a mostly-optional form. Match the annotation to the minority.
 
 ---
 
@@ -133,7 +135,7 @@ Tooltips should appear on hover after a short delay (200-400ms) to avoid trigger
 - Dismiss: manual dismiss or when the underlying issue is resolved
 - Length: one to two sentences; include a link or CTA if action is needed
 
-**Inline notifications** appear adjacent to the affected content -- inside a form, within a list item, or near a specific UI element.
+**Inline notifications** appear adjacent to the affected content: inside a form, within a list item, or near a specific UI element.
 - Use for: field-level errors, item-level warnings, contextual status
 - Dismiss: resolves when the user addresses the issue
 
@@ -154,7 +156,7 @@ Success toasts confirm the action the user just took:
 - "File uploaded"
 - "Team member removed"
 
-Name the action. Do not write "Success!" or "Done!" -- they are filler.
+Name the action. Do not write "Success!" or "Done!"; they are filler.
 
 ---
 
@@ -175,7 +177,7 @@ Do not add confirmation dialogs to reversible actions. If deleting a file sends 
 
 **Body:** State the consequence. One to two sentences. Be specific about what will be lost or changed.
 - "This will permanently delete all 47 files in the project. You cannot undo this."
-- "Sarah will lose access immediately and cannot be re-invited until you add her back manually."
+- "Sarah will lose access immediately. You can invite her again later."
 - "You will lose your Pro features on April 15. Your data will be retained for 30 days."
 
 **Action buttons:** Use specific verbs. Never "OK/Cancel".

@@ -5,7 +5,7 @@ description: Use when writing landing pages, ad copy (Google, Meta, LinkedIn ads
 
 # Marketing Copy
 
-Generates marketing copy from a brief using the correct persuasion framework, domain patterns, and mandatory de-slop pass. This skill runs a complete workflow -- it does not just list resources.
+Generates marketing copy from a brief using the correct persuasion framework, domain patterns, and mandatory de-slop pass. This skill runs a complete workflow; it does not only list resources.
 
 ## Copy Type Identification
 
@@ -80,22 +80,19 @@ Apply the framework steps to the brief. Use the domain reference for structural 
 - Follow the framework's stage sequence (e.g., Attention then Interest then Desire then Action for AIDA)
 - Apply section patterns and examples from the domain reference
 - Respect character limits if writing ads
-- Write in second person ("you"), use contractions, vary sentence length
+- In English, write in second person ("you"), use contractions and vary sentence length; for other languages follow the locale file
 
 Do not invent structure. The framework plus domain reference define the structure. Your job is to fill it with specifics from the brief.
 
 ### Step 5: De-slop pass
 
+**If `copy-workflow` called this skill:** skip this step and Step 6. Return the draft with a list of this skill's own checks that apply to it: the numbered checks in this step, if there are any, and those in Step 6 after the first three. The workflow runs its own de-slop pass first and then these checks, once, on the rewritten text.
+
 Load `../quality-frameworks/references/anti-slop.md`.
 
 Load `../quality-frameworks/references/locales/<language>.md` for the copy's language as well (`en`, `nl` or `de`).
 
-Run the de-slop pass described in the anti-slop reference on every part of the draft:
-1. Mark every tell from sections A to F, strongest first.
-2. Rewrite each flagged passage. Keep every fact; add none that is not in the brief's fact sheet. If a sentence is generic and the brief has no true detail for it, write a plainer sentence or cut it.
-3. Check the rewrite against the brief: no fact dropped, changed or added.
-4. Do the native read described in the anti-slop reference: one sentence at a time, as a native editor of the copy's language.
-5. If the `copydoc` CLI is available, run `copydoc lint <file> --locale <locale>` and fix every error.
+Run all five steps of the de-slop pass in the anti-slop reference on every part of the draft. The native read goes to a separate agent whenever you can start one. A generic sentence with no true detail behind it gets plainer or goes; never add a fact to make it specific.
 
 Do not consider the draft done until every flag is resolved.
 
@@ -103,7 +100,7 @@ Do not consider the draft done until every flag is resolved.
 
 Check the draft. Each check passes or fails; do not score your own draft.
 1. **Facts.** Every factual claim comes from the brief's fact sheet. No contested fact is stated.
-2. **Brief.** Every deliverable is present and within its length or character limits; goal, audience and CTA are addressed.
+2. **Brief.** Every deliverable is present and within its length or character limits; goal, audience and CTA are addressed. Count lengths as "Counting lengths" in the anti-slop reference describes; do not estimate.
 3. **Tells.** A careful native reader could not point at a sentence and say a model wrote it.
 4. For headlines and ad copy, at least 3 of the 4Us (from `../quality-frameworks/references/four-us.md`) are met.
 

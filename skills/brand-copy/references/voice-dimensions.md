@@ -6,6 +6,8 @@ title: Voice Dimensions Reference
 
 Use this file when drafting a voice profile. It provides the tone spectrums, personality mapping process, and example profiles to work from.
 
+Examples are invented to show form. In real copy every name, number, quote and story comes from the brief's fact sheet; when it is not there, leave it out and return a needs item.
+
 ---
 
 ## Voice vs. Tone: The Critical Distinction
@@ -34,7 +36,7 @@ Every brand voice sits somewhere on each of these spectrums. Placing a brand pre
 | Warmth | Cool/Professional | Warm/Friendly | Personal address, empathy signals, relational language |
 | Authority | Peer | Expert | How the brand positions relative to the reader |
 
-A brand does not need to occupy a single point on each spectrum. Some brands are technically complex but casually delivered. Some are warm and also authoritative. The combination is the voice.
+A brand does not need to sit at the same end of every spectrum. Some brands are technically complex but casually delivered. Some are warm and also authoritative. The combination is the voice.
 
 ### How to place a brand on the spectrums
 
@@ -70,14 +72,14 @@ Trait categories to draw from:
 
 ---
 
-## How to Define a Voice in 5-7 Attributes
+## How to Define a Voice in 3-5 Attributes
 
 A usable voice attribute has four components:
 
-1. **Name** -- the trait in 1-4 words
-2. **Definition** -- one sentence: what this means for how the brand writes
-3. **This** -- a short example sentence that demonstrates the trait in action
-4. **Not that** -- a short example sentence that shows what the brand avoids
+1. **Name**: the trait in 1-4 words
+2. **Definition**: one sentence on what this means for how the brand writes
+3. **This**: a short example sentence that demonstrates the trait in action
+4. **Not that**: a short example sentence that shows what the brand avoids
 
 The this/not-that pair is more valuable than the definition. Definitions describe a quality. This/not-that pairs constrain a behavior.
 
@@ -89,22 +91,24 @@ This: [Example sentence]
 Not that: [Example sentence showing what to avoid]
 ```
 
-Number of attributes: 5-7 for a full voice profile. 3 is the minimum for a usable document.
+Number of attributes: 3-5, one per trait chosen above.
 
 ---
 
 ## Example Voice Profiles
 
-These are illustrative examples, not brand endorsements. Use them to calibrate what a usable voice profile looks like.
+These are illustrative examples. Use them to calibrate what a usable voice profile looks like.
 
-### Example A: Casual Expert (Mailchimp-style)
+### Example A: Casual Expert (email marketing tool)
 
-**Voice overview:** Smart, a little funny, always on the reader's side. The voice of the knowledgeable friend who works in marketing, not the consultant who charges by the hour.
+**Voice overview:** Smart and a little funny, always on the reader's side. Sounds like a friend who works in marketing and has time to explain.
 
 **Tone spectrums:**
 - Register: Casual
 - Gravity: Playful (but not flippant when something matters)
 - Complexity: Accessible (jargon-free; explains everything)
+- Posture: Slightly irreverent
+- Energy: Slightly energetic
 - Warmth: Warm
 - Authority: Peer (knows more, but sits alongside the reader)
 
@@ -127,15 +131,17 @@ Not that: "Amazing! You've taken the first step on your email marketing journey!
 
 ---
 
-### Example B: Precise Professional (Stripe-style)
+### Example B: Precise Professional (payments API)
 
-**Voice overview:** Technically authoritative, respects the reader's intelligence, and treats clarity as a form of respect. Never chatty. Never cold.
+**Voice overview:** Technically authoritative and clear, because the reader is an expert with work to do. Leaves out small talk and stays courteous.
 
 **Tone spectrums:**
-- Register: Formal-leaning, but not stiff
+- Register: Slightly formal
 - Gravity: Serious
 - Complexity: Technical (assumes developer audience)
-- Warmth: Cool to neutral
+- Posture: Respectful
+- Energy: Calm
+- Warmth: Slightly cool
 - Authority: Expert (and the reader expects that)
 
 **Attributes:**

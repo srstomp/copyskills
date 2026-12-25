@@ -2,6 +2,8 @@
 
 Types, patterns, and examples for first-use, no-results, error, and cleared empty states.
 
+Examples are invented to show form. In real copy every name, number, quote and story comes from the brief's fact sheet; when it is not there, leave it out and return a needs item.
+
 ---
 
 ## Empty State Types
@@ -116,7 +118,7 @@ Do not write "An error occurred." It describes nothing. Do not write "Our engine
 
 **After:**
 - Headline: "We could not load your files"
-- Body: "This is on our end, not yours. Refresh the page to try again."
+- Body: "This is a problem on our end. Refresh the page to try again."
 - CTA: "Refresh"
 - Secondary: "Contact support" (linked)
 
@@ -124,7 +126,7 @@ Do not write "An error occurred." It describes nothing. Do not write "Our engine
 
 ## Cleared Empty State
 
-When a user deletes all items in a list or clears a space themselves, the empty state should confirm the action and prompt the next step. They are not stuck -- they chose to be here.
+When a user deletes all items in a list or clears a space themselves, the empty state should confirm the action and prompt the next step. They are not stuck; they chose to be here.
 
 ### Pattern: confirm the action, enable next step
 
@@ -166,7 +168,7 @@ Illustrations are often part of empty states. When they are:
 
 ### Example 3: Error (project loading failure)
 - Headline: "We could not load this project"
-- Body: "Refresh the page to try again. If the problem continues, your project data is safe."
+- Body: "Refresh the page to try again. If the problem continues, contact support."
 - CTA: "Refresh page"
 - Secondary: "Contact support"
 

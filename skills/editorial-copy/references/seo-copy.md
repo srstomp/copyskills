@@ -2,6 +2,8 @@
 
 Structural and optimization patterns for SEO-driven content. Load this file when drafting `seo-content` copy types.
 
+Examples are invented to show form. In real copy every name, number, quote and story comes from the brief's fact sheet; when it is not there, leave it out and return a needs item.
+
 ## Table of Contents
 
 1. Search Intent Mapping
@@ -22,7 +24,7 @@ Search intent is the primary signal. Identify what the searcher actually wants b
 | Commercial | To research before buying | Comparison, review, best-of list | "best X for Y", "X vs Y" |
 | Transactional | To buy, sign up, or download | Product page, landing page, sign-up | "buy X", "X free trial" |
 
-Matching intent matters more than keyword density. A 2,000-word educational article will not rank for a transactional query no matter how well-optimized it is.
+Matching intent matters more than keyword density. A 2,000-word educational article is unlikely to rank for a transactional query, however well-optimized it is.
 
 Before writing: check the SERP. What format dominates? What stage of the buying process is the searcher in? Write the content that matches what is already ranking. Deviation from prevailing format requires exceptional content and significant domain authority to overcome.
 
@@ -43,11 +45,11 @@ Secondary keywords should appear in body copy where they fit naturally. Do not f
 
 ### Density
 
-Target: 1-2% for the primary keyword. Use this as a ceiling, not a target. Write the content first, then check frequency. If the keyword appears 4 times in 1,000 words, add it where it genuinely fits. If it appears 25 times, remove redundant mentions.
+Treat 1-2% for the primary keyword as a ceiling. Write the content first, then check frequency. If the keyword appears 25 times in 1,000 words, remove redundant mentions.
 
 ### Semantic keywords
 
-Use related terms and natural variants rather than repeating the exact primary keyword. "Cold email" -- also use: "cold outreach", "prospecting emails", "outbound email". Semantic richness signals topical authority more reliably than exact-match repetition.
+Use related terms and natural variants rather than repeating the exact primary keyword. For "cold email", also use "cold outreach", "prospecting emails" and "outbound email".
 
 ## 3. Heading Hierarchy
 
@@ -63,17 +65,17 @@ Use related terms and natural variants rather than repeating the exact primary k
 
 ## 4. Meta Descriptions
 
-The meta description does not affect rankings. It affects click-through rate from the SERP. Treat it as ad copy for the page.
+The meta description does not affect rankings. It affects click-through rate from the SERP. Tell the searcher what the page holds.
 
-**Length:** 150-160 characters. Google truncates at roughly 160; mobile truncates around 120. Front-load the important information.
+**Length:** 120-155 characters. Search engines cut by pixel width, and anything over 160 is cut off. Front-load the important information.
 
-**What to include:** (1) the primary keyword naturally placed, (2) a clear statement of what the page delivers, (3) a CTA or implicit reason to click.
+**What to include:** (1) the primary keyword naturally placed, (2) a clear statement of what the page delivers, (3) a specific detail that gives a reason to click. No stock call to action ("Free guide inside", "Read more!").
 
-> Good example (152 chars): "Learn how to write cold emails that get replies. Practical templates, subject line formulas, and the one mistake most senders make. Free guide inside."
+> Good example (146 chars): "How to write a cold email that gets a reply: a four-part structure, subject lines under 40 characters, and three complete example emails to adapt."
 
-> Weak example: "In this comprehensive guide, we will explore the various strategies and techniques that professionals use to write effective cold emails in today's competitive business landscape." -- 180 characters, vague, passive voice, no CTA.
+> Weak example: "In this comprehensive guide, we will explore the various strategies and techniques that professionals use to write effective cold emails in today's competitive business landscape." (179 characters, and nothing about what the page contains.)
 
-Every page needs a unique meta description. Do not auto-generate from the first 160 characters of body copy.
+Every page needs a unique meta description. Do not auto-generate from the opening of the body copy.
 
 ## 5. Internal Linking
 
@@ -83,11 +85,11 @@ Every page needs a unique meta description. Do not auto-generate from the first 
 
 **Link placement:** Place the most important conversion link early in the post. 2-5 internal links per 1,000 words is a reasonable range. Do not cluster them in one section.
 
-**Anchor text:** Use descriptive, keyword-adjacent anchor text. Vary it; exact-match anchors used repeatedly trigger over-optimization signals. "Read our guide to cold email subject lines" beats "click here" and beats "cold email subject lines" used five times.
+**Anchor text:** Use descriptive, keyword-adjacent anchor text. Vary it; exact-match anchors used repeatedly look manipulative. "Read our guide to cold email subject lines" beats "click here" and beats "cold email subject lines" used five times.
 
 ## 6. Over-Optimization Warning
 
-SEO copy that reads like SEO copy fails twice: it alienates readers and triggers algorithmic demotion.
+SEO copy that reads like SEO copy fails twice: it alienates readers and can rank worse for it.
 
 Signs of over-optimization:
 - The primary keyword appears in every other sentence
@@ -98,4 +100,4 @@ Signs of over-optimization:
 
 The test: read the draft aloud. Awkward phrasing or keyword repetition that you notice will be noticed by every reader.
 
-Fix: write for a reader. Audit for keywords after. Add where they fit. Remove forced mentions. Google's Helpful Content guidance is explicit: content written primarily for search engines, not humans, is downgraded. The optimization ceiling is always human readability.
+Fix: write for a reader. Audit for keywords after. Add where they fit. Remove forced mentions. Google's own guidance is to write for people first, and warns against content made primarily to attract search visits. The optimization ceiling is always human readability.

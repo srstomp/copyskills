@@ -5,7 +5,7 @@ description: "Use when writing user interface or in-product text: microcopy, but
 
 # UX Copy
 
-Generates UX copy from a brief using clarity principles, domain patterns, and a mandatory de-slop pass. This skill runs a complete workflow -- it does not just list resources.
+Generates UX copy from a brief using clarity principles, domain patterns, and a mandatory de-slop pass. This skill runs a complete workflow; it does not only list resources.
 
 ## Overview
 
@@ -36,7 +36,7 @@ UX copy does not use persuasion frameworks. It uses these four principles instea
 
 ### 1. Clarity over cleverness
 
-Reference: `../quality-frameworks/references/four-cs.md` -- weight the "Clear" dimension highest for all UX copy.
+Reference: `../quality-frameworks/references/four-cs.md`. Weight the "Clear" dimension highest for all UX copy.
 
 A clever button label that makes users pause is a broken button label. A tooltip that requires two reads failed on the first. Write to the reading level of someone who is mid-task and slightly impatient.
 
@@ -46,13 +46,13 @@ A clever button label that makes users pause is a broken button label. A tooltip
 
 ### 2. Action-oriented language
 
-Verb-first construction is the default for interactive elements.
+Verb-first construction is the default for interactive elements in English. Other languages have their own order (Dutch and German buttons put the infinitive last: "Wijzigingen opslaan"); follow the locale file.
 
 - Buttons: "Save changes" not "Changes will be saved"
 - CTAs: "Add your first project" not "Get started"
-- Destructive actions: name the action specifically -- "Delete account" not "Delete" -- so users know exactly what they are confirming
+- Destructive actions: name the action specifically ("Delete account", not "Delete") so users know exactly what they are confirming
 
-The verb anchors the user's mental model. Noun-first or passive constructions slow comprehension and increase error rates.
+A button that names its action tells the user what will happen before they press it.
 
 ### 3. Empathy in error states
 
@@ -109,28 +109,27 @@ Read the reference before drafting. It contains before/after examples, structura
 
 Apply the UX principles to the brief. Use the domain reference for structural patterns, length guidelines, and examples.
 
-- Follow the verb-first construction for all interactive elements
+- Name the action in every interactive element (verb-first in English)
 - Respect length constraints (buttons: 2-4 words; tooltips: under 150 chars; error messages: 1-3 sentences)
-- Write in second person where appropriate; use active voice throughout
+- Address the user as the locale file says ("you" in English); use active voice throughout
 - Match the tone to the moment: errors are calm and direct, success states can be warm, onboarding is encouraging but not patronizing
 
 Do not invent structure. The principles plus domain reference define the structure. Your job is to apply them to the specific product, user, and moment in the brief.
 
 ### Step 5: De-slop pass
 
+**If `copy-workflow` called this skill:** skip this step and Step 6. Return the draft with a list of this skill's own checks that apply to it: the numbered checks in this step, if there are any, and those in Step 6 after the first three. The workflow runs its own de-slop pass first and then these checks, once, on the rewritten text.
+
 Load `../quality-frameworks/references/anti-slop.md`.
 
 Load `../quality-frameworks/references/locales/<language>.md` for the copy's language as well (`en`, `nl` or `de`).
 
-Run the de-slop pass described in the anti-slop reference on every part of the draft:
-1. Mark every tell from sections A to F, strongest first.
-2. Rewrite each flagged passage. Keep every fact; add none that is not in the brief's fact sheet. If a sentence is generic and the brief has no true detail for it, write a plainer sentence or cut it.
-3. Check the rewrite against the brief: no fact dropped, changed or added.
-4. Do the native read described in the anti-slop reference: one sentence at a time, as a native editor of the copy's language.
-5. If the `copydoc` CLI is available, run `copydoc lint <file> --locale <locale>` and fix every error.
-5. Check for filler words that pad without adding meaning: "simply", "just", "easy", "quickly". Remove them.
-6. Check for passive voice. UX copy is almost never passive. Rewrite any passive constructions.
-7. For error messages specifically: check that the message does not blame the user. "You entered an invalid email" blames the user. "This email address is not valid" describes the state.
+Run all five steps of the de-slop pass in the anti-slop reference on every part of the draft. The native read goes to a separate agent whenever you can start one. A generic sentence with no true detail behind it gets plainer or goes; never add a fact to make it specific.
+
+Then, for this copy type:
+1. Check for filler words that pad without adding meaning: "simply", "just", "easy", "quickly". Remove them.
+2. Check for passive voice. UX copy is almost never passive. Rewrite any passive constructions.
+3. For error messages specifically: check that the message does not blame the user. "You entered an invalid email" blames the user. "This email address is not valid" describes the state.
 
 Do not consider the draft done until every flag is resolved.
 
@@ -138,7 +137,7 @@ Do not consider the draft done until every flag is resolved.
 
 Check the draft. Each check passes or fails; do not score your own draft.
 1. **Facts.** Every factual claim comes from the brief's fact sheet. No contested fact is stated.
-2. **Brief.** Every deliverable is present and within its length or character limits; goal, audience and CTA are addressed.
+2. **Brief.** Every deliverable is present and within its length or character limits; goal, audience and CTA are addressed. Count lengths as "Counting lengths" in the anti-slop reference describes; do not estimate.
 3. **Tells.** A careful native reader could not point at a sentence and say a model wrote it.
 4. **Clarity.** A user meeting this copy in the moment knows what is happening and what to do next. Clarity is the primary quality signal for UX copy.
 5. **Empathy.** Error and onboarding copy does not blame, scold or talk down to the user.

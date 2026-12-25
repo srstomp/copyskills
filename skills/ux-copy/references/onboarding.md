@@ -2,6 +2,8 @@
 
 Flow types, copy patterns, and examples for welcome screens, setup wizards, feature discovery, and progressive disclosure.
 
+Examples are invented to show form. In real copy every name, number, quote and story comes from the brief's fact sheet; when it is not there, leave it out and return a needs item.
+
 ---
 
 ## Onboarding Flow Types
@@ -17,7 +19,7 @@ Flow types, copy patterns, and examples for welcome screens, setup wizards, feat
 
 ## Welcome Screen Copy
 
-The welcome screen is not a product tour. It is a handshake. Users just signed up -- they believe in the product enough to give you their email. Do not spend this moment on features. Spend it on what they are about to be able to do.
+The welcome screen is a handshake; leave the product tour out of it. Users just signed up. They believe in the product enough to give you their email. Do not spend this moment on features. Spend it on what they are about to be able to do.
 
 ### Headline
 
@@ -45,7 +47,7 @@ The CTA on a welcome screen is the first action you want the user to take. Make 
 - "Connect your calendar" beats "Set up your account"
 - "Invite your team" beats "Continue"
 
-If the user needs to complete setup before using the product, name the setup step -- do not say "Let's go."
+If the user needs to complete setup before using the product, name the setup step. Do not say "Let's go."
 
 ### Before/after: welcome screen
 
@@ -69,20 +71,20 @@ Setup wizards exist because the product cannot deliver value without some config
 
 ### Step titles
 
-Step titles state the outcome of completing the step, not the action itself.
+Step titles name the action the user takes, in plain words.
 
 - "Connect your tools" not "Step 2: Integrations"
-- "Add your team" not "Invite members"
+- "Add your team" not "Step 3: Members"
 - "Set your notifications" not "Preferences"
 
 ### Step descriptions
 
-One to two sentences. State what completing this step enables. Do not explain the UI -- the UI should explain itself.
+One to two sentences. State what completing this step enables. Do not explain the UI; the UI should explain itself.
 
 - "Connect Slack to get notified when your teammates comment or complete tasks."
 - "Add up to 5 team members now. You can always add more later."
 
-The phrase "You can always add more later" is high-value for reducing wizard drop-off. It removes the pressure to get everything right on the first attempt.
+The phrase "You can always add more later" removes the pressure to get everything right on the first attempt.
 
 ### Progress indicators
 
@@ -92,7 +94,7 @@ Keep wizards to 5 steps or fewer. If the flow requires more, look for steps to s
 
 ### Skip and back options
 
-Always offer a skip option for optional steps. Label it "Skip for now" not just "Skip" -- the qualifier "for now" signals that skipping is acceptable and recoverable.
+Always offer a skip option for optional steps. Label it "Skip for now" not just "Skip". The qualifier "for now" signals that skipping is acceptable and recoverable.
 
 Offer a back option on every step except the first. Users who feel trapped drop out.
 
@@ -107,7 +109,7 @@ Coach marks are overlays or highlighted tooltips that draw attention to specific
 - A critical feature is consistently overlooked (use analytics to confirm before adding a coach mark)
 - The feature's icon or label alone does not communicate its value
 
-They are not appropriate as a default product tour for new users -- most users dismiss unsolicited tours without reading them.
+They are not appropriate as a default product tour for new users, who did not ask for one.
 
 ### Coach mark copy
 
@@ -132,9 +134,9 @@ Do not write "Did you know...?" as a coach mark opener. It reads as a trivia que
 
 Contextual prompts appear at the moment a user could benefit from a feature, triggered by behavior. They are less interruptive than coach marks because they appear only when the user is already doing the relevant thing.
 
-Example: a user is creating their third task manually. The prompt appears: "You create a lot of tasks. Import a task list to add them all at once."
+Example: a user has just created their third task manually. The prompt appears: "You have added three tasks by hand. You can add the rest at once from a list." The CTA: "Import tasks".
 
-Copy pattern: "[Observation about what they are doing]. [Feature that makes it easier]. [One-word CTA]."
+Copy pattern: "[Observation about what they are doing]. [Feature that makes it easier]. [Verb + noun CTA]."
 
 ---
 
@@ -172,14 +174,14 @@ Do not hold users on a celebration screen for more than 3 seconds. Auto-advance 
 
 **Screen 2: Create project**
 - Step title: "Name your project"
-- Description: "Keep it simple -- you can rename it anytime."
+- Description: "Keep it simple. You can rename it anytime."
 - Field label: "Project name"
 - Placeholder: "e.g., Website redesign, Q3 launch"
 - CTA: "Create project"
 
 **Screen 3: Invite team**
 - Step title: "Add your team"
-- Description: "Projects work best with at least one other person. Add up to 5 teammates now."
+- Description: "Teammates can see the project and add their own tasks. Add up to 5 now."
 - Field label: "Email addresses"
 - Placeholder: "colleague@company.com"
 - CTA: "Send invitations"

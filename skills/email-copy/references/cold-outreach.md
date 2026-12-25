@@ -2,6 +2,8 @@
 
 Structures, patterns, and examples for cold outreach and follow-up sequences.
 
+Examples are invented to show form. In real copy every name, number, quote and story comes from the brief's fact sheet; when it is not there, leave it out and return a needs item.
+
 ## The Core Constraint
 
 Cold outreach has no goodwill budget. The recipient did not ask for this email. You have roughly one sentence to give them a reason to keep reading.
@@ -15,16 +17,16 @@ That sentence cannot be about you.
 Four components. Keep total length under 150 words. Plain text only.
 
 ### 1. Personalization hook (1 sentence)
-A specific observation about the recipient, their company, their recent work, or something they said publicly. Not a compliment. An observation.
+A specific observation about the recipient, their company, their recent work, or something they said publicly. Not a compliment. An observation. If the brief has none, open with the problem and return a `needs` item.
 
-- "Saw the piece you published on why enterprise sales cycles keep getting longer -- you're the second founder I've heard frame it that way."
-- "Noticed you just opened a Denver office. Guessing hiring is the thing keeping you up right now."
-- "Your rebrand landed well. The positioning shifted pretty meaningfully from last year."
+- "Your piece on why enterprise sales cycles keep getting longer puts the delay in legal review, after the buyer has already said yes."
+- "Noticed you just opened a Denver office and have six roles listed there."
+- "Your new homepage leads with compliance. Last year's led with speed."
 
 The hook must be specific enough that it could not have been sent to 1,000 people. If you could swap in another company name and the sentence still works, it is not specific enough.
 
 ### 2. Pain or insight (1-2 sentences)
-Name a problem that someone in their role, at a company their size, at their stage, typically has. Or share a finding that reframes how they think about a problem they already know they have.
+Name a problem that someone in their role, at a company their size, at their stage, typically has. Or share a finding from the brief that reframes how they think about a problem they already know they have.
 
 Do not introduce your product yet.
 
@@ -34,9 +36,9 @@ One sentence connecting the problem or insight to what you do. No buzzwords. No 
 ### 4. Soft CTA (1 sentence)
 Ask for a small commitment. Not a 45-minute call. Not a demo. Something that costs them nothing.
 
-- "Would it be useful if I sent over how [Company X] handled this?"
+- "Would it be useful if I sent over a sample scorecard?"
 - "Worth a quick call this week to see if it's relevant?"
-- "Happy to share what we've seen work at similar companies if you want to take a look."
+- "Happy to send the interview template if you want to take a look."
 
 Do not ask for the sale in a cold email.
 
@@ -44,46 +46,46 @@ Do not ask for the sale in a cold email.
 
 ## What Not to Do
 
-**Long intros**: "My name is [Name] and I work at [Company] and we help companies like yours..." -- Delete everything before the first piece of value.
+**Long intros**: "My name is [Name] and I work at [Company] and we help companies like yours..." Delete everything before the first piece of value.
 
-**Generic openings**: "I hope you're doing well." / "Congrats on the recent funding!" (without anything specific to say about it) / "I came across your profile and was impressed." -- These signal template. Delete.
+**Generic openings**: "I hope you're doing well." / "Congrats on the recent funding!" (without anything specific to say about it) / "I came across your profile and was impressed." These signal template. Delete.
 
-**Multiple CTAs**: "We could set up a demo, or if you'd prefer I can send a case study, or maybe a quick intro call?" -- Pick one.
+**Multiple CTAs**: "We could set up a demo, or if you'd prefer I can send a case study, or maybe a quick intro call?" Pick one.
 
-**Attachment-heavy emails**: Do not attach a PDF, deck, or one-pager to a cold email. They kill deliverability and signal spam.
+**Attachment-heavy emails**: Do not attach a PDF, deck, or one-pager to a cold email. They can hurt deliverability and read as spam.
 
 **The feature dump**: listing what your product does instead of naming the problem it solves.
 
-**The passive ask**: "Let me know if you're ever interested." -- This is not a CTA. It gives the recipient no reason to respond now.
+**The passive ask**: "Let me know if you're ever interested." This is not a CTA. It gives the recipient no reason to respond now.
 
 ---
 
 ## Follow-Up Sequence (3-touch)
 
 ### Touch 2: Value-add (3-5 days after touch 1)
-Do not follow up with "just checking in." Send something useful.
+Do not follow up with "just checking in." Send something useful from the brief.
 
 - A relevant article or data point
-- A brief case study (2-3 sentences, not an attachment)
-- A short insight about their industry or a shift you've noticed
+- A brief case study from the fact sheet (2-3 sentences, not an attachment)
+- A short insight about their industry
 
 The implicit message: this person sends things worth reading.
 
 Length: 60-80 words.
 
 ### Touch 3: Social proof (5-7 days after touch 2)
-Name a customer they would recognize (with permission), or describe a situation similar to theirs with a specific outcome.
+Name a customer from the fact sheet they would recognize (with permission), and the outcome the sheet gives. If the sheet has no customer, send another value-add and return a `needs` item.
 
-"We just wrapped a project with [Company] -- they were dealing with exactly the [problem]. Happy to share how it turned out."
+"Tallgrass Freight was also losing candidates between the final interview and the offer. They now send the offer within a day. Happy to share how they set it up."
 
 Length: 60-80 words.
 
 ### Touch 4: Breakup (5-7 days after touch 3)
 Short. Direct. Give them an easy out.
 
-"I'll stop reaching out after this one. If the timing is ever right, I'm easy to find. And if I've missed the mark on what you're dealing with, let me know -- I'd rather know than guess."
+"This is my last email about this. If hiring picks up later in the year, reply here and I'll take it from there. If I misread what you're dealing with, I'd like to hear that too."
 
-This email often gets responses. The lack of pressure is the hook.
+The lack of pressure is what makes it easy to answer.
 
 ---
 
@@ -104,25 +106,25 @@ This email often gets responses. The lack of pressure is the hook.
 - New office or market expansion: signals scaling challenges
 - Product launch: signals they are investing in a new bet
 
-Trigger events are the highest-signal personalization hooks. Act on them within 1-2 weeks of the event. Stale trigger events read as lazy research.
+Trigger events are strong personalization hooks. Act on them within 1-2 weeks of the event. Stale trigger events read as lazy research.
 
 ---
 
 ## Example Cold Emails
 
-These are complete, send-ready examples. They are written for a B2B SaaS company that helps mid-market companies reduce time-to-hire for engineering roles.
+These are complete examples, written for a fictional company that runs first-round technical screens for mid-market engineering teams.
 
 ### Example 1: Trigger-event-based (new funding)
 
 **Subject:** your Series B and engineering hiring
 
-You just closed a $22M round -- congrats. Guessing the next 12 months are going to be heavy on engineering headcount.
+You closed a $22M Series B last week and have 11 engineering roles open.
 
-Most companies at your stage find that their recruiting process, which was fine at 20 engineers, starts grinding at 50. Screening volume spikes, the hiring bar gets inconsistent, and senior engineers start spending 4-5 hours a week in interviews instead of building.
+A recruiting process that was fine at 20 engineers can start grinding at 50. There are more candidates to screen, and the senior engineers who do the screening lose the time they would have spent building.
 
-We help teams get from "open req" to "offer signed" faster without pulling eng out of product work. Worth seeing if it's relevant to what you're building?
+We run first-round technical screens, so your engineers only meet the finalists. Would it be useful if I sent over a sample scorecard?
 
-[Name]
+Maya
 
 ---
 
@@ -130,13 +132,13 @@ We help teams get from "open req" to "offer signed" faster without pulling eng o
 
 **Subject:** engineering hiring at your scale
 
-Saw that Acme added 14 engineering roles in Q1. That kind of ramp usually means interview load is becoming a real drag on the team.
+Saw that Acme added 14 engineering roles in Q1. With that many open at once, interviews start to crowd out the team's own roadmap.
 
-We work with VP Engs at companies your size who are trying to keep hiring quality high without burning out the people doing the hiring. Most are spending 6-8 hours per week per open role on screening alone.
+We run first-round technical screens for VP Engs who want to keep hiring quality high without burning out the people doing the hiring. Your team writes the scorecard and interviews the finalists.
 
-Happy to share what we've seen work at similar companies if that's worth 20 minutes.
+Happy to send a recorded sample screen if you'd like to see how one goes.
 
-[Name]
+Maya
 
 ---
 
@@ -144,20 +146,20 @@ Happy to share what we've seen work at similar companies if that's worth 20 minu
 
 **Subject:** your note on hiring bar consistency
 
-Your post on maintaining hiring bar as you scale struck a nerve with a few of our customers -- specifically the part about different interviewers weighting different things.
+Your post on maintaining the hiring bar as you scale points out that two interviewers can use the same rubric and weight it differently.
 
-That problem tends to get worse as you add more interviewers. Calibration breaks down, and you end up with inconsistent offers and re-opens.
+That problem tends to get worse as you add more interviewers. Calibration breaks down, and two similar candidates get different decisions.
 
-We've built tooling specifically around that piece of the process. Would it be useful if I sent over how a similar-sized team solved it?
+In our screens, one interviewer scores every candidate for a role against your rubric. Would it be useful if I sent over a completed scorecard?
 
-[Name]
+Maya
 
 ---
 
 ## Subject Line Guidance for Cold Outreach
 
 - Target: 30-40 characters
-- Lowercase performs as well as title case for cold email
-- Avoid words that trigger spam filters: "free", "guaranteed", "limited time", "exclusive offer"
-- Best performing patterns: topic + context ("engineering hiring at your scale"), direct question ("worth a conversation?"), shared reference ("your post on X")
-- Do not write clickbait subject lines. If the email does not deliver on the subject line, you get reported.
+- Lowercase is fine for cold email
+- Avoid words that read as spam: "free", "guaranteed", "limited time", "exclusive offer"
+- Patterns that work: topic + context ("engineering hiring at your scale"), direct question ("worth a conversation?"), shared reference ("your post on X")
+- Do not write clickbait subject lines. If the email does not deliver on the subject line, you risk being reported.

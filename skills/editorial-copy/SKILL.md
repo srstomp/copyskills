@@ -5,7 +5,7 @@ description: Use when writing blog posts, articles, SEO content, thought leaders
 
 # Editorial Copy
 
-Generates editorial copy from a brief using the correct persuasion framework, domain patterns, and mandatory de-slop pass. This skill runs a complete workflow -- it does not just list resources.
+Generates editorial copy from a brief using the correct persuasion framework, domain patterns, and mandatory de-slop pass. This skill runs a complete workflow; it does not only list resources.
 
 ## Copy Type Identification
 
@@ -87,17 +87,16 @@ Do not invent structure. The framework plus domain reference define the structur
 
 ### Step 5: De-slop pass
 
+**If `copy-workflow` called this skill:** skip this step and Step 6. Return the draft with a list of this skill's own checks that apply to it: the numbered checks in this step, if there are any, and those in Step 6 after the first three. The workflow runs its own de-slop pass first and then these checks, once, on the rewritten text.
+
 Load `../quality-frameworks/references/anti-slop.md`.
 
 Load `../quality-frameworks/references/locales/<language>.md` for the copy's language as well (`en`, `nl` or `de`).
 
-Run the de-slop pass described in the anti-slop reference on every part of the draft:
-1. Mark every tell from sections A to F, strongest first.
-2. Rewrite each flagged passage. Keep every fact; add none that is not in the brief's fact sheet. If a sentence is generic and the brief has no true detail for it, write a plainer sentence or cut it.
-3. Check the rewrite against the brief: no fact dropped, changed or added.
-4. Do the native read described in the anti-slop reference: one sentence at a time, as a native editor of the copy's language.
-5. If the `copydoc` CLI is available, run `copydoc lint <file> --locale <locale>` and fix every error.
-5. For thought leadership specifically: check that the piece stakes a clear, specific position. If it reads like a balanced overview with no POV, it has failed the genre. Rebuild the argument around a single defensible claim.
+Run all five steps of the de-slop pass in the anti-slop reference on every part of the draft. The native read goes to a separate agent whenever you can start one. A generic sentence with no true detail behind it gets plainer or goes; never add a fact to make it specific.
+
+Then, for this copy type:
+1. For thought leadership specifically: check that the piece stakes a clear, specific position. If it reads like a balanced overview with no POV, it has failed the genre. Rebuild the argument around a single defensible claim.
 
 Do not consider the draft done until every flag is resolved.
 
@@ -105,7 +104,7 @@ Do not consider the draft done until every flag is resolved.
 
 Check the draft. Each check passes or fails; do not score your own draft.
 1. **Facts.** Every factual claim comes from the brief's fact sheet. No contested fact is stated.
-2. **Brief.** Every deliverable is present and within its length or character limits; goal, audience and CTA are addressed.
+2. **Brief.** Every deliverable is present and within its length or character limits; goal, audience and CTA are addressed. Count lengths as "Counting lengths" in the anti-slop reference describes; do not estimate.
 3. **Tells.** A careful native reader could not point at a sentence and say a model wrote it.
 4. For thought leadership, the piece stakes one specific position that a reader could disagree with.
 

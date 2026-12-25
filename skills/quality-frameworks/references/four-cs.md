@@ -6,6 +6,8 @@ title: The 4Cs - Clear, Concise, Compelling, Credible
 
 A quality framework for evaluating copy at the sentence and section level. Use for any copy type. Works alongside the scoring rubric: the 4Cs map most directly to Clarity (Clear, Concise) and Persuasion (Compelling, Credible).
 
+Examples are invented to show form. In real copy every name, number, quote and story comes from the brief's fact sheet; when it is not there, leave it out and return a needs item.
+
 ---
 
 ## Clear
@@ -29,7 +31,7 @@ A quality framework for evaluating copy at the sentence and section level. Use f
 > "Leveraging our platform's capabilities, teams can realize efficiency gains across their entire workflow ecosystem, enabling them to focus on higher-value activities."
 
 **After:**
-> "Teams using Relay cut the time they spend on manual coordination by 40%. That time goes back to actual work."
+> "Teams using Relay spend 40% less time on manual coordination, because every task shows its owner and due date."
 
 ---
 
@@ -79,7 +81,7 @@ A quality framework for evaluating copy at the sentence and section level. Use f
 > "Relay offers a range of features designed to help marketing teams work more effectively, including collaboration tools, reporting dashboards, and integrations with popular platforms."
 
 **After:**
-> "Your team spends 6 hours a week syncing in Slack about campaigns that already launched. Relay kills that loop. One view, everyone aligned, no update meetings."
+> "Your team spends 6 hours a week in chat working out which campaigns have launched. Relay shows the status of every campaign on one page, so you can drop the Monday update meeting."
 
 ---
 
@@ -90,7 +92,7 @@ A quality framework for evaluating copy at the sentence and section level. Use f
 **What scores high:**
 - Specific numbers (exact beats approximate)
 - Named customers with visible attribution
-- Mechanism explanation: not just "it works" but a brief "here's why it works"
+- Mechanism explanation: a brief account of why it works
 - Appropriate hedging: "in our experience" is more credible than a universal claim
 - Third-party validation (press, research, awards that the audience knows)
 
@@ -105,7 +107,7 @@ A quality framework for evaluating copy at the sentence and section level. Use f
 > "Trusted by thousands of the world's leading companies, our industry-leading solution delivers unmatched results that consistently exceed expectations."
 
 **After:**
-> "Used by 2,400 marketing teams, including the teams at Notion, Linear, and Vercel. Median customer sees a 28% lift in campaign throughput in the first 90 days."
+> "Used by 2,400 marketing teams, including those at Fernwick and Norrby Freight. The median customer launches 28% more campaigns in the first 90 days."
 
 ---
 
@@ -114,7 +116,7 @@ A quality framework for evaluating copy at the sentence and section level. Use f
 These are not a checklist. They interact:
 
 - **Clear but not compelling:** The reader understands but doesn't care. Add stakes, specifics, voice.
-- **Compelling but not credible:** Exciting claims the reader doesn't believe. Add proof, numbers, attribution.
+- **Compelling but not credible:** Exciting claims the reader doesn't believe. Add proof, numbers, attribution from the fact sheet.
 - **Concise but not clear:** Short enough that meaning is lost. Find where you cut too much and restore the essential context.
 - **Credible but not concise:** Wall of evidence. No one reads it. Lead with the single strongest proof point.
 

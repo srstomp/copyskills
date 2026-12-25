@@ -4,6 +4,8 @@
 **Best for:** Cold outreach, email marketing, direct response copy
 **Strength:** When the audience has a clear pain point and is already aware of it
 
+Examples are invented to show form. In real copy every name, number, quote and story comes from the brief's fact sheet; when it is not there, leave it out and return a needs item.
+
 ---
 
 ## Framework Steps
@@ -18,19 +20,19 @@ Test your Problem statement: if the reader could forward it to a colleague and s
 
 ### 2. Agitate
 
-Intensify the problem before offering relief. Show what happens if the problem goes unsolved -- the downstream consequences, the compounding costs, the things the reader quietly worries about.
+Intensify the problem before offering relief. Show what happens if the problem goes unsolved: the downstream consequences, the compounding costs, the things the reader quietly worries about.
 
 Agitation is not fearmongering. It is helping the reader feel the full weight of a problem they have learned to tolerate. Many pain points become background noise over time. The Agitate step brings that noise back to the foreground.
 
 The goal is not to scare the reader. It is to make the problem feel worth solving now, rather than after more months of tolerating it. Two to three specific downstream consequences are usually enough.
 
-Do not agitate problems the reader does not already feel. If you need to convince someone they have a problem, PAS is the wrong framework -- the Agitate step assumes problem awareness.
+Do not agitate problems the reader does not already feel. If you need to convince someone they have a problem, PAS is the wrong framework: the Agitate step assumes problem awareness.
 
 ### 3. Solve
 
-Present the solution as the direct answer to everything raised in the Problem and Agitate steps. The Solve should feel inevitable -- as if you built it specifically for the problem you just described.
+Present the solution as the direct answer to everything raised in the Problem and Agitate steps. The Solve should feel inevitable, as if you built it specifically for the problem you just described.
 
-The Solve should address the root cause raised in Problem, not just the surface symptoms. If the Problem was "manual reconciliation wastes 14 hours a month," the Solve should explain specifically how that goes away -- not just "we automate your finance work."
+The Solve should address the root cause raised in Problem, not just the surface symptoms. If the Problem was "manual reconciliation wastes 14 hours a month," the Solve should explain specifically how that goes away. "We automate your finance work" is not enough.
 
 Close with a clear, low-friction CTA that matches the sales cycle stage. Cold email CTA: request a 20-minute call. Product page CTA: start a trial. The ask should be proportional to the trust built in the copy.
 
@@ -42,39 +44,39 @@ PAS is compact by design. It works in short-form (a cold email of 150 words) and
 
 In short-form copy, each section is often one to three sentences. The Problem names the situation, the Agitate names one specific consequence, and the Solve presents the mechanism and CTA.
 
-In longer direct response copy, the Agitate section can be extended with multiple downstream consequences, stories from people in the problem state, or data quantifying the cost. The Solve section can then run through the solution in detail, include social proof, and end with a CTA. The ratio of Problem to Agitate to Solve tends to be roughly 20/40/40 in long-form copy.
+In longer direct response copy, the Agitate section can be extended with multiple downstream consequences, or with customer stories and cost data when the fact sheet has them. The Solve section can then run through the solution in detail, include social proof, and end with a CTA. In long-form copy, give Agitate and Solve more room than Problem.
 
 ---
 
 ## Examples
 
-### Example 1 -- B2B SaaS: expense reporting tool (cold outreach email)
+### Example 1: B2B SaaS, expense reporting tool (cold outreach email)
 
-**Problem:** Finance teams at mid-size companies spend an average of 14 hours a month reconciling expense reports manually -- spreadsheets, receipts forwarded by email, approvals tracked in Slack.
+**Problem:** Your finance team still reconciles expense reports by hand, with receipts forwarded by email, approvals tracked in Slack, and a spreadsheet to hold it together.
 
-**Agitate:** The real cost is not the hours. It is the errors. A single misclassified expense can cascade through your books at quarter close. And when auditors ask for backup documentation, those Slack threads and email attachments from three months ago are effectively gone.
+**Agitate:** A single misclassified expense can distort the books at quarter close. When auditors ask for backup three months later, someone has to dig through old Slack threads and inboxes to find it.
 
-**Solve:** Expensify Pro connects to your card feeds, categorizes automatically, and routes approvals through a single dashboard. Reconciliation drops from days to hours. Every receipt is stored, searchable, and audit-ready. Book a 20-minute demo this week and we will show you the setup for a company your size.
+**Solve:** Ledgerfin connects to your card feeds, categorizes each expense, and routes approvals through one dashboard. Reconciliation takes hours where it used to take days, and every receipt is stored and searchable when the auditors ask. Book a 20-minute demo this week and we will show you the setup for a company your size.
 
 ---
 
-### Example 2 -- Consumer: meal kit subscription (display ad)
+### Example 2: Consumer, meal kit subscription (display ad)
 
 **Problem:** You plan to cook. Then Wednesday happens and you order delivery again.
 
-**Agitate:** It is not a discipline problem. It is a planning problem. By the time you figure out what to make, check what you have, and build a grocery list, takeout already won. That decision costs you -- in money, in how you feel the next morning, and in the slow drift away from eating the way you actually want to.
+**Agitate:** By the time you decide what to make, check what you have, and write a grocery list, it is seven o'clock and takeout is faster. It costs more than the dinner you planned, and the vegetables you bought on Sunday end up in the bin.
 
-**Solve:** Green Chef delivers pre-portioned ingredients and 15-minute recipes every week. No planning. No grocery runs. Dinner is on the table before you second-guess it. First box is 60% off.
+**Solve:** Fennel & Crate delivers pre-portioned ingredients with 15-minute recipes every week, so the deciding and the shopping are done before you get home. Your first box is 60% off.
 
 ---
 
-### Example 3 -- Professional services: freelance accountant targeting small business owners (prospecting email)
+### Example 3: Professional services, freelance accountant targeting small business owners (prospecting email)
 
-**Problem:** You started your business to do the work you are good at. Instead, you are spending Sunday nights in QuickBooks.
+**Problem:** You started your business to do the work you are good at, and you spend your Sunday nights in QuickBooks.
 
-**Agitate:** Every hour on bookkeeping is an hour not spent on client work. Worse: DIY bookkeeping has a real error rate. Misclassified expenses, missed deductions, late filings -- the penalties compound and the IRS does not care that you were busy with clients.
+**Agitate:** Every hour on bookkeeping is an hour you cannot bill. Mistakes in do-it-yourself books, such as a missed deduction or a late filing, often stay hidden until tax season. The IRS charges penalties and interest on late payments whether or not you were busy with clients.
 
-**Solve:** I handle bookkeeping, quarterly estimates, and annual filings for service businesses with $250K-$1M in revenue. Fixed monthly fee, no surprises. Reply with your industry and I will send you a scope and a price in 24 hours.
+**Solve:** I handle bookkeeping, quarterly estimates, and annual filings for service businesses with $250K-$1M in revenue. You pay a fixed monthly fee. Reply with your industry and I will send you a scope and a price in 24 hours.
 
 ---
 

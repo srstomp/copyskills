@@ -6,6 +6,8 @@ title: Value Propositions Reference
 
 Formulas, patterns, and a testing checklist for writing value propositions. Load alongside `../../persuasion-frameworks/references/fab.md` which provides the Features-Advantages-Benefits structure for building the underlying argument.
 
+Examples are invented to show form. In real copy every name, number, quote and story comes from the brief's fact sheet; when it is not there, leave it out and return a needs item.
+
 ---
 
 ## Classic Formula
@@ -16,10 +18,10 @@ This formula forces four decisions: who you serve, what they get, how you delive
 
 | Slot | What to put here | Common mistake |
 |------|-----------------|----------------|
-| [audience] | Specific segment, not everyone | "businesses" or "teams" -- too broad |
-| [achieve goal] | Measurable outcome or named relief | "grow faster" -- no specificity |
+| [audience] | Specific segment, not everyone | "businesses" or "teams" (too broad) |
+| [achieve goal] | Measurable outcome or named relief | "grow faster" (no specificity) |
 | [method] | The mechanism that makes it real | Skipping this entirely |
-| [alternative] | What they'd use without you | "the competition" -- name the actual alternative |
+| [alternative] | What they'd use without you | "the competition" (name the actual alternative) |
 
 ### Examples using the formula
 
@@ -49,9 +51,9 @@ Our product [specific proof point or capability]
 ```
 For mid-market marketing teams
 Who spend more time pulling reports than acting on them
-Attributer is a revenue attribution platform
+Sourcefold is a revenue attribution platform
 That connects every form fill to its original ad source in real time
-Unlike spreadsheet-based attribution or last-click GA4 reports
+Unlike spreadsheet-based attribution or last-click web analytics reports
 Our platform ties campaign spend directly to closed-won revenue in your CRM
 ```
 
@@ -63,24 +65,24 @@ Three ways to frame what makes the product different. Pick the one that's most d
 
 ### Feature-based differentiation
 
-Lead with a capability competitors don't have. Only works when the feature is genuinely unique and the audience cares about it.
+Lead with a capability competitors don't have. Only works when the fact sheet confirms the feature is unique and the audience cares about it.
 
 Pattern: "[Product] is the only [category] that [specific capability]."
-> "Loom is the only video messaging tool that lets you record, edit, and share inside the same browser tab -- no app install, no account required for viewers."
+> "Tabreel is the only video messaging tool that lets you record, edit, and share inside one browser tab. Viewers can watch without an account."
 
 ### Outcome-based differentiation
 
-Lead with a result that competitors can't credibly claim. Strongest when backed by data.
+Lead with a result that competitors can't credibly claim. Use it only with a result from the fact sheet.
 
 Pattern: "[Audience] using [Product] [specific measurable result] in [timeframe]."
-> "Sales teams using Gong close deals 21 days faster on average, because every call gets analyzed for the language patterns that actually move buyers."
+> "Sales teams using Briefwell close deals 21 days faster on average, because every rep sees the buyer's open questions before the next call."
 
 ### Experience-based differentiation
 
 Lead with how it feels to use the product vs. alternatives. Strongest for consumer products and UX-first tools.
 
 Pattern: "[Doing hard thing] without [the thing that makes it hard]."
-> "File taxes without spending a weekend decoding IRS forms. TurboTax asks plain-language questions and fills everything in for you."
+> "File taxes without spending a weekend decoding IRS forms. Formwren asks plain-language questions and fills in the forms from your answers."
 
 ---
 
@@ -95,7 +97,7 @@ Can you point to a concrete outcome, timeframe, number, or named behavior? If th
 Could your three closest competitors publish this exact claim without changing a word? If yes, it's a category claim, not a differentiator. Find the thing only you can say.
 
 **Is it believable?**
-Does the claim match what a skeptical buyer would accept without proof? If it requires a leap of faith, add a proof point. A specific customer result or a mechanism explanation makes a claim believable. An adjective doesn't.
+Does the claim match what a skeptical buyer would accept without proof? If it requires a leap of faith, add a proof point from the fact sheet. A specific customer result or a mechanism explanation makes a claim believable. An adjective doesn't.
 
 **Is it relevant?**
 Does the person reading this care about the outcome you're promising? A value prop can be specific, unique, and believable and still miss if it addresses a problem the buyer doesn't feel. Confirm the problem from the brief before choosing which benefit to lead with.
@@ -106,24 +108,24 @@ Does the person reading this care about the outcome you're promising? A value pr
 
 ### B2B SaaS: RevOps tool
 
-> "RevOps teams using Clari cut forecasting prep from 6 hours a week to 40 minutes -- because every rep's pipeline data flows in automatically, without a single manual update."
+> "RevOps teams using Pipewren cut forecasting prep from 6 hours a week to 40 minutes, because every rep's pipeline data flows in automatically."
 
 Differentiation type: Outcome-based. Specific (6 hours to 40 minutes), mechanism named (automatic data flow).
 
 ### E-commerce: Apparel brand
 
-> "Clothes that fit like they were made for you -- because they were. Proportion-fit sizing for women between standard sizes, with no alterations needed."
+> "Trousers and jackets for women between standard sizes. Choose your height and hip measurement and wear them without alterations."
 
 Differentiation type: Experience-based. Names the exact audience, names the problem (between standard sizes), states the specific relief (no alterations).
 
 ### Consumer app: Personal finance
 
-> "See every account, every transaction, every subscription you forgot about -- in one place, updated live. YNAB users save an average of $600 in their first two months."
+> "See all your accounts and the subscriptions you forgot about in one place, updated live. Pocketfern users save an average of $600 in their first two months."
 
 Differentiation type: Outcome-based with feature support. Specific result ($600 in two months), feature named as mechanism (one place, live updates).
 
 ### Professional services: Recruiting firm
 
-> "We fill senior engineering roles in an average of 23 days. Every candidate has cleared a technical screen before you see their name -- so you review three, not thirty."
+> "We fill senior engineering roles in an average of 23 days. Every candidate has cleared a technical screen before you see their name, so you review about three CVs per role."
 
-Differentiation type: Outcome-based (23 days), experience-based (three candidates not thirty). Named mechanism: pre-vetted pipeline.
+Differentiation type: Outcome-based (23 days), experience-based (three CVs per role). Named mechanism: pre-vetted pipeline.

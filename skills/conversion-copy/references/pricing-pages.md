@@ -8,6 +8,8 @@ Pricing page copy is the highest-stakes copy on most SaaS sites. The reader is a
 
 The four most common pricing page copy failures: bad tier names, feature-first descriptions, missing objection handling, and wrong visual anchoring.
 
+Examples are invented to show form. In real copy every name, number, quote and story comes from the brief's fact sheet; when it is not there, leave it out and return a needs item.
+
 ---
 
 ## Tier Naming
@@ -32,7 +34,7 @@ Names should communicate aspiration and trajectory, not feature count.
 
 **The test for a tier name:** Would the buyer at that tier feel like the name describes where they want to be? If not, rename it.
 
-A solo freelancer on "Starter" does not feel diminished -- they are starting. A 12-person team on "Growth" feels appropriate -- they are growing. A 200-person company on "Scale" feels right -- they are scaling. None of these readers feel like they settled.
+A solo freelancer on "Starter" does not feel diminished: they are starting. A 12-person team on "Growth" feels appropriate: they are growing. A 200-person company on "Scale" feels right: they are scaling. None of these readers feel like they settled.
 
 ---
 
@@ -48,22 +50,23 @@ Reader's frame: "The $79 plan costs a lot more than the $29 plan."
 
 **Right order (most expensive first):**
 Scale ($149) | Growth ($79) | Starter ($29)
-Reader's frame: "The $79 plan is almost half the price of the top tier."
+Reader's frame: "The $79 plan is just over half the price of the top tier."
 
 ### The Decoy Principle
 
-The middle tier should be the obvious choice. Structure it so:
+The middle tier is the target: the plan most buyers should choose. Structure it so:
 - It includes significantly more value than the entry tier (not just one extra feature)
 - It stops short of the complexity or cost of the top tier
 - Its price-per-feature ratio is visibly better than either adjacent tier
 
-The middle tier is your decoy. Its job is to make itself look so obviously right that buyers self-select into it without needing to be sold.
+Three tiers built this way work without a decoy. A decoy is an option that is clearly worse value than the target (close in price, clearly less in it) and so makes the target look better. It must be a real plan the customer can buy, never a fake one.
 
-**Decoy tier checklist:**
+**Target tier checklist:**
 - [ ] Price gap between entry and mid feels justified by the feature jump
 - [ ] Mid tier includes the one feature that most buyers actually want (seats, storage, integrations, analytics)
-- [ ] Mid tier is "highlighted" visually (badge, color, "Most Popular" label) to draw attention
+- [ ] Mid tier is "highlighted" visually (badge or color; a "Most Popular" label only if the fact sheet confirms it)
 - [ ] Top tier's main differentiator is something mid-tier buyers don't need yet (SSO, custom contracts, dedicated support)
+- [ ] A decoy, if there is one, is a real plan priced close to the mid tier with clearly less in it
 
 ---
 
@@ -77,11 +80,11 @@ Most pricing pages list features. Buyers read past feature lists because they ca
 - Priority support
 - Advanced analytics
 
-**Benefit-first (what converts):**
+**Benefit-first (what to write):**
 - Work across all your clients without hitting limits
-- Connect to your existing tools in an afternoon, no engineering required
-- Get answers in under 4 hours, not 2 business days
-- See which campaigns are driving revenue, not just traffic
+- Connect to your existing tools in an afternoon, without an engineer
+- Get answers from support in under 4 hours
+- See which campaigns bring in revenue
 
 **The translation rule:** For each feature, ask "why does this matter to the buyer at this tier?" Write that answer, not the feature name.
 
@@ -161,13 +164,13 @@ The goal is not to handle every objection. It is to handle the one or two object
 **Basic - $29/month**
 - 5 projects
 - 2 users
-- Email support
+- Email support (next business day)
 - Basic reporting
 
 **Pro - $79/month**
 - Unlimited projects
 - 10 users
-- Priority support
+- Priority support (4-hour response)
 - Advanced reporting
 - API access
 
@@ -184,17 +187,17 @@ The goal is not to handle every objection. It is to handle the one or two object
 
 **Scale - $149/month** (show this first)
 For teams managing complex programs across multiple stakeholders.
-- Your whole organization in one workspace, no seat caps
-- A dedicated point of contact who knows your account (not a ticket queue)
-- SSO and SAML for your IT team's peace of mind
+- Your whole organization in one workspace, with unlimited seats
+- A dedicated account manager who knows your setup
+- SSO, so your IT team manages access in one place
 - Custom integrations built to your spec
 
 **Growth - $79/month** (highlighted as "Most Popular")
 For teams that are past the scrappy phase and need room to build.
-- Every client, every project, no limits
-- Ten team members building together
+- Unlimited projects, so every client fits on one plan
+- Room for ten team members
 - Priority support with a 4-hour response window
-- The analytics that tell you what's actually working
+- Advanced reports and API access, so your numbers reach the tools you already use
 
 **Starter - $29/month**
 For solo operators and small teams getting their first clients.

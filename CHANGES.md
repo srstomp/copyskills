@@ -1,5 +1,16 @@
 # Changes
 
+## Skills audit: old references under the new rules
+
+PR #2 rewrote the skills, the anti-slop rules and the locale packs; 41 older reference files still taught what those rules forbid.
+
+- **No licence to invent:** references no longer allow composite customers, fictionalized stories, placeholder results or "something must perform the social proof function". A framework step without proof in the fact sheet is left out and returned as a `needs` item. Made-up results are no longer attributed to real companies, unsourced performance figures are gone, and every file with examples says they are invented.
+- **Examples follow the rules:** no " -- ", staged contrasts, "Imagine" openers or "Unlock" CTAs in good examples; character counts recounted.
+- **Routing:** "about us", "product copy", "newsletter signup form", "paywall", "in-app message", "cookie banner", "customer story", "tone of voice" and common Dutch and German names reach the right skill. New general words are checked after the named formats, so "blog post about in-app purchases" stays a blog post, and "campaign" means email only when no other format is named. Signup copy loads the signup reference instead of PAS, as conversion-copy already said. The copy-workflow table equals the code, and a test fails when they differ. copy-adapt uses that table instead of its own outdated copy, and gained the locale pack, native read, lint, claims and needs.
+- **Contradictions settled:** nurture email uses BAB; upgrade prompts use FAB or BAB, not PAS; shop pages use no framework; meta descriptions are 120 to 155 characters without a stock CTA; transactional email carries no upsell; the middle pricing tier is the target, not the decoy. When copy-workflow calls a domain skill, the de-slop pass runs once, in the workflow, and the domain skill's own checks run after it. The counting rule moved to the anti-slop reference, so assembled prompts and Cursor rules contain it. copy-brief's fast path asks a human about conflicts and missing facts. Persuasion is not scored on UX, shop or transactional copy.
+- **Platform limits (checked 2026-12):** Instagram and TikTok allow 5 hashtags; TikTok captions about 4,000 characters in the app; LinkedIn ad maximums 3,000, 200 and 300. Engagement bait removed.
+- **Code:** Cursor gets a commerce-copy rule; the linter's fact check tells -5 from 5 and -€50 from €50, also across lines, tabs and CSV fields.
+
 ## Grounded, multilingual, human-sounding copy
 
 Breaking changes throughout; there are no external users to keep compatible.

@@ -38,7 +38,7 @@ describe('Multi-tool auto-detect install (cursor + codex)', () => {
     expect(parsed.mcpServers.copydoc).toBeDefined();
   });
 
-  test('installAll creates 8 copydoc-*.mdc files in .cursor/rules/', async () => {
+  test('installAll creates 9 copydoc-*.mdc files in .cursor/rules/', async () => {
     fs.mkdirSync(path.join(tmpDir, '.cursor'));
     fs.mkdirSync(path.join(tmpDir, '.codex'));
 
@@ -50,7 +50,7 @@ describe('Multi-tool auto-detect install (cursor + codex)', () => {
     const mdcFiles = fs.readdirSync(rulesDir).filter(
       (f) => f.startsWith('copydoc-') && f.endsWith('.mdc'),
     );
-    expect(mdcFiles.length).toBe(8);
+    expect(mdcFiles.length).toBe(9);
   });
 
   test('installAll creates .codex/config.toml containing [mcp_servers.copydoc]', async () => {
@@ -408,14 +408,14 @@ describe('Verify .mdc file content after Cursor install', () => {
     }
   });
 
-  test('all 8 copydoc-*.mdc files are present (one per Layer 2 domain skill)', async () => {
+  test('all 9 copydoc-*.mdc files are present (one per Layer 2 domain skill)', async () => {
     await installTool('cursor', { projectDir: tmpDir, skillsDir: SKILLS_DIR, global: false, copy: false });
 
     const rulesDir = path.join(tmpDir, '.cursor', 'rules');
     const mdcFiles = fs.readdirSync(rulesDir).filter(
       (f) => f.startsWith('copydoc-') && f.endsWith('.mdc'),
     );
-    expect(mdcFiles.length).toBe(8);
+    expect(mdcFiles.length).toBe(9);
   });
 
   test('expected domain skill .mdc files are all present', async () => {
@@ -425,6 +425,7 @@ describe('Verify .mdc file content after Cursor install', () => {
     const mdcFiles = fs.readdirSync(rulesDir);
 
     const expectedFiles = [
+      'copydoc-commerce-copy.mdc',
       'copydoc-email-copy.mdc',
       'copydoc-marketing-copy.mdc',
       'copydoc-ux-copy.mdc',

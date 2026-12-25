@@ -27,9 +27,9 @@ AIDA, PAS, PASTOR, and similar frameworks are for persuading an individual reade
 
 The frameworks that apply here are:
 
-- **Voice dimension mapping** -- identifying where the brand sits on tone spectrums (formal/casual, serious/playful, technical/accessible)
-- **Messaging hierarchy** -- building the positioning-to-pillars-to-proof-points cascade that all copy draws from
-- **This/not-that examples** -- the most effective anti-slop tool available; forces specificity about how the brand sounds versus how it does not sound
+- **Voice dimension mapping**: identifying where the brand sits on tone spectrums (formal/casual, serious/playful, technical/accessible)
+- **Messaging hierarchy**: building the positioning-to-pillars-to-proof-points cascade that all copy draws from
+- **This/not-that examples**: the most effective anti-slop tool available; forces specificity about how the brand sounds versus how it does not sound
 
 Persuasion frameworks belong in the skills that use this skill's output, not here.
 
@@ -92,21 +92,20 @@ Style guide drafting rules:
 
 ### Step 5: De-slop pass
 
+**If `copy-workflow` called this skill:** skip this step and Step 6. Return the draft with a list of this skill's own checks that apply to it: the numbered checks in this step, if there are any, and those in Step 6 after the first three. The workflow runs its own de-slop pass first and then these checks, once, on the rewritten text.
+
 Load `../quality-frameworks/references/anti-slop.md`.
 
 Brand documents are especially prone to buzzword slop. A voice guide that uses "authentic," "empowering," and "customer-centric" in its own prose has failed its own standard.
 
 Load `../quality-frameworks/references/locales/<language>.md` for the copy's language as well (`en`, `nl` or `de`).
 
-Run the de-slop pass described in the anti-slop reference on every part of the draft:
-1. Mark every tell from sections A to F, strongest first.
-2. Rewrite each flagged passage. Keep every fact; add none that is not in the brief's fact sheet. If a sentence is generic and the brief has no true detail for it, write a plainer sentence or cut it.
-3. Check the rewrite against the brief: no fact dropped, changed or added.
-4. Do the native read described in the anti-slop reference: one sentence at a time, as a native editor of the copy's language.
-5. If the `copydoc` CLI is available, run `copydoc lint <file> --locale <locale>` and fix every error.
-5. Brand copy cannot contain the words it tells others to avoid. Check every flagged tell against the document's own word lists.
-6. Check the this/not-that pairs. Is each "that" concrete enough to produce different copy than the "not-that"? Vague pairs are decorative, not functional.
-7. Read the voice profile aloud. Does it sound like the brand it describes? A casual-voice brand document written in stiff corporate prose is broken.
+Run all five steps of the de-slop pass in the anti-slop reference on every part of the draft. The native read goes to a separate agent whenever you can start one. A generic sentence with no true detail behind it gets plainer or goes; never add a fact to make it specific.
+
+Then, for this copy type:
+1. Brand copy cannot contain the words it tells others to avoid. Search the document for every entry on its own word lists.
+2. Check the this/not-that pairs. Is each "that" concrete enough to produce different copy than the "not-that"? Vague pairs are decorative, not functional.
+3. Read the voice profile aloud. Does it sound like the brand it describes? A casual-voice brand document written in stiff corporate prose is broken.
 
 Do not consider the draft done until every flag is resolved.
 
@@ -114,7 +113,7 @@ Do not consider the draft done until every flag is resolved.
 
 Check the draft. Each check passes or fails; do not score your own draft.
 1. **Facts.** Every factual claim comes from the brief's fact sheet. No contested fact is stated.
-2. **Brief.** Every deliverable is present and within its length or character limits; goal, audience and CTA are addressed.
+2. **Brief.** Every deliverable is present and within its length or character limits; goal, audience and CTA are addressed. Count lengths as "Counting lengths" in the anti-slop reference describes; do not estimate.
 3. **Tells.** A careful native reader could not point at a sentence and say a model wrote it.
 4. **Specificity.** The document contains details that could only apply to this brand. No sentence could describe any brand in any industry.
 5. **Actionability.** A writer using this document would produce noticeably different copy than without it. If the answer is "probably not", the document is decorative.

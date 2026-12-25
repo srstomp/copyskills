@@ -2,20 +2,22 @@
 
 Hook formulas for scroll-stopping first lines, thread structures, and opening line patterns by platform. Load this file when writing threads, carousels, or any content where the opening line is the primary lever.
 
+Examples are invented to show form. In real copy every name, number, quote and story comes from the brief's fact sheet; when it is not there, leave it out and return a needs item.
+
 ---
 
 ## Hook Formulas
 
-The hook is the first line (or first 1-3 seconds) of any social content. Its only job is to make the audience stop and continue. A good hook creates a gap -- between what the reader knows and what they want to know -- that can only be closed by reading further.
+The hook is the first line (or first 1-3 seconds) of any social content. Its only job is to make the audience stop and continue. A good hook creates a gap between what the reader knows and what they want to know, and the body closes it.
 
 ### Pattern Interrupt
 
-Break the expected pattern of the feed. If every post in a category opens with a professional insight, open with a confession, a number, or a bare statement of fact.
+Break the expected pattern of the feed. If every post in a category opens with a professional insight, open with a number, a mistake recorded in the fact sheet, or a bare statement of fact.
 
 Examples:
-- "I was wrong about cold outreach for 3 years."
-- "We lost $40,000 on a single ad campaign. Here's what happened."
-- "Nobody talks about the part that actually takes the longest."
+- "For 3 years we sent our cold emails to the wrong job title."
+- "We spent $40,000 on a single ad campaign and got 11 leads."
+- "Our last product launch had 214 tasks, and 90 of them were approvals."
 
 Use when: The topic is familiar and the audience is saturated with similar content.
 
@@ -24,9 +26,9 @@ Use when: The topic is familiar and the audience is saturated with similar conte
 State something provocative, counterintuitive, or at odds with conventional wisdom. Must be defensible in the body of the post.
 
 Examples:
-- "Most onboarding sequences make churn worse."
-- "Your email subject line matters less than you think."
-- "Consistency is overrated. Here's what actually builds an audience."
+- "Three emails are enough to onboard a customer to a small product."
+- "Fix your sender name before you rewrite another subject line."
+- "We posted half as often this year and our audience grew faster."
 
 Use when: You have a specific, well-supported point that challenges a common assumption.
 
@@ -43,12 +45,12 @@ Use when: The question maps to something the audience is actively searching for 
 
 ### Stat Lead
 
-Open with a number that is surprising, counterintuitive, or creates a knowledge gap. Source should be real and, if possible, cited in the body.
+Open with a number that is surprising, counterintuitive, or creates a knowledge gap. The number and its source must be in the fact sheet. Cite the source in the body.
 
 Examples:
-- "73% of B2B buyers complete their research before talking to a salesperson."
-- "The average SaaS customer churns within 90 days of onboarding. Not 12 months."
-- "We analyzed 400 landing pages. 61% had a CTA above the fold that said 'Learn More.'"
+- "Our support team answered 1,840 tickets last quarter, and 611 of them asked how to export a report."
+- "Half of the customers who left us last year did so in their first 90 days."
+- "We read 400 landing pages, and 244 of them had 'Learn More' as the main button."
 
 Use when: You have a specific, verifiable stat and can explain what it means.
 
@@ -59,9 +61,9 @@ Start in the middle of a scene. No setup, no context. Drop the reader directly i
 Examples:
 - "The client called on a Tuesday and said they'd found someone else."
 - "We had 72 hours to rewrite the entire onboarding flow before launch."
-- "I sent the email to the wrong list. 14,000 people."
+- "I sent the launch email to the wrong list of 14,000 people."
 
-Use when: You have a real story with a specific inciting moment.
+Use when: The fact sheet has a real story with a specific inciting moment.
 
 ---
 
@@ -72,7 +74,7 @@ Use when: You have a real story with a specific inciting moment.
 Best for: tutorials, listicles, research breakdowns, frameworks.
 
 Structure:
-- Tweet 1: hook + specific promise ("I studied 100 X accounts that grew 10k followers in 6 months. Here's what they all did differently:")
+- Tweet 1: hook + specific promise ("We rewrote 40 product pages this year. These are the 8 edits we made most often:")
 - Tweets 2-N: one point per tweet, each self-contained and numbered
 - Final tweet: key takeaway + CTA (follow, share, reply, or link)
 
@@ -86,7 +88,7 @@ Rules:
 Best for: personal narratives, case studies, opinion pieces.
 
 Structure:
-- Tweet 1: the hook moment (not "let me tell you my story" -- start in the action)
+- Tweet 1: the hook moment (start in the action and skip "let me tell you my story")
 - Tweets 2-4: complication, tension, or what happened next
 - Tweets 5-7: turning point or revelation
 - Final tweet: lesson, reframe, or implication + optional CTA
@@ -101,7 +103,7 @@ Rules:
 Best for: professional insights, career moments, business lessons.
 
 Structure:
-- Line 1: hook (the moment, the fact, the counterintuitive claim) -- this is what earns the "see more" click
+- Line 1: hook (the moment, the fact, the counterintuitive claim). This is what earns the "see more" click
 - Lines 2-5: the setup or context in short, line-broken sentences
 - Lines 6-10: the tension, complication, or turning point
 - Lines 11-14: the resolution or lesson
@@ -126,32 +128,32 @@ Structure:
 Rules:
 - Assume the viewer reads only slide 1 and the last slide. Both must work independently.
 - Keep text minimal. If a slide needs more than 40 words, split it.
-- Consistent visual template per slide (color, font, layout) increases completion rate.
+- Use one visual template (color, font, layout) for every slide.
 
 ---
 
 ## Opening Line Patterns That Work Per Platform
 
 ### LinkedIn
-- Direct confession: "I made a mistake that cost us our biggest client."
-- Counterintuitive fact: "Cold outreach has a 93% failure rate. We use it anyway."
+- Direct confession: "I sent our biggest client the wrong quote, and they left."
+- Counterintuitive fact: "93 of our last 100 cold emails got no reply, and we still send them."
 - Bare statement with tension: "I almost quit consulting last year."
 - Avoid: "I'm excited to announce", "In today's world", "Lessons learned"
 
 ### X/Twitter
-- Short declarative: "Most SEO advice is backwards."
-- Specific number + implication: "200 replies to a 47-word tweet. Here's what it said:"
+- Short declarative: "Write the meta description before you write the article."
+- Specific number + implication: "A 47-word tweet brought us 200 replies. This is the text:"
 - Confession or reversal: "I deleted 6 months of content and started over."
 - Avoid: "Agree or disagree?", "Thoughts?", generic motivational openers
 
 ### Instagram
-- Curiosity gap before truncation: "This mistake is killing your engagement (and it's not what you think)"
-- Specific result: "800 to 14,000 followers in 4 months. Full breakdown:"
+- Curiosity gap before truncation: "We moved one slide in our carousels and got twice as many saves. It was this one:"
+- Specific result: "How we went from 800 to 14,000 followers in 4 months:"
 - Direct address: "If your reels are getting views but no followers, read this."
 - Avoid: "Hey loves!", product announcements with no hook
 
 ### TikTok
 - Caption hook mirrors video hook (they reinforce each other, never repeat)
 - Specific promise: "3-step process I use to write a week of content in 45 minutes"
-- Challenge/contrast: "Everyone says X. Actually it's Y."
+- Challenge: "Can you plan a week of dinners in 10 minutes? Watch the timer."
 - Avoid: vague hooks, hashtag-only captions

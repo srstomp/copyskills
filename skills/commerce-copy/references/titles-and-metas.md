@@ -26,6 +26,6 @@ For a batch:
 4. Read the set side by side, then lint it: one meta per line, `copydoc lint metas.txt --items lines --kind meta --locale <locale>`. The `skeleton` and `opener` errors name the shared frames.
 
 Example (three items, different angles):
-> Dassai 23: Yamadanishiki rice polished down to 23%, from Asahi Shuzo in Iwakuni. 300 ml at 16%; serve at about 10 °C.
+> Dassai 23: Yamadanishiki rice polished down to 23%, from Asahi Shuzo in Iwakuni. 300 ml at 16% alcohol; serve at about 10 °C.
 > Brewed at the foot of Mt. Hakkai in snowy Niigata, Hakkaisan Tokubetsu Junmai is light and restrained. Good cold, at room temperature or warm.
 > Tengumai Yamahai is made the slow, traditional yamahai way: a junmai with medium body that you can drink at room temperature or hot.
