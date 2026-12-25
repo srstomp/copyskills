@@ -98,14 +98,20 @@ function numbers(text: string): RegExpMatchArray[] {
     return !/[\p{L}_]$/u.test(text.slice(Math.max(0, index - 2), index));
   });
 }
-/** Whether a matched number is negative: "-5 °C" and "-€50", not the range "3 -5", the compound "A-5" or the discount "-20%". */
+/**
+ * Whether a matched number is negative. The minus stands right before the number, or before its currency
+ * sign ("-5", "-€50", "-€ 50", "€-50"). It is no minus when it joins the number to something:
+ *   after a letter, digit, unit or closing bracket   "A-5", "5-10", "5°-10°", "(a)-5"
+ *   after a digit and one plain space                "5 -10" (a line break, tab or comma separates values)
+ *   in a discount                                    "-20%"
+ */
 function isNegative(text: string, match: RegExpMatchArray): boolean {
   const index = match.index!;
   const end = index + match[0].length;
-  const before = text.slice(Math.max(0, index - 4), index);
-  return /(?:^|[\s("'“‘:=,;€$£])[-\u2212][€$£]?$/u.test(before)
-    // Only one plain space makes a range; a line break or tab separates two values.
-    && !/\d[ \u00a0\u202f][-\u2212][€$£]?$/u.test(before)
+  // Longest needed context: digit, space, minus, currency sign, space.
+  const sign = text.slice(Math.max(0, index - 8), index).match(/^(.*)[-\u2212\u2013](?:\p{Sc}[ \u00a0\u202f]?)?$/su);
+  return sign !== null
+    && !/(?:[\p{L}\p{N}_)\]}°%‰\-\u2212\u2013\u2014]|\d[ \u00a0\u202f])$/u.test(sign[1])
     && !/^\s?%/u.test(text.slice(end, end + 2));
 }
 /** Every number in a text with its readings, signed. */
@@ -217,7 +223,7 @@ export function createLinter(loader: SkillLoader): Linter {
       // A comma touching a letter or quote, or three comma-joined numbers, marks a CSV row; a row keeps
       // both readings so a quoted "34,50" field still counts. Unspaced pairs like "300,720" read as one
       // decimal and fail closed (the copy's 300 and 720 are reported).
-      const isCsvRow = (line: string) => /[\p{L}"'],\S|\S,[\p{L}"']/u.test(line) || /\d,[-\u2212]?\d+,[-\u2212]?\d/.test(line);
+      const isCsvRow = (line: string) => /[\p{L}"'],\S|\S,[\p{L}"']/u.test(line) || /\d,[-\u2212]?\d+(?:\.\d+)?,[-\u2212]?\d/.test(line);
       const factText = options.facts.split('\n').map(line => (isCsvRow(line) ? `${line}\t${line.replace(/,/g, '\t')}` : line)).join('\n');
       const facts = new Set(numberReadings(factText).flatMap(n => n.values));
       for (const number of numberReadings(text)) {

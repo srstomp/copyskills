@@ -723,6 +723,20 @@ describe('requests that used to fall through to the wrong skill', () => {
     expect(routeToDomain(copyType)).toBe(domain);
   });
 
+  test('no topic word beats a named format', () => {
+    const formats = {
+      'product description': 'commerce-copy', email: 'email-copy', nieuwsbrief: 'email-copy', tooltip: 'ux-copy',
+      'LinkedIn post': 'social-copy', 'blog post': 'editorial-copy', 'case study': 'sales-copy', tagline: 'brand-copy',
+      'pricing page': 'conversion-copy', 'landing page': 'marketing-copy', 'sales page': 'marketing-copy', homepage: 'marketing-copy',
+    };
+    const main = DOMAIN_ROUTING.findIndex(([keywords]) => keywords.includes('landing page'));
+    const topics = DOMAIN_ROUTING.slice(main + 1).flatMap(([keywords]) => keywords.map(keyword => keyword.replace(/^w:/, '')));
+    expect(topics).toContain('paywall');
+    const wrong = Object.entries(formats).flatMap(([format, domain]) => topics.flatMap(topic =>
+      [`${format} about ${topic}`, `${topic} ${format}`].filter(request => routeToDomain(request) !== domain)));
+    expect(wrong).toEqual([]);
+  });
+
   test('nieuwsbrief gets the newsletter framework, not cold outreach', () => {
     expect(selectFramework('nieuwsbrief', 'inform subscribers').path).toBe('persuasion-frameworks/references/aida.md');
   });

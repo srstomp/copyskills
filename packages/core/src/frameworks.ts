@@ -53,7 +53,7 @@ export const DOMAIN_ROUTING: Array<[string[], string]> = [
   // sales-copy - before marketing-copy so "proposal"/"pitch deck" route correctly
   // "sales email" is handled by email-copy (email keyword fires first)
   [
-    ['w:proposal', 'case study', 'customer story', 'success story', 'pitch deck', 'one-pager', 'battle card'],
+    ['w:proposal', 'case study', 'pitch deck', 'one-pager', 'battle card'],
     'sales-copy',
   ],
   // commerce-copy - before brand-copy so a "brand page" in a shop is not read as brand strategy
@@ -63,27 +63,43 @@ export const DOMAIN_ROUTING: Array<[string[], string]> = [
   ],
   // brand-copy - before marketing-copy to isolate brand keywords
   [
-    ['brand voice', 'voice profile', 'tone guide', 'tone of voice', 'w:messaging', 'style guide', 'w:tagline', 'elevator pitch', 'w:brand'],
+    ['brand voice', 'voice profile', 'tone guide', 'w:messaging', 'style guide', 'w:tagline', 'elevator pitch', 'w:brand'],
     'brand-copy',
   ],
   // conversion-copy - before marketing-copy so "pricing"/"signup"/"funnel" route correctly
   [
-    ['w:pricing', 'w:signup', 'sign up', 'sign-up', 'w:checkout', 'a/b', 'w:variant', 'w:trial', 'w:conversion', 'w:funnel', 'paywall', 'upgrade prompt'],
+    ['w:pricing', 'w:signup', 'sign up', 'sign-up', 'w:checkout', 'a/b', 'w:variant', 'w:trial', 'w:conversion', 'w:funnel'],
     'conversion-copy',
   ],
-  // ux-copy, words that can also be the topic of another format ("blog post about in-app purchases")
+  // marketing-copy - last of the named formats
+  [
+    ['landing page', 'w:lander', 'w:ad', 'w:advertisement', 'w:cta', 'value prop', 'value proposition', 'w:hero', 'w:homepage', 'sales page'],
+    'marketing-copy',
+  ],
+  // Topic words, below every named format. They decide only when no format is named: "paywall" is
+  // conversion copy, "landing page for a paywall tool" is a landing page. Put a new keyword that can be
+  // the subject of another format here; frameworks.test.ts checks that none of these beats a format.
+  [
+    ['paywall', 'upgrade prompt'],
+    'conversion-copy',
+  ],
   [
     ['w:in-app', 'w:age gate', 'form label', 'cookie banner', 'cookie notice', 'w:alert'],
     'ux-copy',
   ],
-  // marketing-copy - checked last among named formats
+  // after "cookie banner"
   [
-    ['landing page', 'w:lander', 'w:ad', 'w:advertisement', 'w:cta', 'value prop', 'value proposition', 'w:hero', 'w:banner', 'w:homepage', 'sales page'],
+    ['w:banner'],
     'marketing-copy',
   ],
-  // Last: phrases that name a page only when no format is named. "About us" is a shop page, but
-  // "case study about US expansion" is a case study; "welcome campaign" is email, but
-  // "campaign landing page" is a landing page.
+  [
+    ['customer story', 'success story'],
+    'sales-copy',
+  ],
+  [
+    ['tone of voice'],
+    'brand-copy',
+  ],
   [
     ['w:about us', 'w:over ons', 'w:über uns', 'w:über-uns', 'product copy'],
     'commerce-copy',

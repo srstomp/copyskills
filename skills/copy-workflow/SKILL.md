@@ -41,16 +41,20 @@ Match the brief's `type` field to a domain skill using keyword matching.
 | "microcopy", "button", "error message", "error state", "onboarding", "empty state", "tooltip", "ux", "ui copy", "notification", "dialog", "confirmation", "placeholder", "helper text", "foutmelding", "fehlermeldung" | `ux-copy` |
 | "linkedin", "twitter", "x post", "tweet", "instagram", "tiktok", "social", "thread", "carousel", "caption" | `social-copy` |
 | "blog", "blogpost", "article", "seo", "thought leadership", "whitepaper", "editorial", "opinion piece", "long-form content" | `editorial-copy` |
-| "proposal", "case study", "customer story", "success story", "pitch deck", "one-pager", "battle card" | `sales-copy` |
+| "proposal", "case study", "pitch deck", "one-pager", "battle card" | `sales-copy` |
 | "brand page", "brand story page" | `commerce-copy` |
-| "brand voice", "voice profile", "tone guide", "tone of voice", "messaging", "style guide", "tagline", "elevator pitch", "brand" | `brand-copy` |
-| "pricing", "signup", "sign up", "sign-up", "checkout", "a/b", "variant", "trial", "conversion", "funnel", "paywall", "upgrade prompt" | `conversion-copy` |
+| "brand voice", "voice profile", "tone guide", "messaging", "style guide", "tagline", "elevator pitch", "brand" | `brand-copy` |
+| "pricing", "signup", "sign up", "sign-up", "checkout", "a/b", "variant", "trial", "conversion", "funnel" | `conversion-copy` |
+| "landing page", "lander", "ad", "advertisement", "cta", "value prop", "value proposition", "hero", "homepage", "sales page" | `marketing-copy` |
+| "paywall", "upgrade prompt" | `conversion-copy` |
 | "in-app", "age gate", "form label", "cookie banner", "cookie notice", "alert" | `ux-copy` |
-| "landing page", "lander", "ad", "advertisement", "cta", "value prop", "value proposition", "hero", "banner", "homepage", "sales page" | `marketing-copy` |
+| "banner" | `marketing-copy` |
+| "customer story", "success story" | `sales-copy` |
+| "tone of voice" | `brand-copy` |
 | "about us", "over ons", "über uns", "über-uns", "product copy" | `commerce-copy` |
 | "campaign" | `email-copy` |
 
-Match is case-insensitive. Row order encodes the tie-breaks: shop copy is checked first so that "meta description" or "SEO audit" for a shop page does not fall through to the generic "SEO" row of editorial copy; a named social platform beats topic keywords (a LinkedIn thought leadership post is social copy, not editorial), and marketing comes after the other formats because its keywords are the most generic. "Newsletter signup" is checked before email because it names a form. The rows after marketing hold phrases that name a page or an email only when no format is named: "about us" alone is a shop page, a "case study about US expansion" is a case study. Match by meaning when the type is worded differently or in another language: "nieuwsbrief" is a newsletter. This table mirrors `routeToDomain()` in `@copydoc/core`; a test fails when the two differ.
+Match is case-insensitive. Row order encodes the tie-breaks: shop copy is checked first so that "meta description" or "SEO audit" for a shop page does not fall through to the generic "SEO" row of editorial copy; a named social platform beats topic keywords (a LinkedIn thought leadership post is social copy, not editorial), and marketing comes after the other formats because its keywords are the most generic. "Newsletter signup" is checked before email because it names a form. The rows after the main marketing row hold topic words. They decide only when no format is named: "paywall" is conversion copy, a "landing page for a paywall tool" is a landing page. Match by meaning when the type is worded differently or in another language: "nieuwsbrief" is a newsletter. This table mirrors `routeToDomain()` in `@copydoc/core`; a test fails when the two differ.
 
 **If no match:** Ask the user which domain skill to use, or default to `marketing-copy` if in agent mode.
 
